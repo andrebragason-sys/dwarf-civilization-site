@@ -1,0 +1,1 @@
+dfEvent({"time": 1796256125.7553227, "event": "proposal", "plan": {"message": "The current milestone requires confirming an accessible underground site. Please provide details on the surveyed site, including accessibility, safety, water/flood risks, and a practical excavation plan.", "item": "", "amount": 0}, "milestone": "survey"});
