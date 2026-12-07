@@ -34,6 +34,8 @@ button.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}.bar inp
 .ev{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--harness);border-radius:8px;padding:9px 14px;margin:0 0 8px}
 .ev.ollama{border-left-color:var(--ollama);background:var(--ollama-bg)}.ev.problem{border-left-color:var(--bad);background:var(--bad-bg)}
 .ev.story{border-left-color:var(--story);background:var(--story-bg)}
+.ev.grave{border-left:6px solid #7a1515;background:#fbeceа}.ev.grave .kind{color:#7a1515}.ev.grave .sum{font-weight:600}
+@media (prefers-color-scheme:dark){.ev.grave{background:#3a1b19}.ev.grave .kind{color:#f0a49a}}
 .top{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}.kind{font:700 11px system-ui,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--harness)}
 .ev.ollama .kind{color:var(--ollama)}.ev.problem .kind{color:var(--bad)}.ev.story .kind{color:var(--story)}
 .name{font-weight:600}.when{margin-left:auto;color:var(--muted);font-size:12px;white-space:nowrap}
@@ -133,7 +135,10 @@ var calls=[], callBatch=null, prompts={}, callLimit=50, onlyErr=false;
 var SERIES=null, CAST=null, MAPS=[], MAP=null, mapLevel=0, outcomes={};
 var OLLAMA=/^ollama_|^season_plan$|^autonomy_(diagnosis|intent)$|_chosen$|^goal_changed$|^starter_intent$/;
 var PROBLEM=/stall|fail|error|unavailable|blocked|stalled|emergency|abandon|retry|timeout|stuck|danger|died|death/;
-var STORY=/^diary_entry$|^story_beat$|^writing_|chronicle|chapter|^fortress_checkup$/;
+var STORY=/^diary_entry$|^story_beat$|^writing_|chronicle|chapter|^fortress_checkup$|^grave_tidings$/;
+/* Grave moments (fortress_grave.py GRAVE): a titan, a siege, the dead walking, a body drained of blood. */
+var GRAVE=/died of drain(?:ed)? blood|\btitan\b[^.!]*has come|forgotten beast[^.!]*has come|\b(?:dragon|hydra|roc|colossus|cyclops|ettin|giant|minotaur|demon|behemoth)\b[^.!]*has come|\bwere\w+\b[^.!]*has come|vile force of darkness|an ambush!|snatcher|necromancer gestures|the dead walk/i;
+function grave(e){ return e.event==='grave_tidings'||(e.event==='story_beat'&&e.beat&&GRAVE.test(e.beat.text||'')); }
 var OK=/^(verified|complete|completed|designated|done|placed|observed|ok|built|working|assigned|orders_verified)$/;
 function dfEvent(e){ if(batch) batch.push(e); }
 function dfStatus(s){ INFO=s; }
@@ -216,7 +221,7 @@ function header(){ var s=INFO||{}, last=s.last_event||(events.length?events[even
 function card(e,i,fresh){ var k=kind(e), o=outcomes[i], extra='';
   if(o) extra+='<span class="badge '+(o.s==='ok'?'ok':o.s==='fail'?'fail':'none')+'">'+esc(o.t)+'</span>';
   if(k==='ollama'){ var c=callFor(e); if(c!=null) extra+='<a class="btn" href="#call-'+c+'">Prompt and reply</a>'; }
-  return '<div class="ev '+k+(fresh?' new':'')+'" data-i="'+i+'" id="ev-'+i+'"><div class="top"><span class="kind">'+LABEL[k]+'</span><span class="name">'+esc(human(e.event))+
+  return '<div class="ev '+k+(grave(e)?' grave':'')+(fresh?' new':'')+'" data-i="'+i+'" id="ev-'+i+'"><div class="top"><span class="kind">'+LABEL[k]+'</span><span class="name">'+esc(human(e.event))+
     '</span><span class="when">'+esc(clock(e.time))+'</span></div><div class="sum">'+summary(e)+'</div>'+(extra?'<div class="row">'+extra+'</div>':'')+
     '<details><summary>Full record</summary><pre>'+esc(JSON.stringify(e,null,2))+'</pre></details></div>'; }
 function visible(e){ if(filter!=='all'&&kind(e)!==filter) return false; var q=$('q').value.toLowerCase();
