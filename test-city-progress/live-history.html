@@ -448,6 +448,10 @@ batch=[]; load('history',function(){ events=batch; batch=null; callBatch=[]; loa
 /* Year reports: the whole header in royal purple */
 article.story:has(>details>summary.yearly){border-left-color:#6b3fa0}
 article.story>details>summary.yearly{margin:-16px -20px 12px;padding:12px 20px;background:#6b3fa0;color:#fff;border-radius:6px 9px 0 0;font:700 1.08em Georgia,serif}
+article.story>details>summary.yearly{position:relative;list-style:none;cursor:pointer;padding-right:44px}
+article.story>details>summary.yearly::-webkit-details-marker{display:none}
+article.story>details>summary.yearly::after{content:"\25BE";position:absolute;right:20px;top:50%;margin-top:-.6em;font-size:16px;line-height:1.2;transition:transform .15s}
+article.story>details:not([open])>summary.yearly::after{transform:rotate(90deg)}
 article.story>details:not([open])>summary.yearly{margin-bottom:-16px;border-radius:6px 9px 9px 6px}
 article.story:has(>details:not([open])>summary.yearly){padding-bottom:16px}
 article.story>details>summary.yearly .kind{display:block;color:#e7d9f7;font:600 11px system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase}
