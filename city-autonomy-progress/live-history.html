@@ -129,7 +129,7 @@ label.speed{font:600 13px system-ui,sans-serif;color:var(--ink)}label.speed sele
  </div>
 </section>
 </main><script>
-var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 3", "folder": "city-autonomy-progress", "has_saga": false, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 371827, "date": "2 Obsidian, year 250 (Winter)", "citizens": 6, "drink": null, "food": 122, "paused": true, "mood": {"content": 0, "getting_by": 2, "unhappy": 3, "miserable": 1}, "focus": "", "focus_reason": "", "updated": 1796506867.5439644, "stuck": [], "health": {"calls": 0, "logged": false, "history_timeouts": 0, "history_timeouts_hour": 0}, "last_event": 1796470592.5742943, "events": 63};
+var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 3", "folder": "city-autonomy-progress", "has_saga": false, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 371827, "date": "2 Obsidian, year 250 (Winter)", "citizens": 6, "drink": null, "food": 122, "paused": true, "mood": {"content": 0, "getting_by": 2, "unhappy": 3, "miserable": 1}, "focus": "", "focus_reason": "", "updated": 1796506867.5439644};
 var REFRESH=3000, events=[], batch=null, shown=0, filter='all', paused=false, mark=null;
 var calls=[], callBatch=null, prompts={}, callLimit=50, onlyErr=false;
 var SERIES=null, CAST=null, MAPS=[], MAP=null, mapLevel=0, outcomes={};
@@ -447,37 +447,7 @@ $('tab-map').addEventListener('click',function(ev){ var b=ev.target.closest('but
 header(); route();
 batch=[]; load('history',function(){ events=batch; batch=null; callBatch=[]; load('calls',function(){ calls=callBatch||[]; callBatch=null;
   load('series',function(){ load('cast',function(){ load('maps',function(){ draw(); route(); setTimeout(poll,REFRESH); }); }); }); }); });
-</script><style id="site-desktop">
-/* Computer screens: the site was laid out for a phone's width. Inserted into every page by
-   fortress_live.with_months. Below 1100px wide nothing here applies. */
-.streamside{display:contents}
-@media (min-width:1100px){
- main{max-width:1240px!important;padding-left:28px!important;padding-right:28px!important}
- header p{max-width:74ch}
- /* The fort card with the state of the hold beside it; opened, the panels take the full width. */
- .fortrow{display:grid;grid-template-columns:290px minmax(0,1fr);gap:18px;align-items:start}
- .fortrow>.cards{margin:0}.fortrow .fcard{width:auto}
- .fortrow>.holdwrap{margin:0;align-self:start}
- .fortrow>.holdwrap[open]{grid-column:1/-1}
- /* The story: a reading column, with the story filter as a side panel that follows you down. */
- .stream{display:flex;gap:34px;align-items:flex-start}
- .streammain{flex:1 1 auto;min-width:0;max-width:900px}
- .streamside{display:block;order:2;flex:0 0 260px;position:sticky;top:16px;max-height:calc(100vh - 32px);overflow:auto}
- .streamside .storyfilter{position:static;flex-direction:column;align-items:stretch;gap:6px;margin:0;padding:14px;
-  border:1px solid var(--line);border-radius:10px;background:var(--card)}
- .streamside .storyfilter span.lbl{font-weight:700;color:var(--ink);margin:0 0 2px}
- .streamside .storyfilter button{text-align:left;display:flex;justify-content:space-between}
- .streamside .storyfilter .fold{margin-left:0}
- .streamside .storyfilter .fold[data-fold="close"]{margin-top:8px}
- /* Charts side by side. */
- .cchart{display:inline-block;vertical-align:top;width:calc(50% - 12px);margin-right:20px;box-sizing:border-box}
- .cchart:nth-of-type(2n){margin-right:0}
- /* Older forts and the comparison: more cards to a row. */
- .cards{gap:16px}
-}
-@media (min-width:1600px){ main{max-width:1420px!important} .streammain{max-width:960px} }
-</style>
-<style id="month-bubbles">
+</script><style id="month-bubbles">
 .month{display:inline-block;padding:0 .5em;margin:0 .05em;border-radius:99px;font-weight:700;font-size:.92em;line-height:1.5;color:#fff;text-shadow:0 1px 0 rgba(0,0,0,.25);white-space:nowrap}
 .month.spring{background:#22b14c}.month.summer{background:#9c891f}.month.autumn{background:#c14e00}.month.winter{background:#9a9a9a;color:#1b1916;text-shadow:none}
 /* Year reports: the whole header in royal purple */
