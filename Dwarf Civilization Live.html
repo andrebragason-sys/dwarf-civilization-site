@@ -16,7 +16,7 @@ h1{font:700 30px Georgia,serif;margin:0}h2{font:700 19px Georgia,serif;margin:22
 .fort.fallen{border-top-color:var(--bad)}.fort h3{font:700 24px Georgia,serif;margin:0}.fort .native{font:italic 15px Georgia,serif;color:var(--muted)}
 .facts{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted);font-size:14px;margin:6px 0 10px}.facts b{color:var(--ink)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:8px;margin:0 0 10px}
-.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}.stat small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase}.stat span{font-weight:700;font-size:17px}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:7px 10px}.stat small{display:block;color:var(--muted);font-size:11px;text-transform:uppercase}.stat span{font-weight:700;font-size:17px}.stat em.words{display:block;font-style:normal;font-size:11px;color:var(--muted);line-height:1.3;margin-top:2px}
 .focus{padding:8px 12px;background:var(--ollama-bg);border-left:4px solid var(--ollama);border-radius:6px;margin:0 0 10px}.focus b{color:var(--ollama)}
 .alert{border-radius:8px;padding:8px 12px;margin:0 0 6px;border-left:4px solid var(--warn);background:var(--warn-bg)}.alert.bad{border-left-color:var(--bad);background:var(--bad-bg)}
 .cols{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media (max-width:700px){.cols{grid-template-columns:1fr}}
@@ -39,7 +39,7 @@ function ago(t){ if(!t) return 'never'; var s=Math.max(0,Date.now()/1000-t); if(
   if(s<86400) return (s/3600).toFixed(1)+' h ago'; return Math.round(s/86400)+' days ago'; }
 function human(n){ n=(n||'').replace(/^ollama_/,'').replace(/_/g,' '); return n.charAt(0).toUpperCase()+n.slice(1); }
 function choice(d){ if(!d) return ''; return d.focus||d.action||d.approach||d.task_id||d.choice||(d.order&&d.order.join(' → '))||''; }
-function stat(l,v){ return '<div class="stat"><small>'+l+'</small><span>'+esc(v==null||v===''?'—':v)+'</span></div>'; }
+function stat(l,v,w){ return '<div class="stat"><small>'+l+'</small><span>'+esc(v==null||v===''?'—':v)+'</span>'+(w?'<em class="words">'+esc(w)+'</em>':'')+'</div>'; }
 function card(label,value,cls,note){ return '<div class="card"><small>'+label+'</small><div class="big '+(cls||'')+'">'+value+'</div><div class="note">'+(note||'')+'</div></div>'; }
 function render(){ if(!D) return; var h=D.harness||{}, sy=D.syncer||{}, now=Date.now()/1000;
   var syncAge=now-(D.written||0), page=(location.protocol!=='file:');
@@ -53,7 +53,7 @@ function render(){ if(!D) return; var h=D.harness||{}, sy=D.syncer||{}, now=Date
     return '<div class="fort'+(f.fallen?' fallen':'')+'"><h3>'+esc(f.fort)+(act?' <span class="note">· being played now</span>':'')+'</h3><div class="native">'+esc(f.native||'')+'</div>'+
      '<div class="facts"><span class="'+(f.fallen?'bad':'ok')+'"><b class="'+(f.fallen?'bad':'ok')+'">'+(f.fallen?'Fallen':'Standing')+'</b></span><span>World <b>'+esc(f.world)+'</b></span><span>Site <b>'+esc(f.site)+'</b></span><span>Save <b>'+esc(f.save)+'</b></span>'+(f.founded?'<span>Founded <b>year '+f.founded+'</b></span>':'')+'</div>'+
      (f.stuck||[]).map(function(w){return '<div class="alert '+(w.level==='bad'?'bad':'')+'">'+esc(w.text)+'</div>';}).join('')+
-     (f.fallen?'<p class="note">'+esc(f.epitaph||'')+'</p>':'<div class="stats">'+stat('Game date',f.date)+stat('Citizens',f.citizens)+stat('Drinks',f.drink)+stat('Deaths',f.deaths)+stat('Ollama',ol)+stat('Last event',f.last_event?ago(f.last_event.time):'')+'</div>'+
+     (f.fallen?'<p class="note">'+esc(f.epitaph||'')+'</p>':'<div class="stats">'+stat('Game date',f.date)+stat('Citizens',f.citizens)+stat('Drinks',f.drink,(f.stores_words||{}).drink)+stat('Food',f.food,(f.stores_words||{}).food)+stat('Deaths',f.deaths)+stat('Ollama',ol)+stat('Last event',f.last_event?ago(f.last_event.time):'')+'</div>'+
      (f.focus?'<div class="focus">Ollama\'s focus: <b>'+esc(f.focus)+'</b><br><span class="note">'+esc((f.focus_reason||'').slice(0,260))+'</span></div>':'')+
      '<div class="cols"><div><b>Latest Ollama decisions</b><ul>'+(f.recent_decisions||[]).slice().reverse().map(function(e){return '<li><a href="'+f.folder+'/live-history.html#t='+e.time+'">'+esc(human(e.event))+'</a>: <b>'+esc(choice(e.decision))+'</b> <span class="when">'+ago(e.time)+'</span></li>';}).join('')+'</ul></div>'+
      '<div><b>Latest problems</b><ul>'+(f.recent_problems||[]).slice().reverse().map(function(e){return '<li><a href="'+f.folder+'/live-history.html#t='+e.time+'">'+esc(human(e.event))+'</a> '+esc(e.service||'')+': '+esc(String(e.error||'').slice(0,110))+' <span class="when">'+ago(e.time)+'</span></li>';}).join('')+'</ul></div></div>')+
