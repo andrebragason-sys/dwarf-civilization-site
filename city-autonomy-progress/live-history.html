@@ -63,7 +63,7 @@ canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:fle
 .keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
 .note{color:var(--muted);font-size:13px}
 </style></head><body><main>
-<div class="toplinks"><a href="../Dwarf Civilization Blog.html">&larr; Back to the blog</a><a href="../Dwarf Civilization Live.html">Live dashboard</a></div>
+<div class="toplinks"><a href="../Dwarf Civilization Blog.html">&larr; Back to the blog</a><a href="../Dwarf Civilization Live.html">Live dashboard</a><a href="book.html">The fort&rsquo;s book</a></div>
 <header id="head"></header>
 <div class="alerts" id="alerts"></div>
 <nav class="tabs" id="tabs">
@@ -113,7 +113,7 @@ canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:fle
  </div>
 </section>
 </main><script>
-var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 3", "folder": "city-autonomy-progress", "has_saga": false, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 371827, "date": "2 Obsidian, year 250 (Winter)", "citizens": 6, "drink": null, "food": 122, "paused": true, "focus": "", "focus_reason": "", "updated": 1796506867.5439644};
+var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 3", "folder": "city-autonomy-progress", "has_saga": false, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 371827, "date": "2 Obsidian, year 250 (Winter)", "citizens": 6, "drink": null, "food": 122, "paused": true, "focus": "", "focus_reason": "", "updated": 1796506867.5439644, "stuck": [], "health": {"calls": 0, "logged": false, "history_timeouts": 0, "history_timeouts_hour": 0}, "last_event": 1796470592.5742943, "events": 63};
 var REFRESH=3000, events=[], batch=null, shown=0, filter='all', paused=false, mark=null;
 var calls=[], callBatch=null, prompts={}, callLimit=50, onlyErr=false;
 var SERIES=null, CAST=null, MAPS=[], MAP=null, mapLevel=0, outcomes={};
@@ -313,7 +313,13 @@ var COLORS={'?':['#9c9488','#4a453f','Not uncovered'],' ':['#e8edf2','#16191d','
  'h':['#2f6b3a','#7fbf8a',''],'k':['#a2611c','#d39a55','Furniture'],'C':['#555','#999',''],'S':['#555','#999',''],'g':['#1f5f9b','#6fb3e6',''],'r':['#555','#999','']};
 function dark(){ return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches; }
 function drawMapControls(){ if(!MAPS.length){ $('snaps').innerHTML='<p class="note">No snapshots yet. The background syncer takes one each game season while the fort is loaded.</p>'; return; }
-  $('snaps').innerHTML='<span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join(''); }
+  $('snaps').innerHTML='<span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join('')+(MAPS.length>1?'<button id="lapse"'+(lapse?' class="on"':'')+'>'+(lapse?'Stop':'Play time-lapse')+'</button>':''); }
+var lapse=null, lapseAt=0;
+function toggleLapse(){ if(lapse){ clearInterval(lapse); lapse=null; drawMapControls(); return; }
+  lapseAt=0; var keep=mapLevel, step=function(){ var i=lapseAt%MAPS.length; lapseAt++;
+    MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ if(MAP){ mapLevel=Math.min(keep,(MAP.levels||[]).length-1); if(mapLevel<0) mapLevel=0; } drawMapControls(); drawMap(); }); };
+  step(); lapse=setInterval(step,1400); drawMapControls(); }
+document.addEventListener('click',function(ev){ if(ev.target&&ev.target.id==='lapse'){ ev.stopPropagation(); toggleLapse(); } },true);
 function loadMap(i){ MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ mapLevel=0; if(MAP){ var lv=MAP.levels||[]; for(var k=0;k<lv.length;k++){ if(lv[k].z===MAP.z){mapLevel=k;break;} } } drawMapControls(); drawMap(); }); }
 function drawMap(){ var c=$('canvas'), ctx=c.getContext('2d'); if(!MAP||!(MAP.levels||[]).length){ $('levels').innerHTML=''; c.width=0; return; }
   $('levels').innerHTML='<span class="note">Level:</span>'+MAP.levels.map(function(l,i){ var rel=l.z-MAP.z; return '<button data-level="'+i+'"'+(i===mapLevel?' class="on"':'')+'>'+(rel===0?'surface':rel>0?'+'+rel:rel)+'</button>'; }).join('');
