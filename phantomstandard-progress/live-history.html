@@ -62,6 +62,11 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}
 .keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
 .note{color:var(--muted);font-size:13px}
+.lapsebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+button.lapse{font:700 15px system-ui,sans-serif;padding:8px 18px;border-radius:99px;border:none;background:var(--accent);color:var(--card);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+button.lapse:hover{filter:brightness(1.1)}button.lapse.on{background:var(--bad)}
+label.speed{font:600 13px system-ui,sans-serif;color:var(--ink)}label.speed select{font:inherit;margin-left:6px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+
 </style></head><body><main>
 <div class="toplinks"><a href="../Dwarf Civilization Blog.html">&larr; Back to the blog</a><a href="../Dwarf Civilization Live.html">Live dashboard</a><a href="book.html">The fort&rsquo;s book</a></div>
 <header id="head"></header>
@@ -122,7 +127,7 @@ canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:fle
  </div>
 </section>
 </main><script>
-var INFO={"fort": "Phantomstandard", "native": "Zimeshlorbam", "world": "Intelligent Arc", "site": 2190, "civ": 995, "save": "autosave 3", "folder": "phantomstandard-progress", "has_saga": true, "founded": 251, "last_year": 259, "fallen": false, "epitaph": "", "peak": 138, "deaths": 18, "year": 259, "tick": 305037, "date": "3 Moonstone, year 259 (Winter)", "citizens": 131, "drink": 541, "food": 656, "paused": false, "mood": {"content": 29, "getting_by": 83, "unhappy": 12, "miserable": 5}, "focus": "farming", "focus_reason": "The fortress is in a stable position with sufficient drink stocks and food, but the season_plan emphasizes fulfilling the Deep Cellar's promise through the underground farm. The current_goal is 'All rungs passed; grow and endure,' which requires ensuring the farm sustains the dwarves through winter. Lessons from fallen fortresses stress securing drink sources and monitoring hostile entities, but the farm is the key to long-term survival. With the well functional and the farm nearly complete, far", "updated": 1796655199.820038};
+var INFO={"fort": "Phantomstandard", "native": "Zimeshlorbam", "world": "Intelligent Arc", "site": 2190, "civ": 995, "save": "autosave 3", "folder": "phantomstandard-progress", "has_saga": true, "founded": 251, "last_year": 259, "fallen": false, "epitaph": "", "peak": 138, "deaths": 18, "year": 259, "tick": 316471, "date": "12 Moonstone, year 259 (Winter)", "citizens": 131, "drink": 569, "food": 656, "paused": false, "mood": {"content": 29, "getting_by": 81, "unhappy": 15, "miserable": 4}, "focus": "expansion", "focus_reason": "The fortress has already secured a functional underground well and completed the underground farm plot, fulfilling the Deep Cellar's charter. With drink stocks at a safe level and food production stable, the next priority is to expand the fortress to ensure long-term sustainability and security. Expansion will also allow for better resource management and defense, aligning with the season plan and fortress charter. The recent focus on farming and automation has laid the groundwork for growth, an", "updated": 1796655696.9314826, "stuck": [], "health": {"calls": 603, "logged": true, "history_timeouts": 55, "history_timeouts_hour": 0, "by_caller": [{"caller": "fortress_planner.choose_focus", "calls": 440, "avg": 56.4, "max": 267.5, "timeouts": 31, "errors": 0, "tokens_per_s": 4.1}, {"caller": "fortress_story.compose", "calls": 85, "avg": 50.3, "max": 108.9, "timeouts": 0, "errors": 0, "tokens_per_s": 3.8}, {"caller": "fortress_chronicle.compose", "calls": 22, "avg": 459.8, "max": 914.7, "timeouts": 0, "errors": 0, "tokens_per_s": 2.1}, {"caller": "fortress_priorities.ask_model", "calls": 21, "avg": 37.8, "max": 180.0, "timeouts": 1, "errors": 0, "tokens_per_s": 4.6}, {"caller": "fortress_lore.hold_council", "calls": 21, "avg": 88.6, "max": 180.0, "timeouts": 1, "errors": 0, "tokens_per_s": 4.5}, {"caller": "fortress_lore.work", "calls": 10, "avg": 43.6, "max": 53.6, "timeouts": 0, "errors": 0, "tokens_per_s": 4.3}, {"caller": "fortress_lessons.review", "calls": 2, "avg": 79.4, "max": 99.5, "timeouts": 0, "errors": 0, "tokens_per_s": 3.3}, {"caller": "fortress_lore.foretell", "calls": 1, "avg": 17.8, "max": 17.8, "timeouts": 0, "errors": 0, "tokens_per_s": 4.8}, {"caller": "fortress_expansion.step", "calls": 1, "avg": 19.1, "max": 19.1, "timeouts": 0, "errors": 0, "tokens_per_s": 4.2}], "timeouts": 33, "errors": 0, "avg": 70.5, "hour_calls": 37, "hour_timeouts": 0, "models": ["qwen3:8b"], "last_call": 1796655633.945599}, "last_event": 1796655695.4238224, "events": 3575};
 var REFRESH=3000, events=[], batch=null, shown=0, filter='all', paused=false, mark=null;
 var calls=[], callBatch=null, prompts={}, callLimit=50, onlyErr=false;
 var SERIES=null, CAST=null, MAPS=[], MAP=null, mapLevel=0, outcomes={};
@@ -371,15 +376,26 @@ var COLORS={'?':['#9c9488','#4a453f','Not uncovered'],' ':['#e8edf2','#16191d','
  'd':['#2f6b3a','#7fbf8a','Door'],'O':['#1f5f9b','#6fb3e6','Well'],'D':['#9b2d20','#e5806f','Trade depot'],'f':['#7c9a3a','#9ccc72','Farm plot'],'s':['#c9b48a','#6d6148','Stockpile'],
  'h':['#2f6b3a','#7fbf8a',''],'k':['#a2611c','#d39a55','Furniture'],'C':['#555','#999',''],'S':['#555','#999',''],'g':['#1f5f9b','#6fb3e6',''],'r':['#555','#999','']};
 function dark(){ return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches; }
+var mapZ=null;  // The level you are looking at, kept when the snapshot changes.
+function pickLevel(){ var lv=(MAP&&MAP.levels)||[]; mapLevel=0; if(!lv.length) return;
+  var want=mapZ==null?MAP.z:mapZ, best=0, gap=1e9;
+  for(var k=0;k<lv.length;k++){ var g=Math.abs(lv[k].z-want); if(g<gap){ gap=g; best=k; } }
+  mapLevel=best; }
+var lapse=null, lapseAt=0, lapseSpeed=1400;
 function drawMapControls(){ if(!MAPS.length){ $('snaps').innerHTML='<p class="note">No snapshots yet. The background syncer takes one each game season while the fort is loaded.</p>'; return; }
-  $('snaps').innerHTML='<span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join('')+(MAPS.length>1?'<button id="lapse"'+(lapse?' class="on"':'')+'>'+(lapse?'Stop':'Play time-lapse')+'</button>':''); }
-var lapse=null, lapseAt=0;
+  var bar=MAPS.length>1?'<div class="lapsebar"><button id="lapse" class="lapse'+(lapse?' on':'')+'">'+(lapse?'&#9632; Stop the time-lapse':'&#9654; Play time-lapse')+'</button>'+
+    '<label class="speed">Speed <select id="lapsespeed">'+[[2800,'Slow'],[1400,'Normal'],[700,'Fast'],[300,'Very fast']].map(function(o){
+      return '<option value="'+o[0]+'"'+(o[0]===lapseSpeed?' selected':'')+'>'+o[1]+'</option>'; }).join('')+'</select></label>'+
+    '<span class="note">'+MAPS.length+' snapshots, one per season</span></div>':'';
+  $('snaps').innerHTML=bar+'<div class="row"><span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join('')+'</div>'; }
+function lapseStep(){ var i=lapseAt%MAPS.length; lapseAt++;
+  MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ pickLevel(); drawMapControls(); drawMap(); }); }
 function toggleLapse(){ if(lapse){ clearInterval(lapse); lapse=null; drawMapControls(); return; }
-  lapseAt=0; var keep=mapLevel, step=function(){ var i=lapseAt%MAPS.length; lapseAt++;
-    MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ if(MAP){ mapLevel=Math.min(keep,(MAP.levels||[]).length-1); if(mapLevel<0) mapLevel=0; } drawMapControls(); drawMap(); }); };
-  step(); lapse=setInterval(step,1400); drawMapControls(); }
-document.addEventListener('click',function(ev){ if(ev.target&&ev.target.id==='lapse'){ ev.stopPropagation(); toggleLapse(); } },true);
-function loadMap(i){ MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ mapLevel=0; if(MAP){ var lv=MAP.levels||[]; for(var k=0;k<lv.length;k++){ if(lv[k].z===MAP.z){mapLevel=k;break;} } } drawMapControls(); drawMap(); }); }
+  lapseAt=0; lapseStep(); lapse=setInterval(lapseStep,lapseSpeed); drawMapControls(); }
+document.addEventListener('click',function(ev){ var t=ev.target&&ev.target.closest&&ev.target.closest('#lapse'); if(t){ ev.stopPropagation(); toggleLapse(); } },true);
+document.addEventListener('change',function(ev){ if(ev.target&&ev.target.id==='lapsespeed'){ lapseSpeed=+ev.target.value;
+  if(lapse){ clearInterval(lapse); lapse=setInterval(lapseStep,lapseSpeed); } } });
+function loadMap(i){ if(lapse){ clearInterval(lapse); lapse=null; } MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ pickLevel(); drawMapControls(); drawMap(); }); }
 function drawMap(){ var c=$('canvas'), ctx=c.getContext('2d'); if(!MAP||!(MAP.levels||[]).length){ $('levels').innerHTML=''; c.width=0; return; }
   $('levels').innerHTML='<span class="note">Level:</span>'+MAP.levels.map(function(l,i){ var rel=l.z-MAP.z; return '<button data-level="'+i+'"'+(i===mapLevel?' class="on"':'')+'>'+(rel===0?'surface':rel>0?'+'+rel:rel)+'</button>'; }).join('');
   var lv=MAP.levels[mapLevel], rows=lv.rows, n=rows.length, size=Math.max(4,Math.min(9,Math.floor(Math.min(920,$('tab-map').clientWidth-40)/n))), dk=dark()?1:0;
@@ -422,7 +438,7 @@ $('q').addEventListener('input',draw); $('cq').addEventListener('input',drawCall
 $('cerr').addEventListener('click',function(){ onlyErr=!onlyErr; this.classList.toggle('on',onlyErr); drawCalls(); });
 $('more').addEventListener('click',function(){ callLimit+=100; drawCalls(); });
 $('tab-map').addEventListener('click',function(ev){ var b=ev.target.closest('button'); if(!b) return;
-  if(b.dataset.snap!=null) loadMap(+b.dataset.snap); if(b.dataset.level!=null){ mapLevel=+b.dataset.level; drawMap(); } });
+  if(b.dataset.snap!=null) loadMap(+b.dataset.snap); if(b.dataset.level!=null){ mapLevel=+b.dataset.level; mapZ=MAP.levels[mapLevel].z; drawMap(); } });
 header(); route();
 batch=[]; load('history',function(){ events=batch; batch=null; callBatch=[]; load('calls',function(){ calls=callBatch||[]; callBatch=null;
   load('series',function(){ load('cast',function(){ load('maps',function(){ draw(); route(); setTimeout(poll,REFRESH); }); }); }); }); });

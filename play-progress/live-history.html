@@ -62,6 +62,11 @@ td.n{text-align:right;font-variant-numeric:tabular-nums}
 canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:12px;color:var(--muted)}
 .keys i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
 .note{color:var(--muted);font-size:13px}
+.lapsebar{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:0 0 10px;padding:10px 12px;background:var(--bg);border:1px solid var(--line);border-radius:10px}
+button.lapse{font:700 15px system-ui,sans-serif;padding:8px 18px;border-radius:99px;border:none;background:var(--accent);color:var(--card);cursor:pointer;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+button.lapse:hover{filter:brightness(1.1)}button.lapse.on{background:var(--bad)}
+label.speed{font:600 13px system-ui,sans-serif;color:var(--ink)}label.speed select{font:inherit;margin-left:6px;padding:4px 8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink)}
+
 </style></head><body><main>
 <div class="toplinks"><a href="../Dwarf Civilization Blog.html">&larr; Back to the blog</a><a href="../Dwarf Civilization Live.html">Live dashboard</a><a href="book.html">The fort&rsquo;s book</a></div>
 <header id="head"></header>
@@ -122,7 +127,7 @@ canvas{image-rendering:pixelated;display:block;margin:8px auto}.keys{display:fle
  </div>
 </section>
 </main><script>
-var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 1", "folder": "play-progress", "has_saga": true, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 387360, "date": "15 Obsidian, year 250 (Winter)", "citizens": 0, "drink": null, "food": 213, "paused": false, "mood": null, "focus": "farming", "focus_reason": "The settlement is facing a critical survival issue: multiple citizens have died from thirst, and there is no reachable drinkable water source. While supplies of food and drinkable plants are present, the lack of accessible water is a direct survival blocker. Farming is the only offered area that can directly address the lack of drinkable water through the cultivation of plants that can be brewed into drinkable water. Given the recent deaths and the survival goal of 'Survive one full year with no", "updated": 1796561749.7552073};
+var INFO={"fort": "Archstone the Day of Innocence", "native": "Gostlam Alod Et\u00f3m", "world": "Intelligent Arc", "site": 2188, "civ": 995, "save": "autosave 1", "folder": "play-progress", "has_saga": true, "founded": 250, "last_year": 250, "fallen": true, "epitaph": "The entire settlement collapsed due to a severe lack of drinkable water. All 15 citizens died of thirst, with deaths concentrated around tick 361977 and later. The overseer had no drink source and relied on farming and fish, which were insufficient. Drink stocks dropped to zero, and the overseer failed to secure a reliable water supply or implement a plan to brew or extract water.", "peak": 15, "deaths": 15, "year": 250, "tick": 387360, "date": "15 Obsidian, year 250 (Winter)", "citizens": 0, "drink": null, "food": 213, "paused": false, "mood": null, "focus": "farming", "focus_reason": "The settlement is facing a critical survival issue: multiple citizens have died from thirst, and there is no reachable drinkable water source. While supplies of food and drinkable plants are present, the lack of accessible water is a direct survival blocker. Farming is the only offered area that can directly address the lack of drinkable water through the cultivation of plants that can be brewed into drinkable water. Given the recent deaths and the survival goal of 'Survive one full year with no", "updated": 1796561749.7552073, "stuck": [], "health": {"calls": 0, "logged": false, "history_timeouts": 0, "history_timeouts_hour": 0}, "last_event": 1796561749.0279818, "events": 157};
 var REFRESH=3000, events=[], batch=null, shown=0, filter='all', paused=false, mark=null;
 var calls=[], callBatch=null, prompts={}, callLimit=50, onlyErr=false;
 var SERIES=null, CAST=null, MAPS=[], MAP=null, mapLevel=0, outcomes={};
@@ -371,15 +376,26 @@ var COLORS={'?':['#9c9488','#4a453f','Not uncovered'],' ':['#e8edf2','#16191d','
  'd':['#2f6b3a','#7fbf8a','Door'],'O':['#1f5f9b','#6fb3e6','Well'],'D':['#9b2d20','#e5806f','Trade depot'],'f':['#7c9a3a','#9ccc72','Farm plot'],'s':['#c9b48a','#6d6148','Stockpile'],
  'h':['#2f6b3a','#7fbf8a',''],'k':['#a2611c','#d39a55','Furniture'],'C':['#555','#999',''],'S':['#555','#999',''],'g':['#1f5f9b','#6fb3e6',''],'r':['#555','#999','']};
 function dark(){ return window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches; }
+var mapZ=null;  // The level you are looking at, kept when the snapshot changes.
+function pickLevel(){ var lv=(MAP&&MAP.levels)||[]; mapLevel=0; if(!lv.length) return;
+  var want=mapZ==null?MAP.z:mapZ, best=0, gap=1e9;
+  for(var k=0;k<lv.length;k++){ var g=Math.abs(lv[k].z-want); if(g<gap){ gap=g; best=k; } }
+  mapLevel=best; }
+var lapse=null, lapseAt=0, lapseSpeed=1400;
 function drawMapControls(){ if(!MAPS.length){ $('snaps').innerHTML='<p class="note">No snapshots yet. The background syncer takes one each game season while the fort is loaded.</p>'; return; }
-  $('snaps').innerHTML='<span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join('')+(MAPS.length>1?'<button id="lapse"'+(lapse?' class="on"':'')+'>'+(lapse?'Stop':'Play time-lapse')+'</button>':''); }
-var lapse=null, lapseAt=0;
+  var bar=MAPS.length>1?'<div class="lapsebar"><button id="lapse" class="lapse'+(lapse?' on':'')+'">'+(lapse?'&#9632; Stop the time-lapse':'&#9654; Play time-lapse')+'</button>'+
+    '<label class="speed">Speed <select id="lapsespeed">'+[[2800,'Slow'],[1400,'Normal'],[700,'Fast'],[300,'Very fast']].map(function(o){
+      return '<option value="'+o[0]+'"'+(o[0]===lapseSpeed?' selected':'')+'>'+o[1]+'</option>'; }).join('')+'</select></label>'+
+    '<span class="note">'+MAPS.length+' snapshots, one per season</span></div>':'';
+  $('snaps').innerHTML=bar+'<div class="row"><span class="note">Snapshot:</span>'+MAPS.map(function(m,i){return '<button data-snap="'+i+'"'+(MAP&&MAP.label===m.label?' class="on"':'')+'>'+esc(m.label)+'</button>';}).join('')+'</div>'; }
+function lapseStep(){ var i=lapseAt%MAPS.length; lapseAt++;
+  MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ pickLevel(); drawMapControls(); drawMap(); }); }
 function toggleLapse(){ if(lapse){ clearInterval(lapse); lapse=null; drawMapControls(); return; }
-  lapseAt=0; var keep=mapLevel, step=function(){ var i=lapseAt%MAPS.length; lapseAt++;
-    MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ if(MAP){ mapLevel=Math.min(keep,(MAP.levels||[]).length-1); if(mapLevel<0) mapLevel=0; } drawMapControls(); drawMap(); }); };
-  step(); lapse=setInterval(step,1400); drawMapControls(); }
-document.addEventListener('click',function(ev){ if(ev.target&&ev.target.id==='lapse'){ ev.stopPropagation(); toggleLapse(); } },true);
-function loadMap(i){ MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ mapLevel=0; if(MAP){ var lv=MAP.levels||[]; for(var k=0;k<lv.length;k++){ if(lv[k].z===MAP.z){mapLevel=k;break;} } } drawMapControls(); drawMap(); }); }
+  lapseAt=0; lapseStep(); lapse=setInterval(lapseStep,lapseSpeed); drawMapControls(); }
+document.addEventListener('click',function(ev){ var t=ev.target&&ev.target.closest&&ev.target.closest('#lapse'); if(t){ ev.stopPropagation(); toggleLapse(); } },true);
+document.addEventListener('change',function(ev){ if(ev.target&&ev.target.id==='lapsespeed'){ lapseSpeed=+ev.target.value;
+  if(lapse){ clearInterval(lapse); lapse=setInterval(lapseStep,lapseSpeed); } } });
+function loadMap(i){ if(lapse){ clearInterval(lapse); lapse=null; } MAP=null; load(MAPS[i].file.replace(/\.js$/,''),function(){ pickLevel(); drawMapControls(); drawMap(); }); }
 function drawMap(){ var c=$('canvas'), ctx=c.getContext('2d'); if(!MAP||!(MAP.levels||[]).length){ $('levels').innerHTML=''; c.width=0; return; }
   $('levels').innerHTML='<span class="note">Level:</span>'+MAP.levels.map(function(l,i){ var rel=l.z-MAP.z; return '<button data-level="'+i+'"'+(i===mapLevel?' class="on"':'')+'>'+(rel===0?'surface':rel>0?'+'+rel:rel)+'</button>'; }).join('');
   var lv=MAP.levels[mapLevel], rows=lv.rows, n=rows.length, size=Math.max(4,Math.min(9,Math.floor(Math.min(920,$('tab-map').clientWidth-40)/n))), dk=dark()?1:0;
@@ -422,7 +438,7 @@ $('q').addEventListener('input',draw); $('cq').addEventListener('input',drawCall
 $('cerr').addEventListener('click',function(){ onlyErr=!onlyErr; this.classList.toggle('on',onlyErr); drawCalls(); });
 $('more').addEventListener('click',function(){ callLimit+=100; drawCalls(); });
 $('tab-map').addEventListener('click',function(ev){ var b=ev.target.closest('button'); if(!b) return;
-  if(b.dataset.snap!=null) loadMap(+b.dataset.snap); if(b.dataset.level!=null){ mapLevel=+b.dataset.level; drawMap(); } });
+  if(b.dataset.snap!=null) loadMap(+b.dataset.snap); if(b.dataset.level!=null){ mapLevel=+b.dataset.level; mapZ=MAP.levels[mapLevel].z; drawMap(); } });
 header(); route();
 batch=[]; load('history',function(){ events=batch; batch=null; callBatch=[]; load('calls',function(){ calls=callBatch||[]; callBatch=null;
   load('series',function(){ load('cast',function(){ load('maps',function(){ draw(); route(); setTimeout(poll,REFRESH); }); }); }); }); });
