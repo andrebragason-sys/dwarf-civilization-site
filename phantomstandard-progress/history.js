@@ -4285,3 +4285,4 @@ dfEvent({"time": 1796674429.5853155, "event": "ollama_priority_decision", "decis
 dfEvent({"time": 1796674490.782798, "event": "story_requested", "story": "tidings-bloodless-260-250066", "story_kind": "tidings"});
 dfEvent({"time": 1796674491.1255462, "event": "direct_jobs", "added": {"brew_plants": 1, "charcoal": 2, "iron_high_boots": 1}, "missing": [], "drink": 1413});
 dfEvent({"time": 1796674492.6265666, "event": "veins_followed", "found": {"ore": 33, "gems": 0, "marked": 1, "kinds": {"MAGNETITE": 32, "LIMONITE": 1}}});
+dfEvent({"time": 1796674799.4458425, "event": "stall", "year": 260, "tick": 250798, "written_at": 1796674799.4455864, "stall": "clock", "text": "game time has not moved for 5 minutes.", "remedy": "Asked the game to resume.", "detail": null});
