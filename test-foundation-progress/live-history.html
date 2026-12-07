@@ -277,7 +277,6 @@ function chart1(){ var el=$('chart1'); if(!SERIES||!SERIES.points.length){ el.in
       '<text x="'+x(t)+'" y="'+(H-B+16)+'" text-anchor="middle" font-size="11" fill="var(--muted)">'+(se?SEASON[se]:'Year '+yr)+'</text>'; }
   function line(key,col,sc){ var d=''; P.forEach(function(p){ if(p[key]==null) return; d+=(d?'L':'M')+x(p.g).toFixed(1)+' '+sc(p[key]).toFixed(1); });
     return d?'<path d="'+d+'" fill="none" stroke="'+col+'" stroke-width="2" stroke-linejoin="round"/>':''; }
-    '<text x="'+(x(f.g)+3)+'" y="'+(T+10+(i%3)*12)+'" font-size="10" fill="var(--ollama)">'+esc(f.focus)+'</text>'; });
   s+=line('food','var(--food)',y)+line('drink','var(--drink)',y)+line('citizens','var(--cit)',yc);
   P.forEach(function(p){ s+='<circle cx="'+x(p.g)+'" cy="'+y(p.drink||0)+'" r="6" fill="transparent"><title>'+esc(p.drink+' drinks, '+p.food+' food, '+p.citizens+' citizens')+'</title></circle>'; });
   var stack={}; (SERIES.deaths||[]).forEach(function(d){ var k=Math.round(x(d.g)); stack[k]=(stack[k]||0)+1;
