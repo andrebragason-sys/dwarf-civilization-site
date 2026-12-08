@@ -8239,3 +8239,16 @@ dfEvent({"time": 1796759208.3286395, "event": "diary_entry", "entry_kind": "entr
 dfEvent({"time": 1796759208.355855, "event": "diary_entry", "entry_kind": "entry", "date": "1 Obsidian, year 262", "writer": "Claude"});
 dfEvent({"time": 1796759208.3825755, "event": "diary_entry", "entry_kind": "entry", "date": "8 Obsidian, year 262", "writer": "Claude"});
 dfEvent({"time": 1796759209.0930116, "event": "direct_jobs", "added": {"bed": 12, "brew_growths": 1, "chair": 4, "meal": 4, "table": 11, "wood_block": 7}, "missing": [], "drink": 2369});
+dfEvent({"time": 1796759273.811799, "event": "diary_entry", "entry_kind": "dispatch", "date": "13 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.829855, "event": "epitaph_written", "dwarf": "Al\u00e5th Ruth\u00f6shthob the dwarven child", "writer": "Claude"});
+dfEvent({"time": 1796759273.8439364, "event": "grave_tidings", "grave": "bloodless", "title": "The Sixteenth", "date": "13 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.870226, "event": "diary_entry", "entry_kind": "dispatch", "date": "17 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.898333, "event": "diary_entry", "entry_kind": "dispatch", "date": "19 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.9305105, "event": "diary_entry", "entry_kind": "dispatch", "date": "20 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.944759, "event": "grave_tidings", "grave": "beast", "title": "Two Heads in Winter", "date": "17 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.9602034, "event": "grave_tidings", "grave": "beast", "title": "The One That Went Quiet", "date": "24 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759273.9860027, "event": "diary_entry", "entry_kind": "dispatch", "date": "25 Obsidian, year 262", "writer": "Claude"});
+dfEvent({"time": 1796759274.0046782, "event": "epitaph_written", "dwarf": "Fikod Melbiludist the stoneworker", "writer": "Claude"});
+dfEvent({"time": 1796759274.8159056, "event": "direct_jobs", "added": {"bed": 9, "meal": 2, "table": 1}, "missing": [], "drink": 2361});
+dfEvent({"time": 1796759374.8042893, "event": "charter_checked", "charter": "The Deep Cellar", "held": true, "kept_seasons": 11});
+dfEvent({"time": 1796759374.8136601, "event": "season_graded", "season": "winter of year 262", "grade": {"letter": "B", "met": 4, "of": 5, "results": [{"target": "at least 10 drinks per dwarf", "actual": 19.0, "met": true}, {"target": "at least 12 food per dwarf", "actual": 19.0, "met": true}, {"target": "no deaths", "actual": "5 died", "met": false}, {"target": "finish: a bed for every dwarf in the dormitory", "actual": "done", "met": true}, {"target": "finish: the manager's office furnished", "actual": "done", "met": true}]}});
