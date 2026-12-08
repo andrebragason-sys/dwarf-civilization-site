@@ -7857,3 +7857,12 @@ dfEvent({"time": 1796751934.5776312, "event": "diary_entry", "entry_kind": "entr
 dfEvent({"time": 1796751935.5266192, "event": "direct_jobs", "added": {"bed": 15, "brew_growths": 1, "brew_plants": 3, "chair": 5, "meal": 6, "quire": 1, "table": 9, "wood_block": 8}, "missing": [], "drink": 2223});
 dfEvent({"time": 1796751938.1901572, "event": "institutions_missing", "missing": ["3 halls without staff", "6 petitions unanswered", "no refuse dump"]});
 dfEvent({"time": 1796751938.8262033, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796752002.5535345, "event": "diary_entry", "entry_kind": "dispatch", "date": "15 Sandstone, year 262", "writer": "Claude"});
+dfEvent({"time": 1796752002.5715945, "event": "epitaph_written", "dwarf": "Kulet D\u00e8ginod the dwarven child", "writer": "Claude"});
+dfEvent({"time": 1796752002.5824554, "event": "grave_tidings", "grave": "bloodless", "title": "The Fourteenth Name", "date": "15 Sandstone, year 262", "writer": "Claude"});
+dfEvent({"time": 1796752002.6048627, "event": "diary_entry", "entry_kind": "dispatch", "date": "21 Sandstone, year 262", "writer": "Claude"});
+dfEvent({"time": 1796752002.6222935, "event": "epitaph_written", "dwarf": "Zas Zustashrig\u00f2th the stoneworker", "writer": "Claude"});
+dfEvent({"time": 1796752003.4582489, "event": "direct_jobs", "added": {"bed": 15, "chair": 5, "meal": 6, "table": 9, "wood_block": 9}, "missing": [], "drink": 2229});
+dfEvent({"time": 1796752005.7637396, "event": "threat_shut_out", "threats": [{"kind": "great beast", "name": "Mukcausa Oshgeth \"Knotcats the Spidery\", Forgotten Beast"}]});
+dfEvent({"time": 1796752069.8205228, "event": "direct_jobs", "added": {"bed": 15, "brew_plants": 3, "chair": 5, "meal": 5, "table": 9, "wood_block": 8}, "missing": [], "drink": 2237});
+dfEvent({"time": 1796752073.294478, "event": "chronicle_fed", "beats": 2});
