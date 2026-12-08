@@ -7866,3 +7866,11 @@ dfEvent({"time": 1796752003.4582489, "event": "direct_jobs", "added": {"bed": 15
 dfEvent({"time": 1796752005.7637396, "event": "threat_shut_out", "threats": [{"kind": "great beast", "name": "Mukcausa Oshgeth \"Knotcats the Spidery\", Forgotten Beast"}]});
 dfEvent({"time": 1796752069.8205228, "event": "direct_jobs", "added": {"bed": 15, "brew_plants": 3, "chair": 5, "meal": 5, "table": 9, "wood_block": 8}, "missing": [], "drink": 2237});
 dfEvent({"time": 1796752073.294478, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796752137.658724, "event": "direct_jobs", "added": {"bed": 15, "brew_growths": 1, "brew_plants": 1, "chair": 4, "meal": 6, "table": 9, "wood_block": 7}, "missing": [], "drink": 2241});
+dfEvent({"time": 1796752141.5717235, "event": "institutions_missing", "missing": ["3 halls without staff", "7 petitions unanswered", "no refuse dump"]});
+dfEvent({"time": 1796752205.3154485, "event": "direct_jobs", "added": {"bed": 15, "chair": 4, "meal": 5, "table": 9, "wood_block": 8}, "missing": [], "drink": 2239});
+dfEvent({"time": 1796752207.6431122, "event": "moods", "bands": {"content": 7, "getting_by": 91, "miserable": 15, "unhappy": 17}, "mean_stress": 28331, "needs": [["AcquireObject", 103], ["BeWithFriends", 100], ["EatGoodMeal", 85], ["PrayOrMeditate", 85], ["CraftObject", 81]], "bad_thoughts": [["NeedsUnfulfilled", 1024], ["Miasma", 123], ["Rest", 62], ["SameFood", 41], ["Trauma", 24]]});
+dfEvent({"time": 1796752208.4968286, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796752209.0342994, "event": "story_requested", "story": "entry-262-268903", "story_kind": "entry"});
+dfEvent({"time": 1796752271.364517, "event": "direct_jobs", "added": {"bed": 15, "chair": 5, "meal": 4, "table": 9, "wood_block": 9}, "missing": [], "drink": 2238});
+dfEvent({"time": 1796752273.587403, "event": "threat_shut_out", "threats": [{"kind": "great beast", "name": "Mukcausa Oshgeth \"Knotcats the Spidery\", Forgotten Beast"}]});
