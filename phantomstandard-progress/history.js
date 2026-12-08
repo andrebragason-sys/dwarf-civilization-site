@@ -8906,3 +8906,6 @@ dfEvent({"time": 1796770152.0744674, "event": "medical_dispatched", "jobs": [{"d
 dfEvent({"time": 1796770152.2680495, "event": "chronicle_fed", "beats": 2});
 dfEvent({"time": 1796770152.5675998, "event": "block_masons", "wanted": 3, "jobs": 3, "targets": ["siltstone", "siltstone", "siltstone"]});
 dfEvent({"time": 1796770156.0299444, "event": "stall", "year": 263, "tick": 160375, "written_at": 1796770156.0295248, "stall": "unreachable:154,85,138", "text": "1 tiles marked for digging could not be reached by any dwarf for a day (e.g. 154,85,138).", "remedy": "Their designations were cleared.", "detail": null});
+dfEvent({"time": 1796770220.645181, "event": "direct_jobs", "added": {"bucket": 3, "meal": 4}, "missing": [], "drink": 1886});
+dfEvent({"time": 1796770223.0731292, "event": "memorial_placed", "name": "At\u00edr Rakust\u00e4kil", "topic": 54512});
+dfEvent({"time": 1796770223.1512191, "event": "stranded_released", "count": 134});
