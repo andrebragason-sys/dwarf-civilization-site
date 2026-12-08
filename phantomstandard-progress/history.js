@@ -8177,3 +8177,17 @@ dfEvent({"time": 1796758074.0626407, "event": "memorials_queued", "count": 1, "g
 dfEvent({"time": 1796758138.096932, "event": "direct_jobs", "added": {"bed": 12, "chair": 5, "meal": 6, "table": 11, "wood_block": 9}, "missing": [], "drink": 2401});
 dfEvent({"time": 1796758140.9733896, "event": "memorial_placed", "name": "\u00e4s N\u00f2monol", "topic": 54559});
 dfEvent({"time": 1796758141.2130115, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796758203.9110918, "event": "direct_jobs", "added": {"bed": 10, "chair": 3, "meal": 6, "table": 9, "wood_block": 5}, "missing": [], "drink": 2388});
+dfEvent({"time": 1796758205.9462368, "event": "dwarves_miserable", "names": ["Sazir D\u00eeshmabal\u00e5th Imkethvathsith Shislug \"Rampartbolt the Just Square of Muddling\", militia commander"]});
+dfEvent({"time": 1796758269.3839476, "event": "direct_jobs", "added": {"bed": 12, "brew_growths": 1, "chair": 5, "meal": 6, "table": 11, "wood_block": 7}, "missing": [], "drink": 2390});
+dfEvent({"time": 1796758271.4945397, "event": "institutions_missing", "missing": ["3 halls without staff", "10 petitions unanswered", "no refuse dump"]});
+dfEvent({"time": 1796758271.883004, "event": "followed_news", "person": "Al\u00e5th Ruth\u00f6shthob \"Distantgirders\", Dwarven Child", "reason": "has died"});
+dfEvent({"time": 1796758272.1366014, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796758272.6452363, "event": "story_beat", "beat": {"n": 2010, "kind": "death", "year": 262, "tick": 384228, "text": "Al\u00e5th Ruth\u00f6shthob the dwarven child died of drain blood.", "who": [17717]}});
+dfEvent({"time": 1796758272.6749291, "event": "story_requested", "story": "dispatch-262-384177", "story_kind": "dispatch"});
+dfEvent({"time": 1796758318.9069037, "event": "ollama_priority_decision", "decision": {"focus": "expansion", "reason": "The fortress has met the Deep Cellar's promise of 10 drinks per dwarf, and the underground farm plot is complete. However, recent deaths and the suffocation of Zas Zustashrig\u00f8th highlight the need for ventilation and safety checks in the underground farm plot before expanding further. The council's warnings about threats and the need to reinforce defenses suggest that expansion should be prioritized only after ensuring the safety of new rooms. Since the farm is already built and functional, the "}, "dry_run": false});
+dfEvent({"time": 1796758380.3832088, "event": "story_requested", "story": "tidings-bloodless-262-384228", "story_kind": "tidings"});
+dfEvent({"time": 1796758380.9125848, "event": "direct_jobs", "added": {"bed": 12, "chair": 5, "meal": 6, "table": 11, "wood_block": 9}, "missing": [], "drink": 2390});
+dfEvent({"time": 1796758383.8060844, "event": "stranded_released", "count": 26});
+dfEvent({"time": 1796758447.898563, "event": "direct_jobs", "added": {"bed": 11, "chair": 3, "meal": 5, "table": 9, "wood_block": 7}, "missing": [], "drink": 2375});
+dfEvent({"time": 1796758450.907149, "event": "chronicle_fed", "beats": 1});
