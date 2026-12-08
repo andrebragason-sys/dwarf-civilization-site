@@ -9066,3 +9066,13 @@ dfEvent({"time": 1796772900.0657487, "event": "refuse_dumped", "marked": 33, "wa
 dfEvent({"time": 1796772900.8479996, "event": "medical_dispatched", "jobs": [{"doctor": "Oddom Likotrulush \"Inksplash\", Thresher", "job": "Surgery", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
 dfEvent({"time": 1796772901.0888684, "event": "chronicle_fed", "beats": 1});
 dfEvent({"time": 1796772901.520452, "event": "suspects_noted", "suspects": [{"citizen": false, "id": 9702, "name": "Estrur Uxusnang \"Sweatthieves\", Elf Dancer", "profession": "Elf Dancer", "race": "elf", "tells": ["a name not in the tongue of their people"]}, {"citizen": false, "id": 7265, "name": "Obok Buk\u00e8tuzol \"Quicknessoil\", Dancer", "profession": "Dancer", "race": "dwarf", "tells": ["a dancer who goes armed"]}, {"citizen": false, "id": 9577, "name": "Geb Engduledin \"Tricksfishes\", governor", "profession": "governor", "race": "human", "tells": ["a practised liar"]}]});
+dfEvent({"time": 1796773136.612938, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1851});
+dfEvent({"time": 1796773140.5251036, "event": "refuse_dumped", "marked": 121, "waiting": 300});
+dfEvent({"time": 1796773141.1673694, "event": "medical_dispatched", "jobs": [{"doctor": "Olon Bomrekn\u00e5zom \"Whippeddreamy\", Stonecutter", "job": "DiagnosePatient", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
+dfEvent({"time": 1796773141.4724565, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796773141.8067644, "event": "suspects_noted", "suspects": [{"citizen": false, "id": 14766, "name": "Strildo Pujiciko \"Brushedsweet\", Poet", "profession": "Poet", "race": "dwarf", "tells": ["a name not in the tongue of their people"]}]});
+dfEvent({"time": 1796773136.612938, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1851});
+dfEvent({"time": 1796773140.5251036, "event": "refuse_dumped", "marked": 121, "waiting": 300});
+dfEvent({"time": 1796773141.1673694, "event": "medical_dispatched", "jobs": [{"doctor": "Olon Bomrekn\u00e5zom \"Whippeddreamy\", Stonecutter", "job": "DiagnosePatient", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
+dfEvent({"time": 1796773141.4724565, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796773141.8067644, "event": "suspects_noted", "suspects": [{"citizen": false, "id": 14766, "name": "Strildo Pujiciko \"Brushedsweet\", Poet", "profession": "Poet", "race": "dwarf", "tells": ["a name not in the tongue of their people"]}]});
