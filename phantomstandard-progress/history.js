@@ -9193,3 +9193,12 @@ dfEvent({"time": 1796773803.6026316, "event": "grave_tidings", "grave": "forgott
 dfEvent({"time": 1796773804.7491472, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1833});
 dfEvent({"time": 1796773806.4876037, "event": "room_progress", "room": "lower1b", "status": "done", "detail": {"built": 80, "cells": 20, "engraving": 0, "left": 0, "missing": [], "placed": 80, "slots": 80, "smoothing": 0, "status": "done", "taken": 0, "walls": 0, "wet": 0, "zone": 495, "zones": 20}});
 dfEvent({"time": 1796773807.9440641, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796773872.304681, "event": "diary_entry", "entry_kind": "entry", "date": "23 Galena, year 263", "writer": "Claude"});
+dfEvent({"time": 1796773872.304681, "event": "diary_entry", "entry_kind": "entry", "date": "23 Galena, year 263", "writer": "Claude"});
+dfEvent({"time": 1796773872.304681, "event": "diary_entry", "entry_kind": "entry", "date": "23 Galena, year 263", "writer": "Claude"});
+dfEvent({"time": 1796773874.6039271, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1830});
+dfEvent({"time": 1796773874.6039271, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1830});
+dfEvent({"time": 1796773879.2765253, "event": "medical_dispatched", "jobs": [{"doctor": "Oddom Likotrulush \"Inksplash\", Thresher", "job": "DiagnosePatient", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
+dfEvent({"time": 1796773874.6039271, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1830});
+dfEvent({"time": 1796773879.2765253, "event": "medical_dispatched", "jobs": [{"doctor": "Oddom Likotrulush \"Inksplash\", Thresher", "job": "DiagnosePatient", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
+dfEvent({"time": 1796773879.2765253, "event": "medical_dispatched", "jobs": [{"doctor": "Oddom Likotrulush \"Inksplash\", Thresher", "job": "DiagnosePatient", "patient": "Vab\u00f4k Fikodkivish \"Glazedlancers\", Glazer"}]});
