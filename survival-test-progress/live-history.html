@@ -364,9 +364,10 @@ function charts(){ chart1(); chartLedger(); chartMood(); chartFocus(); chartDeci
 var REL={MOTHER:'mother',FATHER:'father',CHILD:'child',SPOUSE:'spouse',DECEASED_SPOUSE:'late spouse',LOVER:'lover'};
 var BACK={MOTHER:'child',FATHER:'child',CHILD:'parent',SPOUSE:'spouse',DECEASED_SPOUSE:'late spouse',LOVER:'lover'};
 function byId(id){ for(var i=0;i<(CAST||[]).length;i++) if(String(CAST[i].id)===String(id)) return CAST[i]; return null; }
-function who(name,id){ return id!=null&&byId(id)?'<a href="#cast-'+id+'">'+esc(name)+'</a>':esc(name); }
+function byName(n){ for(var i=0;i<(CAST||[]).length;i++) if(CAST[i].name===n) return CAST[i]; return null; }
+function who(name,id){ var o=(id!=null&&byId(id))||byName(name); return o?'<a href="#cast-'+o.id+'">'+esc(name)+'</a>':esc(name); }
 function family(p){ var seen={}, out=[];
-  (p.kin||[]).forEach(function(k){ seen[k.unit_id||k.name]=1; out.push(esc(REL[k.relation]||human(k.relation.toLowerCase()))+': '+who(k.name,k.unit_id)); });
+  (p.kin||[]).forEach(function(k){ var o=(k.unit_id!=null&&byId(k.unit_id))||byName(k.name); seen[o?o.id:k.name]=1; out.push(esc(REL[k.relation]||human(k.relation.toLowerCase()))+': '+who(k.name,k.unit_id)); });
   (CAST||[]).forEach(function(o){ (o.kin||[]).forEach(function(k){ if(String(k.unit_id)===String(p.id)&&!seen[o.id]){ seen[o.id]=1;
     out.push(esc(BACK[k.relation]||'kin')+': '+who(o.name,o.id)); } }); });
   return out; }
@@ -379,7 +380,8 @@ function person(p){ var d=p.death||{};
   var life=['<li><span class="note">'+esc(p.first_date||'?')+'</span> '+(p.first_seen&&CAST.length&&p.first_seen[0]===Math.min.apply(null,CAST.map(function(c){return (c.first_seen||[9999])[0];}))?'One of the founders.':'Arrived in the hold.')+'</li>']
     .concat((p.beats||[]).map(function(b){return '<li><span class="note">'+esc(b.date)+'</span> '+esc(b.text)+'</li>';}));
   if(!p.alive) life.push('<li><span class="note">'+esc(p.death_date||'')+'</span> <b class="fallen">Died</b>'+(d.cause?' of '+esc(d.cause.replace(/_/g,' ').toLowerCase()):'')+'.</li>');
-  var stories=(p.stories||[]).map(function(s){return '<li><a href="../'+encodeURI(s.page)+'#'+encodeURIComponent(s.id)+'">'+esc(s.title||s.kind)+'</a> <span class="note">'+esc(s.kind)+', '+esc(s.date)+'</span></li>';}).join('');
+  var stories=(p.stories||[]).map(function(s){ var label=s.title||(s.kind+(s.date&&s.kind.indexOf(s.date)<0?', '+s.date:''));
+    return '<li><a href="../'+encodeURI(s.page)+'#'+encodeURIComponent(s.id)+'">'+esc(label)+'</a>'+(s.title?' <span class="note">'+esc(s.kind)+(s.kind.indexOf(s.date)<0?', '+esc(s.date):'')+'</span>':'')+'</li>';}).join('');
   var mentions=(p.mentions||[]).map(function(m){return '<p class="quote">'+esc(m.text)+' <span class="note">('+esc(m.date)+')</span></p>';}).join('');
   var feel=(p.feelings||[]).filter(function(f){return (f.emotion||'').toUpperCase()!=='ANYTHING';}).map(function(f){return esc(human((f.emotion||'').toLowerCase()))+' ('+esc(human((f.about||'').replace(/([a-z])([A-Z])/g,'$1 $2').toLowerCase()))+')';}).join(', ');
   var pic=p.portrait&&p.portrait.file?'<figure class="portrait"><img src="'+esc(p.portrait.file)+'" alt="'+esc(p.name)+'" loading="lazy"><figcaption>'+esc(p.name.split(' ')[0])+' '+esc(p.portrait.place||'')+', '+esc(p.portrait.date||'')+
