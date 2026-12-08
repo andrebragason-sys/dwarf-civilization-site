@@ -8712,3 +8712,6 @@ dfEvent({"time": 1796766514.5029266, "event": "direct_jobs", "added": {"bucket":
 dfEvent({"time": 1796766516.6743958, "event": "moods", "bands": {"content": 9, "getting_by": 88, "miserable": 18, "unhappy": 21}, "mean_stress": 33300, "needs": [["AcquireObject", 112], ["EatGoodMeal", 107], ["CraftObject", 98], ["BeWithFriends", 95], ["PrayOrMeditate", 80]], "bad_thoughts": [["NeedsUnfulfilled", 847], ["Trauma", 112], ["Rest", 108], ["Miasma", 98], ["MajorInjuries", 92]]});
 dfEvent({"time": 1796766517.5333657, "event": "medical_staff", "added": [{"name": "Mist\u00eam Libasholtar \"Axegilt\", Peasant", "role": "diagnoser"}, {"name": "Melbil Th\u00eekutducim \"Bookworked\", Gem Cutter", "role": "diagnoser"}, {"name": "Kumil Mist\u00eamsibrek \"Portalsalves\", Gem Setter", "role": "diagnoser"}, {"name": "Rith Idurmim \"Rocksswam\", Jeweler", "role": "diagnoser"}]});
 dfEvent({"time": 1796766517.565183, "event": "orphan_jobs_dropped", "count": 77});
+dfEvent({"time": 1796766583.567599, "event": "direct_jobs", "added": {"bucket": 1, "crutch": 6, "wood_block": 9}, "missing": [], "drink": 2024});
+dfEvent({"time": 1796766585.6521132, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796766585.83142, "event": "story_requested", "story": "entry-263-116329", "story_kind": "entry"});
