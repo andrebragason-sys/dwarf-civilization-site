@@ -9804,3 +9804,17 @@ dfEvent({"time": 1796788874.5728455, "event": "stranded_released", "count": 11})
 dfEvent({"time": 1796788875.1482537, "event": "interrogation_begun", "subject": "Udib Inodasiz \"Gateflashes\", Miller", "officer": "Zaneg Inethzareth \"Citydesert\", captain of the guard", "tells": ["named in a confession as Udib Gateflashes"]});
 dfEvent({"time": 1796788941.2897794, "event": "direct_jobs", "added": {"brew_growths": 2, "brew_plants": 1, "meal": 6}, "missing": [], "drink": 2309});
 dfEvent({"time": 1796788944.6523345, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
+dfEvent({"time": 1796788864.9358113, "event": "direct_jobs", "added": {"brew_growths": 11, "brew_plants": 4, "meal": 6}, "missing": [], "drink": 2300});
+dfEvent({"time": 1796788870.8479183, "event": "drill_level", "level": "steady", "waiting": 0, "spar_week": 2});
+dfEvent({"time": 1796788871.5915008, "event": "dwarves_miserable", "names": ["Oddom \u00f2nullanlar \"Mirrorbirds\", Mason"]});
+dfEvent({"time": 1796788871.5924048, "event": "moods", "bands": {"content": 22, "getting_by": 98, "miserable": 4, "unhappy": 14}, "mean_stress": 7297, "needs": [["AcquireObject", 114], ["EatGoodMeal", 105], ["BeWithFriends", 100], ["CraftObject", 84], ["PrayOrMeditate", 74]], "bad_thoughts": [["NeedsUnfulfilled", 417], ["Trauma", 87], ["Rest", 57], ["MajorInjuries", 54], ["Attacked", 39]]});
+dfEvent({"time": 1796788871.809562, "event": "institutions_missing", "missing": ["3 halls without staff", "6 petitions unanswered"]});
+dfEvent({"time": 1796788874.4503229, "event": "chronicle_fed", "beats": 8});
+dfEvent({"time": 1796788874.5728455, "event": "stranded_released", "count": 11});
+dfEvent({"time": 1796788875.1482537, "event": "interrogation_begun", "subject": "Udib Inodasiz \"Gateflashes\", Miller", "officer": "Zaneg Inethzareth \"Citydesert\", captain of the guard", "tells": ["named in a confession as Udib Gateflashes"]});
+dfEvent({"time": 1796788941.2897794, "event": "direct_jobs", "added": {"brew_growths": 2, "brew_plants": 1, "meal": 6}, "missing": [], "drink": 2309});
+dfEvent({"time": 1796788944.6523345, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
+dfEvent({"time": 1796789012.3269122, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796788941.2897794, "event": "direct_jobs", "added": {"brew_growths": 2, "brew_plants": 1, "meal": 6}, "missing": [], "drink": 2309});
+dfEvent({"time": 1796788944.6523345, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
+dfEvent({"time": 1796789012.3269122, "event": "chronicle_fed", "beats": 3});
