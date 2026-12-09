@@ -12875,3 +12875,18 @@ dfEvent({"time": 1796854956.9596407, "event": "story_requested", "story": "tidin
 dfEvent({"time": 1796854956.9601078, "event": "story_requested", "story": "tidings-beast-16383-gone-265-217807", "story_kind": "tidings"});
 dfEvent({"time": 1796854957.975011, "event": "direct_jobs", "added": {"brew_plants": 2}, "missing": [], "drink": 2027});
 dfEvent({"time": 1796854965.4429557, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796855102.603866, "event": "farm_variety", "keep": 37, "crops": ["POD_SWEET", "GRASS_WHEAT_CAVE", "GRASS_TAIL_PIG"]});
+dfEvent({"time": 1796855103.0830724, "event": "direct_jobs", "added": {"brew_plants": 2}, "missing": [], "drink": 2027});
+dfEvent({"time": 1796855107.981991, "event": "squad_changed", "squad": {"id": 341, "members": 40, "name": "The Violences of War", "wanted": 40}, "added": ["Ral \u00eetonsazir \"Hallbridge\", Craftsdwarf"]});
+dfEvent({"time": 1796855107.9882772, "event": "reserve_called_up", "names": ["Ral \u00eetonsazir \"Hallbridge\", Craftsdwarf"]});
+dfEvent({"time": 1796855109.3794174, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796855117.2233946, "event": "story_beat", "beat": {"n": 4375, "kind": "death", "year": 265, "tick": 218638, "text": "Etur Asturr\u00efth the administrator was found drained of blood.", "who": [19630]}});
+dfEvent({"time": 1796855186.7793257, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The season plan and fortress charter emphasize expanding stone and drink sources, reinforcing defenses, and ensuring safety. Automation is critical to managing the current high food and drink per dwarf while preparing for future growth. The book of grudges repeatedly warns about drink shortages and the need for automation to monitor and brew drinks when stocks fall below two per dwarf. With the recent death of Etur Asturr\u00efth the administrator from drain blood, automation can help prevent similar"}, "dry_run": false});
+dfEvent({"time": 1796855262.569124, "event": "story_requested", "story": "tidings-bloodless-265-218638", "story_kind": "tidings"});
+dfEvent({"time": 1796855264.3743548, "event": "moods", "bands": {"content": 9, "getting_by": 48, "miserable": 8, "unhappy": 10}, "mean_stress": 12309, "needs": [["CraftObject", 52], ["MartialTraining", 49], ["AcquireObject", 41], ["BeWithFriends", 38], ["DrinkAlcohol", 33]], "bad_thoughts": [["NeedsUnfulfilled", 189], ["SawDeadBody", 32], ["Rest", 20], ["Argument", 18], ["MajorInjuries", 18]]});
+dfEvent({"time": 1796855349.7224898, "event": "direct_jobs", "added": {"brew_plants": 2}, "missing": [], "drink": 2027});
+dfEvent({"time": 1796855495.5699282, "event": "farm_threshold", "was": 3973, "now": 3990, "citizens": 75});
+dfEvent({"time": 1796855647.2760792, "event": "story_requested", "story": "dispatch-265-221263", "story_kind": "dispatch"});
+dfEvent({"time": 1796855715.5065854, "event": "institutions_missing", "missing": ["3 halls without staff", "5 petitions unanswered"]});
+dfEvent({"time": 1796855719.6025715, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796855882.0868142, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The season plan and fortress charter prioritize expanding stone and drink sources, but automation is critical to ensure efficient production of drink and food, especially with the current drink per dwarf at 26.9 (well below the 2 per dwarf threshold for brewing). The book of grudges repeatedly warns to brew immediately when drink falls below two per dwarf, and the survival blockers indicate that nearby water is frozen. Automation will help manage drink production, prevent shortages, and support "}, "dry_run": false});
