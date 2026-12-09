@@ -10579,3 +10579,14 @@ dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}
 dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
 dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1920});
 dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1920});
+dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1920});
+dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1920});
+dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796809456.5921898, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1948});
+dfEvent({"time": 1796809387.805356, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1920});
+dfEvent({"time": 1796809391.016824, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796809456.5921898, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 1948});
+dfEvent({"time": 1796809459.9540286, "event": "institutions_missing", "missing": ["3 halls without staff", "9 petitions unanswered"]});
