@@ -9495,3 +9495,6 @@ dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2
 dfEvent({"time": 1796779654.0067005, "event": "chronicle_fed", "beats": 3});
 dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2}, "missing": [], "drink": 2154});
 dfEvent({"time": 1796779654.0067005, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2}, "missing": [], "drink": 2154});
+dfEvent({"time": 1796779654.0067005, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796779730.4570513, "event": "water_access_observed", "status": "unreachable", "result": {"status": "no_site"}});
