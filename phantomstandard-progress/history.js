@@ -10280,3 +10280,7 @@ dfEvent({"time": 1796795791.756922, "event": "direct_jobs", "added": {"meal": 6}
 dfEvent({"time": 1796795796.1993382, "event": "dwarves_miserable", "names": ["Ingish Avuz\u00fbz \"Minegrowls\", Miner"]});
 dfEvent({"time": 1796795797.188557, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
 dfEvent({"time": 1796795798.1723416, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796795791.756922, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 2290});
+dfEvent({"time": 1796795796.1993382, "event": "dwarves_miserable", "names": ["Ingish Avuz\u00fbz \"Minegrowls\", Miner"]});
+dfEvent({"time": 1796795797.188557, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
+dfEvent({"time": 1796795798.1723416, "event": "chronicle_fed", "beats": 2});
