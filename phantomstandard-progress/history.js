@@ -11098,3 +11098,7 @@ dfEvent({"time": 1796813662.3305, "event": "direct_jobs", "added": {"meal": 6}, 
 dfEvent({"time": 1796813665.6508696, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
 dfEvent({"time": 1796813662.3305, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 2055});
 dfEvent({"time": 1796813665.6508696, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
+dfEvent({"time": 1796813662.3305, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 2055});
+dfEvent({"time": 1796813665.6508696, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
+dfEvent({"time": 1796813662.3305, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 2055});
+dfEvent({"time": 1796813665.6508696, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
