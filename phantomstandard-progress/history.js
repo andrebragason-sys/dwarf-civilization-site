@@ -10226,3 +10226,9 @@ dfEvent({"time": 1796791307.848077, "event": "water_access_observed", "status": 
 dfEvent({"time": 1796791309.518064, "event": "dwarves_miserable", "names": ["Oddom \u00f2nullanlar \"Mirrorbirds\", Mason"]});
 dfEvent({"time": 1796791311.0168984, "event": "medical_waiting", "needs": {"rq_immobilize": 7, "rq_traction": 7}});
 dfEvent({"time": 1796791311.473493, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796791240.3103104, "event": "direct_jobs", "added": {"brew_growths": 2, "brew_plants": 1, "meal": 6}, "missing": [], "drink": 2285});
+dfEvent({"time": 1796791244.072145, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54883, "id": 19634, "name": "Rovod Dod\u00f3ktarmid \"Claspblade\", Ghostly Cheesemaker", "queued": false}]});
+dfEvent({"time": 1796791307.848077, "event": "water_access_observed", "status": "unreachable", "result": {"status": "no_site"}});
+dfEvent({"time": 1796791309.518064, "event": "dwarves_miserable", "names": ["Oddom \u00f2nullanlar \"Mirrorbirds\", Mason"]});
+dfEvent({"time": 1796791311.0168984, "event": "medical_waiting", "needs": {"rq_immobilize": 7, "rq_traction": 7}});
+dfEvent({"time": 1796791311.473493, "event": "chronicle_fed", "beats": 3});
