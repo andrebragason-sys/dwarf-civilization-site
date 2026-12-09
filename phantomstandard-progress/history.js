@@ -9487,3 +9487,11 @@ dfEvent({"time": 1796783360.123454, "event": "story_beat", "beat": {"n": 2724, "
 dfEvent({"time": 1796783360.1656694, "event": "story_requested", "story": "dispatch-263-289433", "story_kind": "dispatch"});
 dfEvent({"time": 1796783409.8252957, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The fortress has met its immediate needs for food, drink, and safety, with the Deep Cellar's promise fulfilled and the underground farm secure. The lessons from fallen fortresses emphasize the importance of monitoring drink stocks and reinforcing defenses, both of which are already partially addressed. Automation is the next logical step to ensure long-term stability, efficiency, and safety. By prioritizing automation, the fortress can maintain its current state while preparing for future challe"}, "dry_run": false});
 dfEvent({"time": 1796783473.7101161, "event": "direct_jobs", "added": {"brew_growths": 12, "brew_plants": 10, "meal": 6}, "missing": [], "drink": 2230});
+dfEvent({"time": 1796783904.8163133, "event": "direct_jobs", "added": {"brew_growths": 12, "brew_plants": 12, "meal": 6}, "missing": [], "drink": 2206});
+dfEvent({"time": 1796783909.4504218, "event": "medical_dispatched", "jobs": [{"doctor": "Aban Berineth \"Earthencity\", Furnace Operator", "job": "DiagnosePatient", "patient": "Olon Bomrekn\u00e5zom \"Whippeddreamy\", Stonecutter"}]});
+dfEvent({"time": 1796783909.9038773, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796783910.0664527, "event": "stranded_released", "count": 11});
+dfEvent({"time": 1796783904.8163133, "event": "direct_jobs", "added": {"brew_growths": 12, "brew_plants": 12, "meal": 6}, "missing": [], "drink": 2206});
+dfEvent({"time": 1796783909.4504218, "event": "medical_dispatched", "jobs": [{"doctor": "Aban Berineth \"Earthencity\", Furnace Operator", "job": "DiagnosePatient", "patient": "Olon Bomrekn\u00e5zom \"Whippeddreamy\", Stonecutter"}]});
+dfEvent({"time": 1796783909.9038773, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796783910.0664527, "event": "stranded_released", "count": 11});
