@@ -10217,3 +10217,6 @@ dfEvent({"time": 1796803978.5513377, "event": "convicted", "crime_id": 234, "uni
 dfEvent({"time": 1796803979.3042898, "event": "guildhall_planned", "guilds": ["JEWELER"]});
 dfEvent({"time": 1796804044.1060278, "event": "story_requested", "story": "tidings-revelation-5380-264-066075", "story_kind": "tidings"});
 dfEvent({"time": 1796804044.6193814, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796804044.1060278, "event": "story_requested", "story": "tidings-revelation-5380-264-066075", "story_kind": "tidings"});
+dfEvent({"time": 1796804044.6193814, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796804514.58801, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The fortress has met its immediate needs for food, drink, and safety, with the Deep Cellar's promise fulfilled and the underground farm plot secured. The season plan emphasizes maintaining stability and reinforcing defenses. Automation is the most efficient way to ensure ongoing stability, monitor drink stocks, and prepare for potential threats. Given the recent focus on automation and the lack of urgent unmet needs, continuing automation is the logical choice to maintain the fortress's security"}, "dry_run": false});
