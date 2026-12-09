@@ -9307,3 +9307,9 @@ dfEvent({"time": 1796776762.1939263, "event": "direct_jobs", "added": {"brew_pla
 dfEvent({"time": 1796776762.1939263, "event": "direct_jobs", "added": {"brew_plants": 1}, "missing": [], "drink": 2069});
 dfEvent({"time": 1796776762.1939263, "event": "direct_jobs", "added": {"brew_plants": 1}, "missing": [], "drink": 2069});
 dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
+dfEvent({"time": 1796776833.1523952, "event": "direct_jobs", "added": {"brew_growths": 1, "meal": 2}, "missing": [], "drink": 2069});
