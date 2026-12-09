@@ -9493,3 +9493,5 @@ dfEvent({"time": 1796779586.0420406, "event": "stall", "year": 263, "tick": 2500
 dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2}, "missing": [], "drink": 2154});
 dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2}, "missing": [], "drink": 2154});
 dfEvent({"time": 1796779654.0067005, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796779650.3916154, "event": "direct_jobs", "added": {"meal": 2}, "missing": [], "drink": 2154});
+dfEvent({"time": 1796779654.0067005, "event": "chronicle_fed", "beats": 3});
