@@ -10678,3 +10678,8 @@ dfEvent({"time": 1796816402.7059119, "event": "direct_jobs", "added": {"meal": 6
 dfEvent({"time": 1796816406.2010233, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
 dfEvent({"time": 1796816402.7059119, "event": "direct_jobs", "added": {"meal": 6, "paper": 3}, "missing": [], "drink": 2040});
 dfEvent({"time": 1796816406.2010233, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
+dfEvent({"time": 1796816402.7059119, "event": "direct_jobs", "added": {"meal": 6, "paper": 3}, "missing": [], "drink": 2040});
+dfEvent({"time": 1796816406.2010233, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
+dfEvent({"time": 1796816489.9362144, "event": "direct_jobs", "added": {"brew_growths": 2, "brew_plants": 2, "meal": 6, "paper": 3}, "missing": [], "drink": 2039});
+dfEvent({"time": 1796816493.8218699, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 54173, "id": 17939, "name": "Zas Zustashrig\u00f2th \"Ancientcrafted\", Ghostly Stoneworker", "queued": false}]});
+dfEvent({"time": 1796816495.8895135, "event": "story_requested", "story": "entry-264-173018", "story_kind": "entry"});
