@@ -9537,3 +9537,4 @@ dfEvent({"time": 1796785252.177813, "event": "institutions_council", "order": ["
 dfEvent({"time": 1796785257.1248274, "event": "chronicle_fed", "beats": 22});
 dfEvent({"time": 1796785257.931947, "event": "books_season", "works": 126, "scholars": 6, "bookcases": 16, "blank": 12});
 dfEvent({"time": 1796785297.3599281, "event": "season_council", "by": "council", "choices": {"focus": "building", "crews": 5, "mine_pace": "normal", "veins": "all", "great_work": "start", "decoration": "character", "trade_goods": 1.25, "furniture": 1, "drinkware": 1, "brewers": "normal", "cavern": "slayers", "visitors": "full", "wings": ["storage", "homes", "workshops"], "shift_leaning": "depth", "shift_by": 10, "reason": "the season's focus on building and the need to expand deeper for resources justify increasing the delving leaning"}});
+dfEvent({"time": 1796785689.3950784, "event": "story_requested", "story": "season-263-2", "story_kind": "season"});
