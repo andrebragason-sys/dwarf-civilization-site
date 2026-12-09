@@ -12813,3 +12813,5 @@ dfEvent({"time": 1796853073.5938385, "event": "diary_entry", "entry_kind": "entr
 dfEvent({"time": 1796853075.3143845, "event": "diary_entry", "entry_kind": "entry", "date": "27 Galena, year 265", "writer": "Claude"});
 dfEvent({"time": 1796853076.829805, "event": "dwarf_page", "author": "Oddom \u00f2nullanlar the captain of the guard", "date": "1 Limestone, year 265", "writer": "Claude"});
 dfEvent({"time": 1796853078.8713884, "event": "story_sent_back", "story": "season-265-1", "problems": ["repeats earlier stories word for word: \"a digging order was cancelled when the\"; \"cancelled when the miners struck damp stone\". Say it fresh."]});
+dfEvent({"time": 1796853080.9243364, "event": "direct_jobs", "added": {"cut_gems": 3, "meal": 6, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2022});
+dfEvent({"time": 1796853089.450763, "event": "story_beat", "beat": {"n": 4321, "kind": "threat", "year": 265, "tick": 204165, "text": "Ebbak Oprin, Human Beast Hunter is visiting.", "who": []}});
