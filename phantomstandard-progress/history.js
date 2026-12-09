@@ -9441,3 +9441,6 @@ dfEvent({"time": 1796781666.2239704, "event": "direct_jobs", "added": {"brew_gro
 dfEvent({"time": 1796781735.5075927, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 1, "meal": 6, "paper": 3, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2182});
 dfEvent({"time": 1796781666.2239704, "event": "direct_jobs", "added": {"brew_growths": 5, "brew_plants": 7, "meal": 6}, "missing": [], "drink": 2191});
 dfEvent({"time": 1796781735.5075927, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 1, "meal": 6, "paper": 3, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2182});
+dfEvent({"time": 1796781735.5075927, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 1, "meal": 6, "paper": 3, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2182});
+dfEvent({"time": 1796781735.5075927, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 1, "meal": 6, "paper": 3, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2182});
+dfEvent({"time": 1796781735.5075927, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 1, "meal": 6, "paper": 3, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2182});
