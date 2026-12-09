@@ -10282,3 +10282,8 @@ dfEvent({"time": 1796806327.7326286, "event": "medical_dispatched", "jobs": [{"d
 dfEvent({"time": 1796806328.0155437, "event": "chronicle_fed", "beats": 1});
 dfEvent({"time": 1796806395.6668093, "event": "grave_tidings", "grave": "bloodshed", "title": "Two More by Our Own", "date": "24 Slate, year 264", "writer": "Claude"});
 dfEvent({"time": 1796806398.348512, "event": "direct_jobs", "added": {"meal": 6}, "missing": [], "drink": 2009});
+dfEvent({"time": 1796806845.7037687, "event": "story_beat", "beat": {"n": 3065, "kind": "threat", "year": 264, "tick": 88287, "text": "Fighting in the fortress. The first report: The siege operator attacks the guineahen but She jumps away!", "who": []}});
+dfEvent({"time": 1796806845.7070882, "event": "story_beat", "beat": {"n": 3065, "kind": "threat", "year": 264, "tick": 88292, "text": "The siege operator falls over.", "who": []}});
+dfEvent({"time": 1796806845.707853, "event": "story_beat", "beat": {"n": 3066, "kind": "threat", "year": 264, "tick": 88293, "text": "The guineahen snatches at the siege operator in the left lower arm with her first toe, left foot, bruising the muscle through the x(-hemp dress-)x!", "who": []}});
+dfEvent({"time": 1796806845.7084603, "event": "story_beat", "beat": {"n": 3067, "kind": "threat", "year": 264, "tick": 88293, "text": "Geshud Oddomshorast, Siege Operator: Can it all end so quickly?  Begone fear!", "who": []}});
+dfEvent({"time": 1796806845.7655122, "event": "story_requested", "story": "dispatch-264-088317", "story_kind": "dispatch"});
