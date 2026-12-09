@@ -1,0 +1,1 @@
+dfEvent({"time": 1796326013.9636552, "event": "ollama_excavation_decision", "decision": {"action": "excavate_starter", "plan_id": "1", "reason": "No concrete issues identified in the candidate experiences, and the plan meets the required 55-tile layout for a starter excavation."}, "dry_run": true});
