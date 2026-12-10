@@ -16177,3 +16177,5 @@ dfEvent({"time": 1796935702.3372085, "event": "squads_stood_down", "squads": [{"
 dfEvent({"time": 1796935702.4167929, "event": "moods", "bands": {"content": 7, "getting_by": 70, "miserable": 1, "unhappy": 7}, "mean_stress": 15818, "needs": [["AcquireObject", 73], ["EatGoodMeal", 64], ["MartialTraining", 55], ["CraftObject", 41], ["PrayOrMeditate", 34]], "bad_thoughts": [["NeedsUnfulfilled", 203], ["Miasma", 74], ["Argument", 24], ["MajorInjuries", 23], ["GhostHaunt", 22]]});
 dfEvent({"time": 1796935702.6259732, "event": "hunters", "started": ["Zon Iladil Bis\u00f3l \"Wordswalled the Peaceful\", Stoneworker"], "stopped": [], "want": 2});
 dfEvent({"time": 1796935703.8441384, "event": "medical_staff", "added": [{"name": "Athel Aristmonom \"Assaultpapers\", Doctor", "role": "doctor"}, {"name": "Udib Melbil\u00f6gred \"Tomeswamps\", Doctor", "role": "doctor"}]});
+dfEvent({"time": 1796935770.5927966, "event": "squads_stood_down", "squads": [{"members": [], "squad": 358, "volunteers": false}], "surplus": 1});
+dfEvent({"time": 1796935771.2198372, "event": "chronicle_fed", "beats": 2});
