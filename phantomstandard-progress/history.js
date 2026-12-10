@@ -14872,3 +14872,6 @@ dfEvent({"time": 1796910719.2153625, "event": "medical_staff", "added": [{"name"
 dfEvent({"time": 1796910725.9964097, "event": "job_copies_dropped", "count": 144, "jobs": 262});
 dfEvent({"time": 1796910791.7215815, "event": "institutions_missing", "missing": ["3 halls without staff", "6 petitions unanswered"]});
 dfEvent({"time": 1796910792.494832, "event": "medical_staff", "added": [{"name": "Athel Aristmonom \"Assaultpapers\", Doctor", "role": "doctor"}]});
+dfEvent({"time": 1796910792.9726667, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796910793.4287684, "event": "interrogation_begun", "subject": "Ameli Nonuula \"Crewedgrowl\", lord", "officer": "Oddom \u00f2nullanlar \"Mirrorbirds\", captain of the guard", "tells": ["a practised liar"]});
+dfEvent({"time": 1796910793.989236, "event": "job_copies_dropped", "count": 128, "jobs": 249});
