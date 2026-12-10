@@ -15235,3 +15235,8 @@ dfEvent({"time": 1796917885.5158625, "event": "squads_stood_down", "squads": [{"
 dfEvent({"time": 1796917886.032026, "event": "chronicle_fed", "beats": 1});
 dfEvent({"time": 1796917886.4639797, "event": "story_requested", "story": "entry-267-092525", "story_kind": "entry"});
 dfEvent({"time": 1796917952.4040735, "event": "institutions_missing", "missing": ["3 halls without staff", "9 petitions unanswered"]});
+dfEvent({"time": 1796918017.9580543, "event": "diary_entry", "entry_kind": "entry", "date": "22 Felsite, year 267", "writer": "Claude"});
+dfEvent({"time": 1796918018.7434647, "event": "direct_jobs", "added": {"soap": 1}, "missing": [], "drink": 2512});
+dfEvent({"time": 1796918084.3820221, "event": "direct_jobs", "added": {"bolts": 1, "crossbow": 1}, "missing": [], "drink": 2513});
+dfEvent({"time": 1796918086.3931932, "event": "squads_stood_down", "squads": [{"members": [], "squad": 358, "volunteers": false}], "surplus": 1});
+dfEvent({"time": 1796918086.7075696, "event": "hunters", "started": ["Stinth\u00e4d Stibmernish \"Shoretrade\", Wax Worker"], "stopped": [], "want": 2});
