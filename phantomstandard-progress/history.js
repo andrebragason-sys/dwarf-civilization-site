@@ -18259,3 +18259,7 @@ dfEvent({"time": 1796975470.6756766, "event": "epitaph_written", "dwarf": "Kosot
 dfEvent({"time": 1796975471.675924, "event": "epitaph_written", "dwarf": "Nish Kadoluvar the axe lord", "writer": "Claude"});
 dfEvent({"time": 1796975472.883514, "event": "epitaph_written", "dwarf": "Zefon Matulducim the axedwarf", "writer": "Claude"});
 dfEvent({"time": 1796975540.0220945, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796975603.2322037, "event": "story_requested", "story": "tidings-siege-269-016327", "story_kind": "tidings"});
+dfEvent({"time": 1796975743.1725256, "event": "grave_tidings", "grave": "siege", "title": "Twenty Slabs in Granite", "date": "14 Granite, year 269", "writer": "Claude"});
+dfEvent({"time": 1796975746.475688, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796975786.0630047, "event": "ollama_priority_decision", "decision": {"focus": "expansion", "reason": "The fortress has met its food and drink needs, and the current goal is to 'grow and endure.' Expansion is the next logical step to increase population and resources. The lessons from fallen fortresses emphasize securing drink sources and reinforcing defenses, which are already addressed. The season plan and fortress charter align with growth and endurance. Expansion will allow for more labor, better resource management, and long-term stability. The recent choices show a pattern of alternating be"}, "dry_run": false});
