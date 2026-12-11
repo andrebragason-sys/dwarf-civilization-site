@@ -18281,3 +18281,12 @@ dfEvent({"time": 1796977233.2711358, "event": "ollama_priority_decision", "decis
 dfEvent({"time": 1796977643.6487947, "event": "medical_staff", "added": [{"name": "Athel Aristmonom \"Assaultpapers\", Doctor", "role": "doctor"}]});
 dfEvent({"time": 1796977643.6492674, "event": "medical_dispatched", "jobs": [{"doctor": "Udib Melbil\u00f6gred \"Tomeswamps\", Doctor", "job": "SetBone", "patient": "Nil Nimarerib \"Pathgorge\", Axedwarf"}, {"doctor": "Urdim Idenlaltur \"Paddledcovers\", Diagnoser", "job": "DiagnosePatient", "patient": "Asob Nekutmebzuth \"Secretoars\", Wrestler"}]});
 dfEvent({"time": 1796977644.9378614, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796977795.8637521, "event": "threat_over"});
+dfEvent({"time": 1796977796.1831882, "event": "refuse_orders", "orders": {"gather_refuse_outside": "on"}});
+dfEvent({"time": 1796977796.1836529, "event": "refuse_unforbidden", "count": 1505, "kinds": {"SHOES": 461, "GLOVES": 378, "PANTS": 178, "ARMOR": 175}});
+dfEvent({"time": 1796977796.1841533, "event": "refuse_dumped", "marked": 150, "waiting": 156});
+dfEvent({"time": 1796977796.42289, "event": "chronicle_fed", "beats": 7});
+dfEvent({"time": 1796977860.035199, "event": "vitals_alarm", "what": "speed", "words": "the game is crawling: 152 game steps a minute (below 400)", "jobs": 276, "speed": 152});
+dfEvent({"time": 1796977868.097871, "event": "story_beat", "beat": {"n": 6524, "kind": "threat", "year": 269, "tick": 25326, "text": "Goden Cilobnirmek, Siege Engineer cancels Sleep: Could not find path.", "who": []}});
+dfEvent({"time": 1796977910.080758, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The survival blockers indicate that nearby water is frozen, and the underground well is waiting for trapparts, which are likely needed to access or repair the well. While drink stocks are currently sufficient (15.0 per dwarf), the lessons from fallen fortresses and the book of grudges emphasize the need to monitor drink stocks and brew immediately when they fall below two per dwarf. Automation can help ensure that brewing and supply management are handled efficiently, especially if the well issu"}, "dry_run": false});
+dfEvent({"time": 1796977976.8926373, "event": "refuse_dumped", "marked": 144, "waiting": 300});
