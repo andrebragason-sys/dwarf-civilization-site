@@ -17105,3 +17105,13 @@ dfEvent({"time": 1796953948.0326853, "event": "direct_jobs", "added": {"collect_
 dfEvent({"time": 1796953951.3484554, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 53792, "id": 17627, "name": "K\u00fbbuk Cogkab \"Bootnamed\", Ghostly Wrestler", "queued": true}, {"hf": 54149, "id": 17912, "name": "Oddom Cogebal \"Bootrevered\", Ghostly Axe Lord", "queued": true}, {"hf": 54917, "id": 19726, "name": "Zasit Kodkonos \"Blottedbrass\", Ghostly Marksdwarf", "queued": false}, {"hf": 55035, "id": 20064, "name": "Vutok Usennish \"Helpedtrades\", Ghostly Recruit", "queued": false}]});
 dfEvent({"time": 1796954015.4193664, "event": "direct_jobs", "added": {"collect_sand": 2}, "missing": [], "drink": 2294});
 dfEvent({"time": 1796954018.1057453, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1796954087.7031837, "event": "occasion_page_asked", "occasion": "a new post", "author": "Th\u00eekut N\u00efngrimtar the wrestler"});
+dfEvent({"time": 1796954088.4751306, "event": "direct_jobs", "added": {"collect_sand": 2}, "missing": [], "drink": 2299});
+dfEvent({"time": 1796954091.0953321, "event": "hunters", "started": ["Zon Iladil Bis\u00f3l \"Wordswalled the Peaceful\", Stoneworker"], "stopped": [], "want": 3});
+dfEvent({"time": 1796954156.1213672, "event": "direct_jobs", "added": {"collect_sand": 2, "trousers": 1}, "missing": [], "drink": 2304});
+dfEvent({"time": 1796954222.0803463, "event": "dwarf_page", "author": "Th\u00eekut N\u00efngrimtar the wrestler", "date": "8 Galena, year 268", "writer": "Claude"});
+dfEvent({"time": 1796954223.296223, "event": "direct_jobs", "added": {"collect_sand": 2, "shoes": 1}, "missing": [], "drink": 2309});
+dfEvent({"time": 1796954226.409772, "event": "memorials_queued", "count": 3, "ghosts": [{"hf": 53792, "id": 17627, "name": "K\u00fbbuk Cogkab \"Bootnamed\", Ghostly Wrestler", "queued": false}, {"hf": 54149, "id": 17912, "name": "Oddom Cogebal \"Bootrevered\", Ghostly Axe Lord", "queued": false}, {"hf": 54917, "id": 19726, "name": "Zasit Kodkonos \"Blottedbrass\", Ghostly Marksdwarf", "queued": false}, {"hf": 55035, "id": 20064, "name": "Vutok Usennish \"Helpedtrades\", Ghostly Recruit", "queued": false}]});
+dfEvent({"time": 1796954226.6389463, "event": "medical_staff", "added": [{"name": "Led Sterusst\u00e2kud \"Drivemachines\", Stoneworker", "role": "doctor"}, {"name": "Asmel M\u00f6rulurvad \"Pageseal\", Bone Doctor", "role": "doctor"}, {"name": "Urdim Idenlaltur \"Paddledcovers\", Diagnoser", "role": "doctor"}]});
+dfEvent({"time": 1796954290.5472972, "event": "direct_jobs", "added": {"collect_sand": 2}, "missing": [], "drink": 2309});
+dfEvent({"time": 1796954293.1787348, "event": "chronicle_fed", "beats": 2});
