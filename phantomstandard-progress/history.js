@@ -17434,3 +17434,12 @@ dfEvent({"time": 1796960976.8531706, "event": "direct_jobs", "added": {"collect_
 dfEvent({"time": 1796960979.303162, "event": "herd_culled", "marked": [{"id": 20847, "kind": "PIG", "male": false}]});
 dfEvent({"time": 1796960979.3774245, "event": "hunters", "started": ["Led Ottanber \"Mindfulearthen\", Farmer"], "stopped": [], "want": 4});
 dfEvent({"time": 1796960980.2639925, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 53792, "id": 17627, "name": "K\u00fbbuk Cogkab \"Bootnamed\", Ghostly Wrestler", "queued": true}, {"hf": 54149, "id": 17912, "name": "Oddom Cogebal \"Bootrevered\", Ghostly Axe Lord", "queued": true}, {"hf": 54917, "id": 19726, "name": "Zasit Kodkonos \"Blottedbrass\", Ghostly Marksdwarf", "queued": false}, {"hf": 55035, "id": 20064, "name": "Vutok Usennish \"Helpedtrades\", Ghostly Recruit", "queued": false}]});
+dfEvent({"time": 1796961044.4658284, "event": "direct_jobs", "added": {"collect_sand": 1, "shirt": 1}, "missing": [], "drink": 2009});
+dfEvent({"time": 1796961111.0598254, "event": "diary_entry", "entry_kind": "dispatch", "date": "23 Sandstone, year 268", "writer": "Claude"});
+dfEvent({"time": 1796961112.18333, "event": "direct_jobs", "added": {"collect_sand": 2}, "missing": [], "drink": 2008});
+dfEvent({"time": 1796961114.5259793, "event": "hunters", "started": ["Led Ottanber \"Mindfulearthen\", Farmer"], "stopped": [], "want": 4});
+dfEvent({"time": 1796961114.669235, "event": "institutions_missing", "missing": ["3 halls without staff", "4 petitions unanswered"]});
+dfEvent({"time": 1796961115.7697902, "event": "medical_staff", "added": [{"name": "Athel Aristmonom \"Assaultpapers\", Doctor", "role": "doctor"}, {"name": "Asmel M\u00f6rulurvad \"Pageseal\", Bone Doctor", "role": "doctor"}, {"name": "Urdim Idenlaltur \"Paddledcovers\", Diagnoser", "role": "doctor"}]});
+dfEvent({"time": 1796961179.3290892, "event": "direct_jobs", "added": {"collect_sand": 2}, "missing": [], "drink": 2006});
+dfEvent({"time": 1796961181.3120096, "event": "memorials_queued", "count": 3, "ghosts": [{"hf": 53792, "id": 17627, "name": "K\u00fbbuk Cogkab \"Bootnamed\", Ghostly Wrestler", "queued": false}, {"hf": 54149, "id": 17912, "name": "Oddom Cogebal \"Bootrevered\", Ghostly Axe Lord", "queued": false}, {"hf": 54917, "id": 19726, "name": "Zasit Kodkonos \"Blottedbrass\", Ghostly Marksdwarf", "queued": false}, {"hf": 55035, "id": 20064, "name": "Vutok Usennish \"Helpedtrades\", Ghostly Recruit", "queued": false}]});
+dfEvent({"time": 1796961181.5524838, "event": "chronicle_fed", "beats": 1});
