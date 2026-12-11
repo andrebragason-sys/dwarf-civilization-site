@@ -18789,3 +18789,11 @@ dfEvent({"time": 1796986275.892034, "event": "grave_tidings", "grave": "madness"
 dfEvent({"time": 1796986277.5544086, "event": "diary_entry", "entry_kind": "entry", "date": "10 Hematite, year 269", "writer": "Claude"});
 dfEvent({"time": 1796986278.750278, "event": "direct_jobs", "added": {"collect_sand": 1, "stone_crafts": 1}, "missing": [], "drink": 1188});
 dfEvent({"time": 1796986281.712134, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1796986346.4947898, "event": "season_chapter_written", "path": "phantomstandard-progress\\chronicles\\season-269-0.txt", "writer": "Claude"});
+dfEvent({"time": 1796986347.7009265, "event": "direct_jobs", "added": {"collect_sand": 2, "render_fat": 1, "slurry": 1, "stone_coffin": 1}, "missing": [], "drink": 1192});
+dfEvent({"time": 1796986350.626024, "event": "institutions_missing", "missing": ["3 halls without staff", "4 petitions unanswered"]});
+dfEvent({"time": 1796986351.684639, "event": "medical_staff", "added": [{"name": "Udib Melbil\u00f6gred \"Tomeswamps\", Doctor", "role": "doctor"}, {"name": "Nomal Inodozsit \"Gatecrabs\", Gem Setter", "role": "doctor"}]});
+dfEvent({"time": 1796986415.8342092, "event": "direct_jobs", "added": {"collect_sand": 1, "stone_coffin": 1, "stone_crafts": 2}, "missing": [], "drink": 1192});
+dfEvent({"time": 1796986417.1257658, "event": "room_progress", "room": "tavern", "status": "digging", "detail": {"built": 0, "left": 1, "placed": 0, "slots": 11, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1796986418.4168901, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1796986418.8565247, "event": "furniture_placed", "count": 1});
