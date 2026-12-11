@@ -18207,3 +18207,15 @@ dfEvent({"time": 1796973790.7404993, "event": "threat_answered", "stance": "figh
 dfEvent({"time": 1796973806.728683, "event": "squad_training_plan", "squads": [{"every": 6, "id": 341, "level": 10.8}, {"every": 3, "id": 356, "level": 7.7}, {"every": 2, "id": 358, "level": 4.1}, {"every": 2, "id": 363, "level": 0.9}, {"every": 2, "id": 362, "level": 2.3}]});
 dfEvent({"time": 1796973810.2885456, "event": "refuse_unforbidden", "count": 29, "kinds": {"GLOVES": 10, "ARMOR": 4, "PANTS": 4, "SHOES": 4}});
 dfEvent({"time": 1796973827.8767912, "event": "chronicle_fed", "beats": 52});
+dfEvent({"time": 1796973993.8648167, "event": "chronicle_fed", "beats": 4});
+dfEvent({"time": 1796973994.0003815, "event": "vitals_alarm", "what": "speed", "words": "the game is crawling: 93 game steps a minute (below 400)", "jobs": 158, "speed": 93});
+dfEvent({"time": 1796974066.6647098, "event": "story_beat", "beat": {"n": 6469, "kind": "threat", "year": 269, "tick": 18392, "text": "At\u00edr Nishmonom, Siege Operator cancels Store item in bin: Drop-off inaccessible.", "who": []}});
+dfEvent({"time": 1796974099.620238, "event": "ollama_priority_decision", "decision": {"focus": "expansion", "reason": "The fortress has met its food and drink needs, and the current goal is to 'grow and endure.' Expansion is the next logical step to increase population and resources. The lessons from fallen fortresses emphasize securing drink sources and reinforcing defenses, which are already addressed. The season plan and fortress charter align with growth and endurance. Expansion will allow for more labor, better resource management, and long-term stability. The recent choices have focused on automation, but "}, "dry_run": false});
+dfEvent({"time": 1796974180.1758692, "event": "chronicle_fed", "beats": 4});
+dfEvent({"time": 1796974263.1598372, "event": "dwarves_miserable", "names": ["At\u00edr Libashmat \"Axebent\", Dwarven Child"]});
+dfEvent({"time": 1796974267.0669534, "event": "halls_staffed", "added": [{"hall": "The White Face", "kind": "INN_TAVERN", "name": "Cerol \u00f2nulunib \"Mirrorrags\", Engraver", "occupation": "PERFORMER", "skill": 4}, {"hall": "The Cerulean Planet", "kind": "LIBRARY", "name": "Tobul Idag \"Rocksdaubed\", Scribe", "occupation": "SCHOLAR", "skill": 0}, {"hall": "The Girdled Idleness", "kind": "LIBRARY", "name": "S\u00e5kzul Solonk\u00fbbuk \"Flaglanced\", Planter", "occupation": "SCHOLAR", "skill": 0}], "released": [1475, 1474, 1471]});
+dfEvent({"time": 1796974285.2898057, "event": "medical_staff", "added": [{"name": "Asmel M\u00f6rulurvad \"Pageseal\", Bone Doctor", "role": "doctor"}]});
+dfEvent({"time": 1796974371.5508893, "event": "chronicle_fed", "beats": 7});
+dfEvent({"time": 1796974456.5467556, "event": "drill_level", "level": "light", "waiting": 12, "spar_week": 0});
+dfEvent({"time": 1796974527.5910223, "event": "chronicle_fed", "beats": 4});
+dfEvent({"time": 1796974693.5850108, "event": "chronicle_fed", "beats": 2});
