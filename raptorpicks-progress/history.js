@@ -1,0 +1,17 @@
+dfEvent({"time": 1797113773.408115, "event": "github_push", "fort": "region8|2188", "ok": true, "output": "Everything up-to-date"});
+dfEvent({"time": 1797113773.5236924, "event": "offices_filled", "assigned": [{"code": "MANAGER", "id": 16703, "name": "`Karlina' Stinth\ufffdd\ufffdm\ufffdz \"Theaterbelt\", manager"}, {"code": "BOOKKEEPER", "id": 16705, "name": "`Petur' Dod\ufffdkmedtob \"Claspedblockade\", bookkeeper"}, {"code": "BROKER", "id": 16704, "name": "`Magnhildur' Asmelisak \"Merchantspatters\", broker"}]});
+dfEvent({"time": 1797113773.614464, "event": "core_site_chosen", "start": {"x": 49, "y": 46, "z": 129}, "dir": [1, 0]});
+dfEvent({"time": 1797113773.673392, "event": "core_progress", "status": "digging"});
+dfEvent({"time": 1797113773.8131318, "event": "water_access_observed", "status": "unreachable", "result": {"above": {"x": 62, "y": 46, "z": 129}, "status": "candidate", "water": {"x": 63, "y": 46, "z": 128}}});
+dfEvent({"time": 1797113773.813961, "event": "thirst_emergency", "active": false});
+dfEvent({"time": 1797113773.9110749, "event": "well_approach_chosen", "approach": "tunnel", "reason": "the only possible approach here", "options": ["tunnel"]});
+dfEvent({"time": 1797113774.0398498, "event": "miners_added", "added": [{"id": 16707, "name": "`Ragnar' Gadantirist \"Honestrims\", Farmer", "via": "work detail"}]});
+dfEvent({"time": 1797113774.0424266, "event": "well_progress", "status": "exploring_down", "approach": "tunnel", "detail": {"kind": "tunnel", "levels": 1, "phase": "down", "seconds": 0.0, "status": "exploring_down"}});
+dfEvent({"time": 1797113833.741928, "event": "season_plan", "plan": {"order": ["storage", "farm", "office", "depot", "trade_goods"], "stock": {"survival": 2.0, "living": 1.5, "storage": 1.5, "trade": 1.0}, "reason": "Prioritize storage and farming to secure water and food, as last season's lessons emphasize drink security and rot prevention. Stock more survival goods to avoid thirst-related collapse, and prepare for trade and office needs once basics are secure."}});
+dfEvent({"time": 1797113833.7426777, "event": "goal_changed", "goal": "water", "previous": null});
+dfEvent({"time": 1797113834.0371103, "event": "farm_threshold", "was": 50, "now": 90, "citizens": 7});
+dfEvent({"time": 1797113834.1050365, "event": "farm_variety", "keep": 30, "crops": ["POD_SWEET", "GRASS_WHEAT_CAVE", "GRASS_TAIL_PIG"]});
+dfEvent({"time": 1797113834.1055539, "event": "supply_blocked", "reasons": ["a mechanism needs hard stone and the fort has none above the aquifer"]});
+dfEvent({"time": 1797113834.3808382, "event": "harvest_designated", "target": 56, "receipt": {"available": 90, "citizens": 7, "designated": 41, "marked": 41, "plants": 15, "status": "observed"}});
+dfEvent({"time": 1797113834.515214, "event": "moods", "bands": {"content": 0, "getting_by": 7, "miserable": 0, "unhappy": 0}, "mean_stress": -4718, "needs": [], "bad_thoughts": [["JoinConflict", 6], ["Conflict", 3], ["PesteredVermin", 1]]});
+dfEvent({"time": 1797113834.9433784, "event": "institutions_missing", "missing": ["no sheriff", "no captain of the guard", "no jail", "no refuse dump"]});

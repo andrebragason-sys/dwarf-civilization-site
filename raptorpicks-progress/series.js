@@ -1,0 +1,1 @@
+dfSeries({"points": [{"g": 250.04594742063492, "citizens": 7, "drink": 76, "food": 50}], "deaths": [], "births": [], "focus": [], "ledger": [], "mood": [{"content": 0, "getting_by": 7, "unhappy": 0, "miserable": 0, "g": 250.04594742063492}], "mood_now": {"content": 0, "getting_by": 7, "unhappy": 0, "miserable": 0}});
