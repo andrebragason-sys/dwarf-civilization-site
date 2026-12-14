@@ -7648,3 +7648,15 @@ dfEvent({"time": 1797203709.2337546, "event": "autonomy_retry_scheduled", "error
 dfEvent({"time": 1797203769.3280904, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
 dfEvent({"time": 1797203829.3999424, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
 dfEvent({"time": 1797203889.4793572, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797203949.5487683, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204009.642585, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204069.714902, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204129.806091, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204189.8784583, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204249.9547298, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204310.0266635, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204370.0951371, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204430.1717863, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204490.270284, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204550.3713956, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797204610.4686346, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
