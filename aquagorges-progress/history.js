@@ -205,3 +205,11 @@ dfEvent({"time": 1796567449.584668, "event": "story_beat", "beat": {"n": 41, "ki
 dfEvent({"time": 1796567449.584947, "event": "story_beat", "beat": {"n": 42, "kind": "announcement", "year": 251, "tick": 326910, "text": "Onget Soldoiled has assumed the position of expedition leader of The Everlasting Mine.", "who": []}});
 dfEvent({"time": 1796567825.1032748, "event": "lessons_review", "review_kind": "post_mortem", "lessons": ["Secure at least one drink source before allowing dwarves to settle.", "Brew drinks immediately when drink stocks fall below five.", "Prioritize building underground wells over surface water sources in winter."], "path": "aquagorges-progress\\post-mortems\\post_mortem-year-251.md"});
 dfEvent({"time": 1796567911.3731077, "event": "diary_entry", "entry_kind": "dispatch", "date": "21 Moonstone, year 251"});
+dfEvent({"time": 1797303275.3821595, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303279.5094414, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303298.2931275, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303314.2085543, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303331.9856718, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303333.46307, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303334.9655702, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797303339.6275227, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
