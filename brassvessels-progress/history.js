@@ -7958,3 +7958,15 @@ dfEvent({"time": 1797378532.5185983, "event": "epitaph_written", "dwarf": "Kivis
 dfEvent({"time": 1797378533.269704, "event": "grave_tidings", "grave": "bloodshed", "title": "No Breath for Kivish", "date": "17 Moonstone, year 263", "writer": "Claude"});
 dfEvent({"time": 1797378536.0449708, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 6, "collect_sand": 2, "smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3324});
 dfEvent({"time": 1797378540.1994212, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 431, "flows": 20195});
+dfEvent({"time": 1797378571.9879854, "event": "story_beat", "beat": {"n": 1943, "kind": "threat", "year": 263, "tick": 362004, "text": "Atu Urarkastrag, Goblin Snatcher is visiting.", "who": []}});
+dfEvent({"time": 1797378572.2032404, "event": "stall", "year": 263, "tick": 363201, "written_at": 1797378572.2028224, "stall": "unreachable:95,65,131,95,66,131,95,67,131", "text": "3 tiles marked for digging could not be reached by any dwarf for a day (e.g. 95,67,131, 95,66,131, 95,65,131).", "remedy": "Their designations were cleared.", "detail": null});
+dfEvent({"time": 1797378611.1967034, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The current goal is 'All rungs passed; grow and endure,' and the fortress charter emphasizes ensuring no dwarf ever wants for a drink. Drink per dwarf is already at 25.0, well above the target of 25.0, and the underground well is working. Automation is the next logical step to maintain efficiency, ensure continued surplus, and prevent future shortages. The lessons from fallen fortresses stress monitoring drink stocks and brewing immediately when they fall below two per dwarf, which is already me"}, "dry_run": false});
+dfEvent({"time": 1797378673.5757287, "event": "dwarf_page", "author": "R\u00eesen Oddomdod\u00f3k the furnace operator", "date": "19 Moonstone, year 263", "writer": "Claude"});
+dfEvent({"time": 1797378674.6219237, "event": "diary_entry", "entry_kind": "dispatch", "date": "19 Moonstone, year 263", "writer": "Claude"});
+dfEvent({"time": 1797378677.2936819, "event": "story_requested", "story": "tidings-snatcher-263-362004", "story_kind": "tidings"});
+dfEvent({"time": 1797378678.020959, "event": "direct_jobs", "added": {"collect_sand": 2, "smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3356});
+dfEvent({"time": 1797378679.624643, "event": "room_rechecked", "room": "barracks"});
+dfEvent({"time": 1797378681.275394, "event": "drill_level", "level": "steady", "waiting": 0, "spar_week": 0});
+dfEvent({"time": 1797378681.7763846, "event": "cleanup", "bodies_gone": 0, "dead_units": 1, "smoke_aged": 0, "specialists": 0, "active_units": 428, "flows": 20195});
+dfEvent({"time": 1797378685.2198687, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797378686.3402596, "event": "story_requested", "story": "dispatch-263-366369", "story_kind": "dispatch"});
