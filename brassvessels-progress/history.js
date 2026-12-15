@@ -7851,3 +7851,17 @@ dfEvent({"time": 1797375241.5004067, "event": "dwarf_page", "author": "Geshud Ze
 dfEvent({"time": 1797375242.9265914, "event": "diary_entry", "entry_kind": "dispatch", "date": "14 Timber, year 263", "writer": "Claude"});
 dfEvent({"time": 1797375244.1925645, "event": "dwarf_page", "author": "Bim Catteninen the mayor", "date": "26 Timber, year 263", "writer": "Claude"});
 dfEvent({"time": 1797375247.771056, "event": "github_push", "fort": "autosave 2|2192", "ok": true, "output": "Everything up-to-date"});
+dfEvent({"time": 1797375432.3802316, "event": "council_failed", "error": "timed out", "attempt": 2});
+dfEvent({"time": 1797375434.5026944, "event": "direct_jobs", "added": {"smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3379});
+dfEvent({"time": 1797375445.0604165, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 429, "flows": 20195});
+dfEvent({"time": 1797375448.1041565, "event": "institutions_missing", "missing": ["no jail", "3 halls without staff", "3 petitions unanswered"]});
+dfEvent({"time": 1797375451.922907, "event": "medical_dispatched", "jobs": [{"doctor": "Kumil Sazirudesh \"Bridgeskins\", Stoneworker", "job": "Suture", "patient": "Shorast Fikodrig\u00f2th \"Glazedcrafted\", Planter"}]});
+dfEvent({"time": 1797375452.9542084, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797375585.6065707, "event": "diary_entry", "entry_kind": "entry", "date": "21 Timber, year 263", "writer": "Claude"});
+dfEvent({"time": 1797375586.9062965, "event": "dwarf_page", "author": "Shorast \u00f2nulavuz the farmer", "date": "1 Moonstone, year 263", "writer": "Claude"});
+dfEvent({"time": 1797375589.082939, "event": "season_chapter_written", "path": "brassvessels-progress\\chronicles\\season-263-2.txt", "writer": "Claude"});
+dfEvent({"time": 1797375594.7597866, "event": "direct_jobs", "added": {"collect_sand": 2, "smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3358});
+dfEvent({"time": 1797375722.8913586, "event": "refuse_failed", "error": "Command 'claude-bridge' timed out after 120.00173330307007 seconds"});
+dfEvent({"time": 1797375727.5795808, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797375730.1874917, "event": "story_beat", "beat": {"n": 1913, "kind": "threat", "year": 263, "tick": 307794, "text": "Rura Cerupuc, Human Beast Hunter is visiting.", "who": []}});
+dfEvent({"time": 1797375782.7436607, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The fortress has met its immediate survival needs (food, drink, safety), and the current goal is to 'grow and endure.' Automation is the next logical step to ensure efficiency and sustainability. The fortress charter emphasizes providing drink without want, which is already met, so attention should shift to long-term stability. Automation will help manage resources, reduce manual labor, and maintain order. Given that 'automation' has been recently chosen and is still active, it is the most appro"}, "dry_run": false});
