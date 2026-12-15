@@ -5670,3 +5670,5 @@ dfEvent({"time": 1797339227.0866165, "event": "chronicle_fed", "beats": 3});
 dfEvent({"time": 1797339227.1482081, "event": "stranded_released", "count": 10});
 dfEvent({"time": 1797339227.365479, "event": "suspects_noted", "suspects": [{"citizen": false, "id": 13585, "name": "Thinir Atraistrul \"Standardmoist\", Dancer", "noticed_by": ["Ducim Delethavuz \"Polishmine\"", "Asmel Vab\u00f4kzas \"Orbcrystals\"", "Ber Idled \"Rocksracks\""], "profession": "Dancer", "race": "dwarf", "score": 145, "tells": ["a practised liar"]}]});
 dfEvent({"time": 1797339227.92166, "event": "miners_added", "added": [{"id": 18552, "name": "Momuz Tiristmeb \"Riminches\", Glazer", "via": "work detail"}], "wanted": 23});
+dfEvent({"time": 1797339290.413887, "event": "direct_jobs", "added": {"brew_growths": 6, "brew_plants": 6, "charcoal": 2, "collect_sand": 2, "flask": 5, "iron_battle_axe": 1, "meal": 6, "smelt_MAGNETITE": 2}, "missing": [], "drink": 1747});
+dfEvent({"time": 1797339291.1109502, "event": "room_retried", "room": "farm2", "tries": 1});
