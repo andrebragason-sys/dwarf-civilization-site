@@ -6557,3 +6557,10 @@ dfEvent({"time": 1797350231.2257607, "event": "dwarf_page", "author": "Shorast F
 dfEvent({"time": 1797350231.7402606, "event": "diary_entry", "entry_kind": "dispatch", "date": "14 Granite, year 262", "writer": "Claude"});
 dfEvent({"time": 1797350233.878474, "event": "direct_jobs", "added": {"collect_sand": 2, "flask": 5}, "missing": [], "drink": 2347});
 dfEvent({"time": 1797350234.5135593, "event": "room_rechecked", "room": "barracks"});
+dfEvent({"time": 1797350301.6076555, "event": "direct_jobs", "added": {"collect_sand": 2, "flask": 5}, "missing": [], "drink": 2341});
+dfEvent({"time": 1797350303.593745, "event": "room_progress", "room": "barracks", "status": "flooded", "detail": {"built": 0, "left": 249, "placed": 0, "slots": 1, "status": "flooded", "taken": 0, "walls": 0, "wet": 3}});
+dfEvent({"time": 1797350304.0283113, "event": "moods", "bands": {"content": 21, "getting_by": 101, "miserable": 5, "unhappy": 9}, "mean_stress": 6716, "needs": [["AcquireObject", 101], ["CraftObject", 89], ["BeExtravagant", 68], ["MartialTraining", 64], ["BeWithFriends", 44]], "bad_thoughts": [["NeedsUnfulfilled", 346], ["LackBedroom", 110], ["Death", 81], ["Trauma", 76], ["Argument", 45]]});
+dfEvent({"time": 1797350304.2036748, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 363, "flows": 19094});
+dfEvent({"time": 1797350305.044164, "event": "hunters", "started": ["Monom Olonlisat \"Gearednotches\", Animal Dissector"], "stopped": ["Reg Letmosrith \"Cobaltbell\", Stoneworker"], "want": 4});
+dfEvent({"time": 1797350305.1424098, "event": "institutions_missing", "missing": ["no jail", "3 halls without staff", "6 petitions unanswered"]});
+dfEvent({"time": 1797350306.1649082, "event": "chronicle_fed", "beats": 1});
