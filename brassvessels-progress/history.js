@@ -1622,3 +1622,15 @@ dfEvent({"time": 1797299616.4610746, "event": "room_progress", "room": "cloth", 
 dfEvent({"time": 1797299617.7929893, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 53873, "id": 17840, "name": "Tun Udilabal \"Lanternpale\", Ghostly Miner", "queued": false}]});
 dfEvent({"time": 1797299618.3024836, "event": "story_requested", "story": "entry-257-070482", "story_kind": "entry"});
 dfEvent({"time": 1797299618.5328214, "event": "furniture_placed", "count": 1});
+dfEvent({"time": 1797299679.0274096, "event": "season_chapter_written", "path": "brassvessels-progress\\chronicles\\season-256-0.txt", "writer": "Claude"});
+dfEvent({"time": 1797299680.6957357, "event": "stocks_stalled", "stocks": ["flask"]});
+dfEvent({"time": 1797299680.8129387, "event": "direct_jobs", "added": {"cut_gems": 1, "flask": 5}, "missing": ["crossbow", "collect_sand", "bolts"], "drink": 301});
+dfEvent({"time": 1797299681.2268844, "event": "quarter_level_planned", "plan": "private", "why": "the leader keeps to themselves", "leader": "Bim Catteninen \"Channelhills\", expedition leader", "level": 142});
+dfEvent({"time": 1797299681.4937186, "event": "room_progress", "room": "cloth", "status": "done", "detail": {"built": 3, "engraving": 38, "left": 0, "missing": [], "placed": 3, "slots": 3, "smoothing": 0, "status": "done", "taken": 0, "walls": 0, "wet": 0, "zones": 0}});
+dfEvent({"time": 1797299681.4941854, "event": "room_progress", "room": "farmwork", "status": "digging", "detail": {"built": 0, "left": 92, "placed": 0, "slots": 5, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1797299681.632718, "event": "moods", "bands": {"content": 10, "getting_by": 7, "miserable": 1, "unhappy": 1}, "mean_stress": -29090, "needs": [["AcquireObject", 15], ["BeExtravagant", 15], ["MartialTraining", 14], ["Fight", 13], ["EatGoodMeal", 12]], "bad_thoughts": [["NeedsUnfulfilled", 64], ["LackBedroom", 16], ["Death", 7], ["SawDeadBody", 7], ["GhostHaunt", 6]]});
+dfEvent({"time": 1797299682.7469823, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 53873, "id": 17840, "name": "Tun Udilabal \"Lanternpale\", Ghostly Miner", "queued": false}]});
+dfEvent({"time": 1797299682.960995, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1797299745.4122815, "event": "direct_jobs", "added": {"cut_gems": 1, "flask": 5, "shirt": 3, "shoes": 3, "socks": 3, "trousers": 1}, "missing": ["crossbow", "collect_sand", "bolts"], "drink": 298});
+dfEvent({"time": 1797299746.265459, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 86, "flows": 16701});
+dfEvent({"time": 1797299747.1645973, "event": "memorials_queued", "count": 1, "ghosts": [{"hf": 53873, "id": 17840, "name": "Tun Udilabal \"Lanternpale\", Ghostly Miner", "queued": false}]});
