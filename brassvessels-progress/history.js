@@ -11357,3 +11357,18 @@ dfEvent({"time": 1797439755.256082, "event": "memorial_placed", "name": "Nish Me
 dfEvent({"time": 1797439755.2565444, "event": "memorial_placed", "name": "Dumat Kosothmadush", "topic": 54105});
 dfEvent({"time": 1797439755.2569323, "event": "memorial_placed", "name": "Shorast \u00f2nulavuz", "topic": 53971});
 dfEvent({"time": 1797439755.8940477, "event": "chronicle_fed", "beats": 6});
+dfEvent({"time": 1797439818.738074, "event": "dwarf_page", "author": "Bim Catteninen the mayor", "date": "22 Malachite, year 266", "writer": "Claude"});
+dfEvent({"time": 1797439820.314414, "event": "season_chapter_written", "path": "brassvessels-progress\\chronicles\\season-266-0.txt", "writer": "Claude"});
+dfEvent({"time": 1797439823.5316563, "event": "direct_jobs", "added": {"smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2399});
+dfEvent({"time": 1797439825.2163982, "event": "room_rechecked", "room": "barracks"});
+dfEvent({"time": 1797439828.1446216, "event": "veins_followed", "found": {"ore": 45, "gems": 0, "marked": 3, "kinds": {"HEMATITE": 2, "LIMONITE": 4, "MAGNETITE": 25, "TETRAHEDRITE": 14}}});
+dfEvent({"time": 1797439830.676346, "event": "institutions_missing", "missing": ["no jail", "7 halls without staff", "7 petitions unanswered"]});
+dfEvent({"time": 1797439833.1310663, "event": "story_beat", "beat": {"n": 3025, "kind": "threat", "year": 266, "tick": 164144, "text": "Pidud Erdonu, Dwarf Lye Maker is visiting.", "who": []}});
+dfEvent({"time": 1797439833.1316917, "event": "story_beat", "beat": {"n": 3026, "kind": "threat", "year": 266, "tick": 164234, "text": "Snodub Kutsmobzosla, Goblin Snatcher is visiting.", "who": []}});
+dfEvent({"time": 1797439870.9855661, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The fortress is already meeting basic food and drink needs, with drink per dwarf at 16.2 (close to the target of 18.2) and food per dwarf at 17.6. Automation is the only offered area, and recent choices have focused on it. The Moot's priorities include trade and safety, but automation is critical for long-term efficiency and can support these goals. The lessons from fallen fortresses emphasize the importance of managing resources and avoiding miasma, which automation can help with. Since the cur"}, "dry_run": false});
+dfEvent({"time": 1797439934.5133178, "event": "direct_jobs", "added": {"slab": 3, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2407});
+dfEvent({"time": 1797439938.0809288, "event": "room_progress", "room": "barracks", "status": "flooded", "detail": {"built": 0, "left": 249, "placed": 0, "slots": 1, "status": "flooded", "taken": 0, "walls": 0, "wet": 3}});
+dfEvent({"time": 1797439938.547884, "event": "veins_followed", "found": {"ore": 45, "gems": 0, "marked": 3, "kinds": {"HEMATITE": 2, "LIMONITE": 4, "MAGNETITE": 25, "TETRAHEDRITE": 14}}});
+dfEvent({"time": 1797439939.861827, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 575, "flows": 230462});
+dfEvent({"time": 1797439940.6477578, "event": "forage_surface_crops", "crops": ["BERRIES_FISHER", "PARSNIP", "WEED_RAT"], "keep": 298});
+dfEvent({"time": 1797439942.800392, "event": "chronicle_fed", "beats": 2});
