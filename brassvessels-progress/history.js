@@ -8578,3 +8578,6 @@ dfEvent({"time": 1797393222.9977226, "event": "room_progress", "room": "mine16",
 dfEvent({"time": 1797393222.9986289, "event": "room_progress", "room": "civic_guild3", "status": "flooded", "detail": {"built": 0, "left": 182, "placed": 0, "slots": 17, "status": "flooded", "taken": 0, "walls": 0, "wet": 4}});
 dfEvent({"time": 1797393223.8150785, "event": "veins_followed", "found": {"ore": 42, "gems": 0, "marked": 8, "kinds": {"HEMATITE": 5, "LIMONITE": 4, "MAGNETITE": 25, "TETRAHEDRITE": 8}}});
 dfEvent({"time": 1797393225.260818, "event": "fort_flooded", "rooms": ["civic_dump2", "civic_guild3"]});
+dfEvent({"time": 1797393347.9406824, "event": "staff_failed", "error": "Command 'claude-bridge' timed out after 120.01826429367065 seconds"});
+dfEvent({"time": 1797393349.5013554, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797393416.6094995, "event": "stall", "year": 264, "tick": 138775, "written_at": 1797393416.6087296, "stall": "unreachable:79,81,129,79,82,129,79,83,129,79,84,129,79,88,129,79,89,129,79,90,129,79,91,129,", "text": "10 tiles marked for digging could not be reached by any dwarf for a day (e.g. 79,90,129, 79,93,129, 79,84,129).", "remedy": "Their designations were cleared.", "detail": null});
