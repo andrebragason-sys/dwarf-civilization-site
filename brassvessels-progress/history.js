@@ -11031,7 +11031,7 @@ dfEvent({"time": 1797434377.0968978, "event": "story_beat", "beat": {"n": 2908, 
 dfEvent({"time": 1797434377.0971913, "event": "story_beat", "beat": {"n": 2909, "kind": "arrival", "year": 266, "tick": 51882, "text": "Obok Osturvad the peasant joined the fortress.", "who": [14440]}});
 dfEvent({"time": 1797434377.0974803, "event": "story_beat", "beat": {"n": 2910, "kind": "arrival", "year": 266, "tick": 51882, "text": "Udil N\u00eacikm\u00f6rul the peasant joined the fortress.", "who": [14442]}});
 dfEvent({"time": 1797434377.0977504, "event": "story_beat", "beat": {"n": 2911, "kind": "arrival", "year": 266, "tick": 51882, "text": "M\u00f6rul Al\u00e5thalis the peasant joined the fortress.", "who": [14443]}});
-dfEvent({"time": 1797434377.0980105, "event": "story_beat", "beat": {"n": 2912, "kind": "arrival", "year": 266, "tick": 51882, "text": "Moldath Mebzuthdatur joined the fortress.", "who": [5381]}});
+dfEvent({"time": 1797434377.0980105, "event": "story_beat", "beat": {"n": 2912, "kind": "arrival", "year": 266, "tick": 51882, "text": "R\u00eesen \u00e8zumsebs\u00far joined the fortress.", "who": [5381]}});
 dfEvent({"time": 1797434377.2619913, "event": "miners_added", "added": [{"id": 19153, "name": "Kad\ufffdl Athelm\ufffdshos \"Ringedbeach\", Surgeon", "via": "work detail"}], "wanted": 21});
 dfEvent({"time": 1797434440.693602, "event": "direct_jobs", "added": {"meal": 5, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2859});
 dfEvent({"time": 1797434443.9840755, "event": "veins_followed", "found": {"ore": 45, "gems": 0, "marked": 3, "kinds": {"HEMATITE": 2, "LIMONITE": 4, "MAGNETITE": 25, "TETRAHEDRITE": 14}}});
