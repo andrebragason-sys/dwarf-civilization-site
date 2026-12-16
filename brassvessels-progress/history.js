@@ -8122,3 +8122,10 @@ dfEvent({"time": 1797382384.3102162, "event": "direct_jobs", "added": {"collect_
 dfEvent({"time": 1797382389.4927354, "event": "veins_followed", "found": {"ore": 3, "gems": 0, "marked": 3, "kinds": {"LIMONITE": 3}}});
 dfEvent({"time": 1797382396.9218154, "event": "chronicle_fed", "beats": 2});
 dfEvent({"time": 1797382453.8392694, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The fortress has met its core survival goals (drink and food per dwarf, underground farm), and the current goal is to 'grow and endure.' Automation is the next logical step to ensure efficiency, reduce manual labor, and maintain stability. The lessons from fallen fortresses emphasize monitoring drink stocks and reinforcing defenses, but these are already addressed. Automation will help maintain the fortress's prosperity and align with the fortress charter's ambition of ensuring no dwarf ever wan"}, "dry_run": false});
+dfEvent({"time": 1797382521.2252123, "event": "direct_jobs", "added": {"collect_sand": 2, "smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3295});
+dfEvent({"time": 1797382527.2618442, "event": "room_progress", "room": "mine7", "status": "done", "detail": {"aquifer_level": true, "built": 1, "gallery_dropped": 76, "left": 0, "missing": [], "placed": 1, "slots": 1, "status": "done", "taken": 0, "walled_off": 0, "walls": 0, "wet": 0, "zones": 0}});
+dfEvent({"time": 1797382527.6013315, "event": "veins_followed", "found": {"ore": 2, "gems": 0, "marked": 2, "kinds": {"LIMONITE": 2}}});
+dfEvent({"time": 1797382537.114216, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797382603.5957494, "event": "direct_jobs", "added": {"collect_sand": 2, "smelt_NATIVE_PLATINUM": 1}, "missing": [], "drink": 3292});
+dfEvent({"time": 1797382608.7897172, "event": "room_progress", "room": "mine8", "status": "digging", "detail": {"built": 0, "left": 78, "placed": 0, "slots": 1, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1797382609.2606988, "event": "veins_followed", "found": {"ore": 36, "gems": 0, "marked": 4, "kinds": {"HEMATITE": 2, "LIMONITE": 9, "MAGNETITE": 25}}});
