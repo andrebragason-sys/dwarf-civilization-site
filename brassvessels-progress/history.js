@@ -17437,3 +17437,16 @@ dfEvent({"time": 1797547829.5863876, "event": "room_rechecked", "room": "barrack
 dfEvent({"time": 1797547831.4567397, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
 dfEvent({"time": 1797547834.4131684, "event": "stone_quarry_dug", "quarry": {"door": {"x": 74, "y": 108, "z": 143}, "h": 7, "w": 7, "x": 71, "y": 109, "z": 143}, "reachable": 39});
 dfEvent({"time": 1797547836.186036, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797547901.0732338, "event": "diary_entry", "entry_kind": "entry", "date": "17 Opal, year 270", "writer": "Claude"});
+dfEvent({"time": 1797547902.409311, "event": "dwarf_page", "author": "Bim Catteninen the mayor", "date": "23 Opal, year 270", "writer": "Claude"});
+dfEvent({"time": 1797547904.8860126, "event": "season_chapter_written", "path": "brassvessels-progress\\chronicles\\season-270-2.txt", "writer": "Claude"});
+dfEvent({"time": 1797547908.062203, "event": "direct_jobs", "added": {"bag": 5, "cloak": 3, "collect_sand": 2, "cut_gems": 1, "process_thread": 6, "scroll_rollers": 1, "shirt": 3, "shoes": 3, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1, "socks": 3, "weave_plant": 6}, "missing": [], "drink": 3039});
+dfEvent({"time": 1797547911.5851378, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797547911.587491, "event": "room_progress", "room": "barracks", "status": "flooded", "detail": {"built": 0, "left": 249, "placed": 0, "slots": 1, "status": "flooded", "taken": 0, "walls": 0, "wet": 3}});
+dfEvent({"time": 1797547912.0873885, "event": "moods", "bands": {"content": 68, "getting_by": 95, "miserable": 2, "unhappy": 0}, "mean_stress": -28694, "needs": [["AcquireObject", 116], ["Fight", 110], ["CraftObject", 107], ["MartialTraining", 84], ["DrinkAlcohol", 64]], "bad_thoughts": [["NeedsUnfulfilled", 349], ["Death", 245], ["Argument", 42], ["IgnoredTemplePetition", 27], ["WatchPerform", 25]]});
+dfEvent({"time": 1797547914.4981165, "event": "boulders_to_dump", "count": 2, "loose": 184});
+dfEvent({"time": 1797547916.0896792, "event": "stranded_released", "count": 29});
+dfEvent({"time": 1797547916.3436763, "event": "suspects_noted", "suspects": [{"citizen": true, "id": 9686, "name": "Stozu Utongozud \"Utterruthless\", Elf Dancer", "noticed_by": ["Ed\u00ebm Ginetmedtob \"Crewedblockades\"", "Shorast Tin\u00f6thth\u00eekut \"Equalbooks\"", "\u00e5blel Tiristimik \"Rimchucked\""], "profession": "Elf Dancer", "race": "elf", "score": 11317, "tells": ["a name not in the tongue of their people", "a dancer who goes armed"]}]});
+dfEvent({"time": 1797547980.6950648, "event": "direct_jobs", "added": {"bag": 5, "cloak": 3, "collect_sand": 2, "cut_gems": 1, "scroll_rollers": 1, "shirt": 3, "shoes": 3, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1, "socks": 3}, "missing": [], "drink": 3020});
+dfEvent({"time": 1797547984.1988456, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797547988.328169, "event": "chronicle_fed", "beats": 2});
