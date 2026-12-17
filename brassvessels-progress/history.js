@@ -16582,3 +16582,16 @@ dfEvent({"time": 1797535797.8750672, "event": "autonomy_retry_scheduled", "error
 dfEvent({"time": 1797535863.2461758, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
 dfEvent({"time": 1797535928.4457407, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
 dfEvent({"time": 1797535994.9033227, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536059.8390572, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536124.5985901, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536190.457911, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536259.5800245, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536324.6111379, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536389.6615815, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536455.2761939, "event": "autonomy_retry_scheduled", "error": "", "delay": 900});
+dfEvent({"time": 1797536517.4083378, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797536580.619235, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797536643.7769203, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797536703.8774445, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797536763.9879072, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797536824.0837219, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
