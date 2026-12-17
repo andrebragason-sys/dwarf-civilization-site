@@ -14577,3 +14577,15 @@ dfEvent({"time": 1797497386.3315737, "event": "moods", "bands": {"content": 88, 
 dfEvent({"time": 1797497390.491982, "event": "medical_dispatched", "jobs": [{"doctor": "\u00e8rith Febrig\u00f2th \"Arrowcraft\", Diagnoser", "job": "DiagnosePatient", "patient": "Asmel Urvadeddud \"Sealobeyed\", Siege Operator"}, {"doctor": "Logem Litasttishak \"Torchtyphoons\", bookkeeper", "job": "SetBone", "patient": "Lokum Nubamat\u00edr \"Tealdye\", Planter"}]});
 dfEvent({"time": 1797497390.7675247, "event": "woodcutters_named", "names": ["Udil Teshkadastesh \"Pricecudgels\", Thresher"]});
 dfEvent({"time": 1797497390.767853, "event": "stranded_released", "count": 22});
+dfEvent({"time": 1797497454.3430557, "event": "diary_entry", "entry_kind": "dispatch", "date": "16 Slate, year 269", "writer": "Claude"});
+dfEvent({"time": 1797497456.8131633, "event": "farm_variety", "keep": 100, "crops": ["POD_SWEET", "GRASS_WHEAT_CAVE", "GRASS_TAIL_PIG"]});
+dfEvent({"time": 1797497457.0141196, "event": "direct_jobs", "added": {"armorstand": 1, "bag": 5, "bookcase": 2, "cloak": 3, "collect_sand": 2, "cut_gems": 1, "floodgate": 5, "grate": 4, "millstone": 5, "nest_box": 1, "pedestal": 4, "quern": 5, "rope": 3, "shirt": 3, "shoes": 3, "slab": 3, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1, "statue": 3, "stone_chest": 4, "stone_hatch": 3, "stone_table": 2, "trousers": 3, "weaponrack": 1, "weave_plant": 6}, "missing": [], "drink": 4392});
+dfEvent({"time": 1797497460.7181487, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797497461.2563152, "event": "threat_shut_out", "threats": [{"kind": "great beast", "name": "Oxut Spothribiquob \"Phlegmbloats\", Forgotten Beast"}, {"kind": "great beast", "name": "Ezar Luslem Ritas \"The Puzzle of Owls\", Forgotten Beast"}]});
+dfEvent({"time": 1797497463.2734103, "event": "forage_surface_crops", "crops": ["BERRIES_FISHER", "BITTER_VETCH", "KANIWA", "PARSNIP", "REED_ROPE"], "keep": 400});
+dfEvent({"time": 1797497466.1000636, "event": "medical_dispatched", "jobs": [{"doctor": "Zunt\u00eer Lesastinod \"Flankgate\", Metalcrafter", "job": "ImmobilizeBreak", "patient": "Lokum Nubamat\u00edr \"Tealdye\", Planter"}]});
+dfEvent({"time": 1797497466.1004462, "event": "medical_waiting", "needs": {"rq_immobilize": 2, "rq_traction": 1}});
+dfEvent({"time": 1797497466.6710358, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1797497467.1213083, "event": "housing", "freed": [], "given": ["K\u00fbbuk Rilemsolon \"Youthfulflags\", Gem Setter", "Cilob Akrult\u00f4sed \"Tinstop\", Butcher"], "moved": []});
+dfEvent({"time": 1797497501.6115139, "event": "story_beat", "beat": {"n": 4290, "kind": "arrival", "year": 269, "tick": 57748, "text": "K\u00fbbuk Rilemsolon the gem setter joined the fortress.", "who": [19470]}});
+dfEvent({"time": 1797497501.6121423, "event": "story_beat", "beat": {"n": 4291, "kind": "arrival", "year": 269, "tick": 57748, "text": "Cilob Akrult\u00f4sed the butcher joined the fortress.", "who": [19471]}});
