@@ -14213,3 +14213,11 @@ dfEvent({"time": 1797490327.2485626, "event": "herd_culled", "marked": [{"id": 1
 dfEvent({"time": 1797490328.0056586, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 513, "flows": 233606});
 dfEvent({"time": 1797490332.3370614, "event": "story_beat", "beat": {"n": 4141, "kind": "threat", "year": 268, "tick": 321035, "text": "Asmel Urvadeddud, Siege Operator cancels Load cage trap: Needs empty cage.", "who": []}});
 dfEvent({"time": 1797490368.1134095, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "Automation is the most efficient way to ensure long-term sustainability and productivity. With the current drink per dwarf at 26.2, which is above the threshold of two per dwarf, the immediate need for brewing is not urgent. However, automation can streamline tasks like food storage, drink production, and resource management, which aligns with the fortress charter's goal of growing and enduring. The lessons from fallen fortresses emphasize the importance of managing resources and avoiding miasma"}, "dry_run": false});
+dfEvent({"time": 1797490431.67744, "event": "direct_jobs", "added": {"cut_gems": 1, "meal": 6, "process_thread": 1, "slab": 2, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1, "statue": 3}, "missing": [], "drink": 5089});
+dfEvent({"time": 1797490434.9337585, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797490435.3909786, "event": "threat_shut_out", "threats": [{"kind": "great beast", "name": "Oxut Spothribiquob \"Phlegmbloats\", Forgotten Beast"}]});
+dfEvent({"time": 1797490436.4187407, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 513, "flows": 233606});
+dfEvent({"time": 1797490437.1751292, "event": "forage_surface_crops", "crops": ["BERRIES_FISHER", "KANIWA", "PARSNIP", "REED_ROPE", "WEED_RAT"], "keep": 400});
+dfEvent({"time": 1797490437.3451834, "event": "hunters", "started": ["Zunt\u00eer Lesastinod \"Flankgate\", Metalcrafter"], "stopped": ["\u00e8rith Febrig\u00f2th \"Arrowcraft\", Diagnoser"], "want": 6});
+dfEvent({"time": 1797490438.5779023, "event": "drawbridge_lever_pulled", "to": "lower"});
+dfEvent({"time": 1797490440.2825744, "event": "chronicle_fed", "beats": 2});
