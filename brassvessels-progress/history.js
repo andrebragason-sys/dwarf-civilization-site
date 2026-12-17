@@ -13054,3 +13054,11 @@ dfEvent({"time": 1797468747.1525178, "event": "direct_jobs", "added": {"barrel":
 dfEvent({"time": 1797468750.181793, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
 dfEvent({"time": 1797468750.8229096, "event": "moods", "bands": {"content": 71, "getting_by": 113, "miserable": 0, "unhappy": 0}, "mean_stress": -29750, "needs": [["AcquireObject", 142], ["CraftObject", 126], ["Fight", 124], ["MartialTraining", 100], ["BeWithFriends", 89]], "bad_thoughts": [["NeedsUnfulfilled", 460], ["Death", 82], ["Argument", 64], ["IgnoredTemplePetition", 32], ["SawDeadBody", 22]]});
 dfEvent({"time": 1797468819.9501956, "event": "direct_jobs", "added": {"barrel": 11, "cut_gems": 1, "meal": 5, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 4890});
+dfEvent({"time": 1797468823.5292728, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797468829.3421445, "event": "stranded_released", "count": 45});
+dfEvent({"time": 1797468895.6716063, "event": "direct_jobs", "added": {"barrel": 8, "cut_gems": 1, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 4913});
+dfEvent({"time": 1797468898.9830816, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797468997.76518, "event": "season_chapter_written", "path": "brassvessels-progress\\chronicles\\season-267-2.txt", "writer": "Claude"});
+dfEvent({"time": 1797469000.1713595, "event": "direct_jobs", "added": {"barrel": 12, "collect_sand": 2, "cut_gems": 1, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 4912});
+dfEvent({"time": 1797469003.1490927, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797469007.8807843, "event": "chronicle_fed", "beats": 1});
