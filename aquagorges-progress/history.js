@@ -591,3 +591,6 @@ dfEvent({"time": 1797474738.6154964, "event": "grave_tidings", "grave": "last pa
 dfEvent({"time": 1797474738.7195282, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
 dfEvent({"time": 1797475483.0665538, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
 dfEvent({"time": 1797475816.114007, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797476762.9007063, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797476763.0204086, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
+dfEvent({"time": 1797476763.1031835, "event": "grave_tidings", "grave": "last page", "title": "The Well at Aquagorges", "date": "21 Moonstone, year 251", "writer": "Claude"});
