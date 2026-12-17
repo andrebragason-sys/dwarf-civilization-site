@@ -16935,3 +16935,15 @@ dfEvent({"time": 1797540382.2377262, "event": "memorials_queued", "count": 2, "g
 dfEvent({"time": 1797540382.2380898, "event": "memorial_placed", "name": "Cerol Ustandod\u00f3k", "topic": 55024});
 dfEvent({"time": 1797540382.2384734, "event": "memorial_placed", "name": "Iden Rig\u00f2thotil", "topic": 55021});
 dfEvent({"time": 1797540415.80796, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The current goal is 'All rungs passed; grow and endure,' and the season plan emphasizes creating rooms, crafting objects, and fostering company. Automation is the only offered area, and it aligns with the season plan's focus on expanding resources and trade. The recent choices and offered work suggest automation is the priority, and it is not yet marked as idle. Automation will support the creation of rooms and objects, which are central to the season plan and the fortress charter's ambition of "}, "dry_run": false});
+dfEvent({"time": 1797540476.31359, "event": "chronicle_capture_failed", "error": "Game calendar moved backward; use a separate chronicle for the reloaded timeline"});
+dfEvent({"time": 1797540477.6040125, "event": "dwarf_page", "author": "Bim Catteninen the mayor", "date": "14 Hematite, year 270", "writer": "Claude"});
+dfEvent({"time": 1797540478.718902, "event": "diary_entry", "entry_kind": "dispatch", "date": "6 Galena, year 270", "writer": "Claude"});
+dfEvent({"time": 1797540479.7836077, "event": "dwarf_page", "author": "Bim Catteninen the mayor", "date": "17 Galena, year 270", "writer": "Claude"});
+dfEvent({"time": 1797540482.3917527, "event": "direct_jobs", "added": {"bag": 5, "cloak": 3, "collect_sand": 2, "cut_gems": 1, "shirt": 3, "shoes": 3, "slab": 1, "smelt_TETRAHEDRITE": 1, "socks": 3, "trousers": 3}, "missing": [], "drink": 2533});
+dfEvent({"time": 1797540489.647427, "event": "memorials_queued", "count": 1, "ghosts": []});
+dfEvent({"time": 1797540490.631526, "event": "chronicle_fed", "beats": 7});
+dfEvent({"time": 1797540490.7174275, "event": "stranded_released", "count": 32});
+dfEvent({"time": 1797540552.335578, "event": "chronicle_capture_failed", "error": "Game calendar moved backward; use a separate chronicle for the reloaded timeline"});
+dfEvent({"time": 1797540554.8493664, "event": "direct_jobs", "added": {"bag": 4, "cloak": 2, "collect_sand": 2, "cut_gems": 1, "process_thread": 6, "shirt": 3, "shoes": 1, "slab": 2, "smelt_NATIVE_PLATINUM": 1, "smelt_TETRAHEDRITE": 1, "socks": 3, "trousers": 3, "weave_silk": 1}, "missing": [], "drink": 2519});
+dfEvent({"time": 1797540562.089937, "event": "memorials_queued", "count": 1, "ghosts": []});
+dfEvent({"time": 1797540562.0903864, "event": "memorial_placed", "name": "Olon Arbanerush", "topic": 55060});
