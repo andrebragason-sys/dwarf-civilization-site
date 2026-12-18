@@ -28547,3 +28547,16 @@ dfEvent({"time": 1797617147.8420126, "event": "story_beat", "beat": {"n": 13880,
 dfEvent({"time": 1797617147.8425143, "event": "story_beat", "beat": {"n": 13881, "kind": "announcement", "year": 274, "tick": 87101, "text": "Ral Cattenost, broker cancels Weave thread into silk: Needs 1 unused silk thread.", "who": []}});
 dfEvent({"time": 1797617147.843022, "event": "story_beat", "beat": {"n": 13882, "kind": "announcement", "year": 274, "tick": 87851, "text": "Sigun Musarathel, Miner has slipped into depression...", "who": []}});
 dfEvent({"time": 1797617147.8435056, "event": "story_beat", "beat": {"n": 13883, "kind": "announcement", "year": 274, "tick": 88411, "text": "Mill plants (1) has been completed.", "who": []}});
+dfEvent({"time": 1797617187.3918967, "event": "ollama_priority_decision", "decision": {"focus": "automation", "reason": "The current goal is 'All rungs passed; grow and endure,' and the season plan emphasizes improving contentment, reinforcing safety, and exploring deeper. Automation is a key enabler for all these priorities. With the recent choices and offered work focused on automation, it is the most efficient path to progress. The 'automation' task is not idle, and it aligns with the fortress charter's ambition to grow to 200 citizens. Automation will streamline production, reduce labor strain, and free up dwa"}, "dry_run": false});
+dfEvent({"time": 1797617320.9892688, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797617383.3147054, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797617443.4111118, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617503.5150342, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617563.6216223, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617623.7033937, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617683.8017986, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617743.8891006, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617804.80678, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797617910.4670615, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797617973.0643444, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797618036.7349622, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
