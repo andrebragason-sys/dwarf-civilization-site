@@ -28560,3 +28560,6 @@ dfEvent({"time": 1797617804.80678, "event": "autonomy_retry_scheduled", "error":
 dfEvent({"time": 1797617910.4670615, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
 dfEvent({"time": 1797617973.0643444, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
 dfEvent({"time": 1797618036.7349622, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797618096.8389502, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797618230.78602, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797618293.1069586, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
