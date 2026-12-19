@@ -42328,3 +42328,11 @@ dfEvent({"time": 1797691555.480309, "event": "story_beat", "beat": {"n": 25190, 
 dfEvent({"time": 1797691555.480941, "event": "story_beat", "beat": {"n": 25191, "kind": "announcement", "year": 276, "tick": 84775, "text": "Mill plants (1) has been completed.", "who": []}});
 dfEvent({"time": 1797691555.4814396, "event": "story_beat", "beat": {"n": 25192, "kind": "announcement", "year": 276, "tick": 85145, "text": "Nomal S\u00e5kzulngotol has cooked a masterpiece!", "who": []}});
 dfEvent({"time": 1797691555.4819486, "event": "story_beat", "beat": {"n": 25193, "kind": "announcement", "year": 276, "tick": 85445, "text": "Weave thread into silk (1) has been completed.", "who": []}});
+dfEvent({"time": 1797691660.6570108, "event": "direct_jobs", "added": {"bag": 4}, "missing": [], "drink": 3011});
+dfEvent({"time": 1797691665.5857587, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797691669.9657183, "event": "story_beat", "beat": {"n": 25194, "kind": "announcement", "year": 276, "tick": 86095, "text": "Opra Puclecit, Human Criminal is visiting.", "who": []}});
+dfEvent({"time": 1797691669.9663467, "event": "story_beat", "beat": {"n": 25195, "kind": "announcement", "year": 276, "tick": 86095, "text": "Brew drink from plant (2) has been completed.", "who": []}});
+dfEvent({"time": 1797691669.9669993, "event": "story_beat", "beat": {"n": 25196, "kind": "announcement", "year": 276, "tick": 86195, "text": "Cerol Kilrudkol has cooked a masterpiece!", "who": []}});
+dfEvent({"time": 1797691669.9675229, "event": "story_beat", "beat": {"n": 25197, "kind": "announcement", "year": 276, "tick": 86525, "text": "Onget \u00f2nularel has created a masterpiece \u263crope reed bag\u263c!", "who": []}});
+dfEvent({"time": 1797691669.9681008, "event": "story_beat", "beat": {"n": 25198, "kind": "announcement", "year": 276, "tick": 86635, "text": "Ral Cattenost has become a broker.", "who": []}});
+dfEvent({"time": 1797691669.9685845, "event": "story_beat", "beat": {"n": 25199, "kind": "announcement", "year": 276, "tick": 86715, "text": "S\u00e5kzul Zozducim has created a masterpiece \u263ccave spider silk bag\u263c!", "who": []}});
