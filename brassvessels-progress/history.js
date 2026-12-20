@@ -47811,3 +47811,18 @@ dfEvent({"time": 1797742185.1540253, "event": "institutions_missing", "missing":
 dfEvent({"time": 1797742189.5052304, "event": "chronicle_fed", "beats": 2});
 dfEvent({"time": 1797742189.8806968, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
 dfEvent({"time": 1797742190.305306, "event": "petition_ended", "id": 7054, "what": "temple to Vicu", "answer": "accept", "outcome": "denied"});
+dfEvent({"time": 1797742258.0474472, "event": "story_sent_back", "story": "entry-277-338358", "problems": ["names or proper nouns not in the facts: Edzul, Udibk\u00fbbuk, Egebmebzuth, Kengstinth\u00e4d. Use only names the facts give."]});
+dfEvent({"time": 1797742260.0431116, "event": "diary_entry", "entry_kind": "dispatch", "date": "8 Opal, year 277", "writer": "Claude"});
+dfEvent({"time": 1797742262.1631832, "event": "diary_entry", "entry_kind": "dispatch", "date": "27 Opal, year 277", "writer": "Claude"});
+dfEvent({"time": 1797742264.1999798, "event": "diary_entry", "entry_kind": "dispatch", "date": "10 Obsidian, year 277", "writer": "Claude"});
+dfEvent({"time": 1797742287.7460732, "event": "direct_jobs", "added": {"weave_silk": 1}, "missing": [], "drink": 3022});
+dfEvent({"time": 1797742293.5598445, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797742293.5639255, "event": "room_progress", "room": "farm2", "status": "digging", "detail": {"built": 0, "left": 1, "placed": 0, "slots": 2, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1797742294.5316062, "event": "herd_culled", "marked": [{"id": 20779, "kind": "PIG", "male": false}]});
+dfEvent({"time": 1797742295.38928, "event": "workaround_worked", "trouble": "room_stalled", "subject": "farm2", "way": "remark", "tried": ["remark"]});
+dfEvent({"time": 1797742299.5142107, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797742384.9652271, "event": "direct_jobs", "added": {"weave_silk": 1}, "missing": [], "drink": 2988});
+dfEvent({"time": 1797742391.0703907, "event": "bedroom_walls", "rooms": {"city_homes4": 23}});
+dfEvent({"time": 1797742398.4434369, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797742398.5056803, "event": "stranded_released", "count": 14});
+dfEvent({"time": 1797742398.8197773, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
