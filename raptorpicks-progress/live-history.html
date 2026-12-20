@@ -412,7 +412,7 @@ function almanac(p){ var out='', h=p.health;
   if(p.room) out+='<p class="note">Their '+esc(p.room.kind)+': '+p.room.tiles+' tiles on '+esc(p.room.floor)+', worth about '+Number(p.room.value).toLocaleString()+'&#9788;.</p>';
   if(h&&((h.ops||[]).length||(h.lost||[]).length||h.wounds)){
     var items=(h.ops||[]).map(function(o){ return '<li><span class="note">'+esc(o.date)+'</span> '+esc(o.what)+(o.by?' by '+esc(o.by):'')+'</li>'; });
-    if((h.lost||[]).length) items.unshift('<li><b>Lost for good:</b> '+esc(h.lost.join(', '))+'</li>');
+    if((h.lost||[]).length) items.unshift('<li><b>Lost for good:</b> '+esc(h.lost.join('; '))+'</li>');
     if(h.wounds) items.unshift('<li>Wounds now: '+h.wounds+'</li>');
     out+='<details><summary>Wounds and care ('+items.length+')</summary><ul>'+items.join('')+'</ul></details>'; }
   return out; }
