@@ -50085,3 +50085,7 @@ dfEvent({"time": 1797775106.668427, "event": "stranded_released", "count": 51});
 dfEvent({"time": 1797775107.2983294, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
 dfEvent({"time": 1797775108.766034, "event": "furniture_placed", "count": 20});
 dfEvent({"time": 1797775177.08887, "event": "direct_jobs", "added": {"bag": 2, "bed": 12, "process_thread": 2, "quire": 1, "scroll_rollers": 1, "shoes": 1}, "missing": [], "drink": 2944});
+dfEvent({"time": 1797775251.6985803, "event": "direct_jobs", "added": {"alloy_bronze": 1, "bag": 3, "charcoal": 9, "process_thread": 1, "quire": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 2948});
+dfEvent({"time": 1797775258.5300522, "event": "boulders_to_dump", "count": 1, "loose": 183});
+dfEvent({"time": 1797775260.8625605, "event": "chronicle_fed", "beats": 5});
+dfEvent({"time": 1797775261.460116, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
