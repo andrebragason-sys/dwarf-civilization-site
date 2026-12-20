@@ -52487,3 +52487,12 @@ dfEvent({"time": 1797799289.0074909, "event": "writing_started", "name": "Shadow
 dfEvent({"time": 1797799293.016171, "event": "direct_jobs", "added": {"bag": 5, "collect_sand": 2}, "missing": [], "drink": 2130});
 dfEvent({"time": 1797799295.9179575, "event": "room_progress", "room": "deepX0", "status": "done", "detail": {"built": 0, "left": 0, "missing": [], "placed": 0, "slots": 0, "status": "done", "taken": 0, "walls": 0, "wet": 0, "zones": 0}});
 dfEvent({"time": 1797799305.948941, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797799457.5332024, "event": "shadow_draft", "story": "dispatch-279-227312", "story_kind": "dispatch", "passed": false});
+dfEvent({"time": 1797799458.238595, "event": "writing_started", "name": "Shadow draft epitaph-18483"});
+dfEvent({"time": 1797799461.4988039, "event": "direct_jobs", "added": {"bag": 5, "collect_sand": 2, "process_thread": 2}, "missing": [], "drink": 2105});
+dfEvent({"time": 1797799466.8415606, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 788, "flows": 27296});
+dfEvent({"time": 1797799472.4350061, "event": "cloth_orders_weighed", "closed": [{"have": 0, "id": 47, "job": "WeaveCloth", "left": 1, "needs": "thread", "order": {"frequency": "OneTime", "job": "WeaveCloth", "material_category": ["yarn"]}, "repeats": false, "total": 1}], "trimmed": [], "threads": {"plant": 4, "silk": 1, "yarn": 0}, "cloth": {"plant": 16, "silk": 12, "yarn": 1}, "plants": 0});
+dfEvent({"time": 1797799473.301896, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797799473.431226, "event": "stranded_released", "count": 28});
+dfEvent({"time": 1797799474.0366662, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797799568.03444, "event": "writing_started", "name": "Shadow draft epitaph-19071"});
