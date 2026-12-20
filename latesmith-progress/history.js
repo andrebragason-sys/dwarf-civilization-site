@@ -523,3 +523,4 @@ dfEvent({"time": 1797781736.850098, "event": "epitaph_written", "dwarf": "Ducim 
 dfEvent({"time": 1797781736.961339, "event": "epitaph_written", "dwarf": "Deler Koshoddom the animal caretaker", "writer": "Claude"});
 dfEvent({"time": 1797781737.047116, "event": "dwarf_page", "author": "Oddom Th\u00eekutdeler the manager", "date": "21 Timber, year 253", "writer": "Claude"});
 dfEvent({"time": 1797781761.4314122, "event": "annual_chronicle_written", "path": "/sessions/rcw-01gawvkpyp7ajjb2nr496osq/mnt/Dwarf Fortress AI/forts/latesmith-progress/chronicles/year-252.txt", "writer": "Claude"});
+dfEvent({"time": 1797810357.3479128, "event": "grave_tidings", "grave": "last page", "title": "Seven Came in Winter", "date": "21 Timber, year 253", "writer": "Claude"});
