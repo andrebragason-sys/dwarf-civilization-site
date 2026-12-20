@@ -50137,3 +50137,15 @@ dfEvent({"time": 1797775964.0287678, "event": "brawl_skipped", "fight": {"citize
 dfEvent({"time": 1797775964.0292547, "event": "brawl_skipped", "fight": {"citizens": 14, "id": 546829, "why": ["outsider:Cat (tame)"]}});
 dfEvent({"time": 1797775965.4696174, "event": "story_beat", "beat": {"n": 29499, "kind": "death", "year": 279, "tick": 156211, "text": "Imush Rabkikrost the tavern keeper bled to death, killed by Melbil Shodukdatan \"Diveirons\", Farmer.", "who": [18321]}});
 dfEvent({"time": 1797775965.5979564, "event": "job_copies_dropped", "count": 18, "jobs": 115});
+dfEvent({"time": 1797776046.5066793, "event": "direct_jobs", "added": {"bag": 3}, "missing": [], "drink": 2949});
+dfEvent({"time": 1797776055.7464142, "event": "citizens_trapped", "trapped": [{"hunger": 46745, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 57, "y": 137, "z": 120}, "thirst": 22146}]});
+dfEvent({"time": 1797776056.771129, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797776058.1070561, "event": "job_copies_dropped", "count": 18, "jobs": 140});
+dfEvent({"time": 1797776123.823019, "event": "writing_started", "name": "Shadow draft epitaph-18321"});
+dfEvent({"time": 1797776127.3421433, "event": "story_requested", "story": "tidings-werebeast-279-154308", "story_kind": "tidings"});
+dfEvent({"time": 1797776127.9274595, "event": "stocks_stalled", "stocks": ["bed"]});
+dfEvent({"time": 1797776128.5870733, "event": "direct_jobs", "added": {"bag": 1, "process_thread": 4, "slab": 1}, "missing": [], "drink": 2949});
+dfEvent({"time": 1797776132.542542, "event": "room_progress", "room": "gate", "status": "furnishing", "detail": {"built": 0, "burrow": 0, "left": 0, "missing": {"Hatch": 1}, "placed": 1, "slots": 1, "status": "furnishing", "taken": 0, "walls": 0, "wet": 0, "zones": 0}});
+dfEvent({"time": 1797776139.9107645, "event": "citizens_trapped", "trapped": [{"hunger": 48184, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 57, "y": 137, "z": 120}, "thirst": 23585}]});
+dfEvent({"time": 1797776140.6319928, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797776141.2659497, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
