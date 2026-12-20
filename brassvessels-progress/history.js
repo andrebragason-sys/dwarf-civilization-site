@@ -50724,3 +50724,14 @@ dfEvent({"time": 1797781808.4507751, "event": "cleanup", "bodies_gone": 1, "dead
 dfEvent({"time": 1797781809.3970165, "event": "forage_surface_crops", "crops": ["BERRIES_FISHER", "BILBERRY", "BITTER_VETCH", "GRAPE", "KANIWA", "PARSNIP", "QUINOA", "REED_ROPE", "RYE", "WEED_RAT"], "keep": 266});
 dfEvent({"time": 1797781810.7759473, "event": "halls_staffed", "added": [{"hall": "The Ungodly Sling", "kind": "INN_TAVERN", "name": "Minkot Kilrudrig\u00f2th \"Bronzecraft\", Miner", "occupation": "PERFORMER", "skill": 4}], "released": []});
 dfEvent({"time": 1797781824.2353725, "event": "citizens_trapped", "trapped": [{"hunger": 63213, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 61, "y": 124, "z": 121}, "thirst": 14073}]});
+dfEvent({"time": 1797781830.9637506, "event": "chronicle_fed", "beats": 20});
+dfEvent({"time": 1797781831.0853083, "event": "job_copies_dropped", "count": 22, "jobs": 598, "by": "vitals"});
+dfEvent({"time": 1797781831.0858843, "event": "woodcutters_named", "names": ["\u00efngiz Udibdar\u00f9d \"Syrupclimate\", Planter"]});
+dfEvent({"time": 1797781831.08623, "event": "stranded_released", "count": 79});
+dfEvent({"time": 1797781831.528363, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797781831.6868644, "event": "housing", "freed": [], "given": [], "moved": [], "released": ["Rimtar Mengsuvas \"Lashluster\", bookkeeper left a bedroom at 106,82,144", "Zulban Bomrekaran \"Whippedsculpts\", mayor left a bedroom at 77,66,142"]});
+dfEvent({"time": 1797781832.7188962, "event": "story_beat", "beat": {"n": 29856, "kind": "death", "year": 279, "tick": 220856, "text": "Fath Thadurdim the miner died of thirst.", "who": [18957]}});
+dfEvent({"time": 1797781832.7192993, "event": "story_beat", "beat": {"n": 29857, "kind": "death", "year": 279, "tick": 220856, "text": "Udib Idurist the miner died of thirst.", "who": [19073]}});
+dfEvent({"time": 1797781832.7196364, "event": "story_beat", "beat": {"n": 29858, "kind": "death", "year": 279, "tick": 220856, "text": "Dumat Berkurik the brewer died of thirst.", "who": [19144]}});
+dfEvent({"time": 1797781832.7199638, "event": "story_beat", "beat": {"n": 29859, "kind": "death", "year": 279, "tick": 220856, "text": "L\u00f2r Othsiniden the brewer died of thirst.", "who": [19629]}});
+dfEvent({"time": 1797781832.7203245, "event": "story_beat", "beat": {"n": 29860, "kind": "threat", "year": 279, "tick": 220235, "text": "Asmel Urvadeddud, Siege Operator cancels Dump item: Drop-off inaccessible.", "who": []}});
