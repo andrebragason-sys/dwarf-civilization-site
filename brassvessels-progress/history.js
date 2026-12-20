@@ -53445,3 +53445,6 @@ dfEvent({"time": 1797810837.765171, "event": "room_rechecked", "room": "deepZ1"}
 dfEvent({"time": 1797810841.279908, "event": "forage_surface_crops", "crops": ["BILBERRY", "BITTER_VETCH", "REED_ROPE"], "keep": 196});
 dfEvent({"time": 1797810845.180812, "event": "chronicle_fed", "beats": 1});
 dfEvent({"time": 1797810845.7159414, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797810978.6699443, "event": "direct_jobs", "added": {"bag": 5, "cut_gems": 3, "smelt_CASSITERITE": 1, "smelt_NATIVE_SILVER": 1, "smelt_TETRAHEDRITE": 1}, "missing": [], "drink": 1673});
+dfEvent({"time": 1797810986.2522016, "event": "moods", "bands": {"content": 12, "getting_by": 84, "miserable": 0, "unhappy": 1}, "mean_stress": 1818, "needs": [["MartialTraining", 64], ["BeWithFriends", 51], ["PrayOrMeditate", 44], ["AcquireObject", 43], ["Excitement", 42]], "bad_thoughts": [["Death", 1726], ["NeedsUnfulfilled", 102], ["Miasma", 91], ["Decay", 30], ["SawDeadBody", 22]]});
+dfEvent({"time": 1797810993.5609944, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
