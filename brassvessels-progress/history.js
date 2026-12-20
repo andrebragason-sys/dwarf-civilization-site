@@ -50709,3 +50709,18 @@ dfEvent({"time": 1797781725.0453877, "event": "story_beat", "beat": {"n": 29834,
 dfEvent({"time": 1797781725.0458064, "event": "story_beat", "beat": {"n": 29835, "kind": "death", "year": 279, "tick": 219562, "text": "Rig\u00f2th Tungis\u00ebk the dwarven child died of thirst.", "who": [20928]}});
 dfEvent({"time": 1797781725.314357, "event": "miners_added", "added": [{"id": 19324, "name": "\ufffdshrir Bis\ufffdlnokim \"Peaceochre\", Miner", "via": "work detail"}], "wanted": 21});
 dfEvent({"time": 1797781725.3149166, "event": "job_copies_dropped", "count": 22, "jobs": 582});
+dfEvent({"time": 1797781794.2793064, "event": "shadow_draft", "story": "epitaph-20534", "story_kind": "epitaph", "passed": true});
+dfEvent({"time": 1797781794.7541258, "event": "writing_started", "name": "Shadow draft epitaph-20535"});
+dfEvent({"time": 1797781795.1171606, "event": "offices_filled", "assigned": [{"code": "SHERIFF", "id": 18456, "name": "Moldath Kirfikod \"Mergedglazes\", sheriff"}]});
+dfEvent({"time": 1797781803.856908, "event": "stocks_stalled", "stocks": ["plant_thread"]});
+dfEvent({"time": 1797781804.162399, "event": "farm_variety", "keep": 66, "crops": ["POD_SWEET", "GRASS_WHEAT_CAVE", "GRASS_TAIL_PIG"]});
+dfEvent({"time": 1797781804.4369595, "event": "direct_jobs", "added": {"glass_window": 1, "process_thread": 1, "render_fat": 2}, "missing": [], "drink": 2889});
+dfEvent({"time": 1797781804.8164763, "event": "caravan_arrived", "caravans": [{"animal_ethics": false, "race": "DWARF", "state": "Approaching", "time": 3709, "wood_ethics": false}], "goods": {"at_depot": 6, "depot_items": 199, "on_the_way": 32, "owned": 952}});
+dfEvent({"time": 1797781807.167635, "event": "veins_followed", "found": {"ore": 1, "gems": 2, "marked": 3, "kinds": {"MAGNETITE": 1, "PYRITE": 2}}});
+dfEvent({"time": 1797781807.5817308, "event": "squads_stood_down", "squads": [{"members": ["Urist Ustuthothil \"Fenceweak\", Miner", "Kulet Lameskeskal \"Roundshot\", Miner", "Udil Enshalkol \"Budwheel\", Miner", "\u00e8rith Shedurist \"Orderdagger\", Wood Burner", "Zan Tileshzunt\u00eer \"Trussedanvil\", Ranger", "Sibrek Udildesis \"Lanternsnarl\", Miner", "Imush Libashinash \"Axeorgan\", Miller", "Deler Beriden \"Earthenpaddled\", Miner", "Kivish Enoltobul \"Grizzlycanyons\", Glassmaker", "Endok Limulzustash \"Goldenancient\", Miner"], "squad": 387, "volunteers": false}], "surplus": 1});
+dfEvent({"time": 1797781808.072655, "event": "dwarves_miserable", "names": ["Bim Esht\u00e2ntishis \"Smithspirals\", Miner", "Dod\u00f3k Tobulodroz \"Canyonfatal\", Fish Dissector", "Domas Kuletnakas \"Abbeyenjoyed\", Scholar", "Melbil Satakrul \"Stroketin\", Miner", "Monom Urvadarros \"Sealthrows\", Peasant", "Urdim Rimtarkekim \"Castlesplatter\", Miner"]});
+dfEvent({"time": 1797781808.2040827, "event": "herd_culled", "marked": [{"id": 21113, "kind": "DOG", "male": true}, {"id": 21112, "kind": "DOG", "male": true}]});
+dfEvent({"time": 1797781808.4507751, "event": "cleanup", "bodies_gone": 1, "dead_units": null, "smoke_aged": 0, "specialists": 0, "active_units": 782, "flows": 23728});
+dfEvent({"time": 1797781809.3970165, "event": "forage_surface_crops", "crops": ["BERRIES_FISHER", "BILBERRY", "BITTER_VETCH", "GRAPE", "KANIWA", "PARSNIP", "QUINOA", "REED_ROPE", "RYE", "WEED_RAT"], "keep": 266});
+dfEvent({"time": 1797781810.7759473, "event": "halls_staffed", "added": [{"hall": "The Ungodly Sling", "kind": "INN_TAVERN", "name": "Minkot Kilrudrig\u00f2th \"Bronzecraft\", Miner", "occupation": "PERFORMER", "skill": 4}], "released": []});
+dfEvent({"time": 1797781824.2353725, "event": "citizens_trapped", "trapped": [{"hunger": 63213, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 61, "y": 124, "z": 121}, "thirst": 14073}]});
