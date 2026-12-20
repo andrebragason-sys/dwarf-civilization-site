@@ -488,3 +488,11 @@ dfEvent({"time": 1797294121.3625531, "event": "dwarf_page", "author": "`Kari' R\
 dfEvent({"time": 1797294121.4355755, "event": "dwarf_page", "author": "`Zacarina Gimbatul' \u00e4samem the manager", "date": "8 Opal, year 252", "writer": "Claude"});
 dfEvent({"time": 1797294137.66916, "event": "diary_entry", "entry_kind": "dispatch", "date": "9 Opal, year 251", "writer": "Claude"});
 dfEvent({"time": 1797294137.7818825, "event": "diary_entry", "entry_kind": "dispatch", "date": "8 Opal, year 252", "writer": "Claude"});
+dfEvent({"time": 1797781738.304112, "event": "diary_entry", "entry_kind": "dispatch", "date": "17 Opal, year 252", "writer": "Claude"});
+dfEvent({"time": 1797781738.4064531, "event": "epitaph_written", "dwarf": "Olon Ducim\u00e0lil the dwarven child", "writer": "Claude"});
+dfEvent({"time": 1797781738.5096512, "event": "epitaph_written", "dwarf": "`Manbear' Cattensazir the expedition leader", "writer": "Claude"});
+dfEvent({"time": 1797781738.606639, "event": "epitaph_written", "dwarf": "Solon Sarvesh\u00eeton the bookkeeper", "writer": "Claude"});
+dfEvent({"time": 1797781738.7018237, "event": "epitaph_written", "dwarf": "Rig\u00f2th M\u00f6ruln\u00efng the bowyer", "writer": "Claude"});
+dfEvent({"time": 1797781738.812565, "event": "grave_tidings", "grave": "last page", "title": "One Year at Safetytrumpets", "date": "8 Opal, year 252", "writer": "Claude"});
+dfEvent({"time": 1797781738.8989663, "event": "dwarf_page", "author": "`Manbear' Cattensazir the expedition leader", "date": "17 Opal, year 252", "writer": "Claude"});
+dfEvent({"time": 1797781764.8327885, "event": "annual_chronicle_written", "path": "/sessions/rcw-01gawvkpyp7ajjb2nr496osq/mnt/Dwarf Fortress AI/forts/safetytrumpets-progress/chronicles/year-251.txt", "writer": "Claude"});

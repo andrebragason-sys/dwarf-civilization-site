@@ -7729,3 +7729,5 @@ dfEvent({"time": 1797294137.2813175, "event": "grave_tidings", "grave": "revelat
 dfEvent({"time": 1797294137.3547595, "event": "grave_tidings", "grave": "revelation", "title": "The Peddler's Pack", "date": "13 Granite, year 254", "writer": "Claude"});
 dfEvent({"time": 1797294137.427481, "event": "grave_tidings", "grave": "revelation", "title": "A Bard With No Songs on the Books", "date": "24 Felsite, year 254", "writer": "Claude"});
 dfEvent({"time": 1797294137.4985602, "event": "grave_tidings", "grave": "undead", "title": "A Gesture in the Fighting", "date": "10 Sandstone, year 257", "writer": "Claude"});
+dfEvent({"time": 1797781738.0064025, "event": "grave_tidings", "grave": "last page", "title": "The Tomes of Raptorpicks", "date": "6 Sandstone, year 257", "writer": "Claude"});
+dfEvent({"time": 1797781764.631428, "event": "annual_chronicle_written", "path": "/sessions/rcw-01gawvkpyp7ajjb2nr496osq/mnt/Dwarf Fortress AI/forts/raptorpicks-progress/chronicles/year-257.txt", "writer": "Claude"});
