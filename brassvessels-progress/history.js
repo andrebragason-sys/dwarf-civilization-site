@@ -50080,3 +50080,8 @@ dfEvent({"time": 1797775100.1524494, "event": "room_progress", "room": "odorm4",
 dfEvent({"time": 1797775102.1409104, "event": "workaround_worked", "trouble": "beds_short", "subject": "fort", "way": "overflow_dorm", "tried": ["overflow_dorm"]});
 dfEvent({"time": 1797775103.9814417, "event": "boulders_to_dump", "count": 12, "loose": 194});
 dfEvent({"time": 1797775105.777174, "event": "medical_waiting", "needs": {}});
+dfEvent({"time": 1797775106.5732806, "event": "chronicle_fed", "beats": 7});
+dfEvent({"time": 1797775106.668427, "event": "stranded_released", "count": 51});
+dfEvent({"time": 1797775107.2983294, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797775108.766034, "event": "furniture_placed", "count": 20});
+dfEvent({"time": 1797775177.08887, "event": "direct_jobs", "added": {"bag": 2, "bed": 12, "process_thread": 2, "quire": 1, "scroll_rollers": 1, "shoes": 1}, "missing": [], "drink": 2944});
