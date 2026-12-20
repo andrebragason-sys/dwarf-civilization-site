@@ -51360,3 +51360,16 @@ dfEvent({"time": 1797785444.1743522, "event": "workaround_chosen", "trouble": "r
 dfEvent({"time": 1797785447.0419996, "event": "memorials_queued", "count": 2, "ghosts": []});
 dfEvent({"time": 1797785447.629334, "event": "citizens_trapped", "trapped": [{"hunger": 53354, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 62, "y": 66, "z": 122}, "thirst": 7313}]});
 dfEvent({"time": 1797785450.6029196, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797785546.0377052, "event": "shadow_draft", "story": "epitaph-20923", "story_kind": "epitaph", "passed": true});
+dfEvent({"time": 1797785546.5693479, "event": "writing_started", "name": "Shadow draft epitaph-20926"});
+dfEvent({"time": 1797785564.5250852, "event": "direct_jobs", "added": {"bag": 4, "cut_gems": 1, "process_thread": 1, "slab": 1}, "missing": ["smelt_TETRAHEDRITE"], "drink": 2822});
+dfEvent({"time": 1797785566.5402174, "event": "room_progress", "room": "farm2", "status": "digging", "detail": {"built": 0, "left": 1, "placed": 0, "slots": 2, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1797785567.3791354, "event": "polish_done", "room": "odorm3", "engraved": 37, "walls": 38});
+dfEvent({"time": 1797785567.8702404, "event": "squads_stood_down", "squads": [{"members": ["\u00efngiz Udibdar\u00f9d \"Syrupclimate\", Planter", "Imush Niralkilrud \"Portentbronze\", sacred cave", "Fikod Telingthob \"Coastalgirder\", sacred cave", "K\u00fbbuk Rilemsolon \"Youthfulflags\", sacred cave", "Cilob Av\u00e9dmeng \"Clobberlash\", sacred filth", "Doren Gebilral \"Dentedtreaty\", Wood Burner"], "squad": 381, "volunteers": false}], "surplus": 1});
+dfEvent({"time": 1797785570.1251318, "event": "workaround_worked", "trouble": "room_stalled", "subject": "farm2", "way": "remark", "tried": ["remark"]});
+dfEvent({"time": 1797785573.0754833, "event": "memorials_queued", "count": 3, "ghosts": []});
+dfEvent({"time": 1797785573.0761166, "event": "memorial_placed", "name": "Ingish Dorenengig", "topic": 54384});
+dfEvent({"time": 1797785573.076747, "event": "memorial_placed", "name": "Tosid Ecemolin", "topic": 54371});
+dfEvent({"time": 1797785574.1349282, "event": "citizens_trapped", "trapped": [{"hunger": 55100, "name": "\ufffdrith Shedurist \"Orderdagger\", Wood Burner", "pos": {"x": 55, "y": 60, "z": 121}, "thirst": 9059}]});
+dfEvent({"time": 1797785574.756623, "event": "chronicle_fed", "beats": 6});
+dfEvent({"time": 1797785575.2091088, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
