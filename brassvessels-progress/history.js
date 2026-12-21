@@ -56142,3 +56142,8 @@ dfEvent({"time": 1797861265.2409256, "event": "moot_case_unchanged", "unit": 321
 dfEvent({"time": 1797861269.290449, "event": "chronicle_fed", "beats": 2});
 dfEvent({"time": 1797861269.4301808, "event": "stranded_released", "count": 39});
 dfEvent({"time": 1797861269.9635699, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797861343.2665286, "event": "direct_jobs", "added": {"bag": 4, "process_thread": 6}, "missing": [], "drink": 19});
+dfEvent({"time": 1797861344.8463686, "event": "room_rechecked", "room": "deepZ1"});
+dfEvent({"time": 1797861345.654401, "event": "room_progress", "room": "barracks", "status": "flooded", "detail": {"built": 0, "left": 249, "placed": 0, "slots": 1, "status": "flooded", "taken": 0, "walls": 0, "wet": 3}});
+dfEvent({"time": 1797861346.9495618, "event": "fort_flooded", "rooms": ["barracks", "deepZ5"]});
+dfEvent({"time": 1797861347.3220067, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 19, "food": 1954, "dwellers": 134});
