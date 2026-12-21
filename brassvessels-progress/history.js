@@ -58339,3 +58339,8 @@ dfEvent({"time": 1797897063.0008051, "event": "resilience_rung", "rung": "water_
 dfEvent({"time": 1797897068.516041, "event": "chronicle_fed", "beats": 3});
 dfEvent({"time": 1797897068.631067, "event": "stranded_released", "count": 60});
 dfEvent({"time": 1797897069.30337, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797897182.1325297, "event": "direct_jobs", "added": {"bag": 2, "brew_growths": 1, "brew_plants": 5, "cloak": 1, "glass_window": 1, "shirt": 2}, "missing": [], "drink": 3857});
+dfEvent({"time": 1797897191.1820245, "event": "rooms_slow", "rooms": 22, "wall": 5.62, "payload_kb": 99, "decode": 0.041999999986729, "lua": 5.4190000000235});
+dfEvent({"time": 1797897195.5309286, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3869, "food": 2301, "dwellers": 171});
+dfEvent({"time": 1797897196.6332827, "event": "citizens_trapped", "trapped": [{"hunger": 5748, "name": "Tekkud Cattenseng \"Channelrung\", Miner", "opened": true, "pos": {"x": 59, "y": 29, "z": 127}, "thirst": 6928, "wall": {"x": 101, "y": 34, "z": 127}}]});
+dfEvent({"time": 1797897197.4982553, "event": "chronicle_fed", "beats": 1});
