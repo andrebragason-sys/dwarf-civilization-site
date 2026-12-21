@@ -57487,3 +57487,9 @@ dfEvent({"time": 1797883084.884537, "event": "officers_set_free", "changed": [["
 dfEvent({"time": 1797883086.647961, "event": "chronicle_fed", "beats": 4});
 dfEvent({"time": 1797883086.7505107, "event": "stranded_released", "count": 46});
 dfEvent({"time": 1797883087.181595, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797883157.5749106, "event": "direct_jobs", "added": {"bag": 5, "bolts": 2, "soap": 2, "stone_door": 4}, "missing": [], "drink": 3073});
+dfEvent({"time": 1797883164.4585092, "event": "cleanup", "bodies_gone": 0, "dead_units": null, "smoke_aged": 0, "specialists": 3, "active_units": 950, "flows": 51568});
+dfEvent({"time": 1797883165.0361147, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3076, "food": 2143, "dwellers": 163});
+dfEvent({"time": 1797883165.5215735, "event": "hunters", "started": ["Aban Oslanr\u00e2luk \"Woundhails\", Miner", "Kol Uvelkel \"Bearmetal\", Metalsmith", "Tekkud Kengvutok \"Steamyfigure\", Miner", "Melbil Imushth\u00eekut \"Dikebooks\", Miner", "\u00e4s \u00e5kumlogem \"Caughtpaint\", Administrator"], "stopped": [], "want": 5});
+dfEvent({"time": 1797883168.6719885, "event": "officers_set_free", "changed": [["chief medical dwarf", "Deg\u00ebl Vunomducim \"Lungwork\", chief medical dwarf"], ["bookkeeper", "Litast S\u00f4drakust \"Misttomb\", bookkeeper"], ["manager", "Endok Rithlutdod\u00f3k \"Waxedclasps\", manager"]], "let_go": []});
+dfEvent({"time": 1797883170.8356416, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
