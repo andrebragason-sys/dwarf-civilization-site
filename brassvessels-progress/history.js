@@ -58367,3 +58367,10 @@ dfEvent({"time": 1797897433.9281082, "event": "goal_changed", "goal": null, "pre
 dfEvent({"time": 1797897435.776924, "event": "direct_jobs", "added": {"bag": 3, "brew_growths": 6, "brew_plants": 4, "cloak": 3, "glass_window": 1, "process_thread": 6, "shirt": 1, "trousers": 3}, "missing": [], "drink": 3984});
 dfEvent({"time": 1797897440.4355211, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3991, "food": 2269, "dwellers": 171});
 dfEvent({"time": 1797897441.9139812, "event": "stranded_released", "count": 40});
+dfEvent({"time": 1797897511.481005, "event": "direct_jobs", "added": {"bag": 4, "bolts": 2, "brew_growths": 7, "cloak": 1, "glass_window": 1, "process_thread": 2, "shirt": 3, "shoes": 1, "trousers": 2}, "missing": [], "drink": 3977});
+dfEvent({"time": 1797897515.0100338, "event": "bedroom_walls", "rooms": {"city_homes1": 1}});
+dfEvent({"time": 1797897515.0118246, "event": "room_progress", "room": "mcrypt4e", "status": "digging", "detail": {"built": 0, "left": 8, "placed": 0, "slots": 20, "status": "digging", "taken": 0, "walls": 0, "wet": 0}});
+dfEvent({"time": 1797897517.2588868, "event": "cleanup", "bodies_gone": 1, "dead_units": 0, "smoke_aged": 0, "flows_aged": 3, "flows_dead": 51822, "flows_crowded": true, "flow_types": {"ItemCloud": 14674, "MaterialDust": 948, "MaterialGas": 11240, "MaterialVapor": 6, "Miasma": 24772, "Mist": 126, "Steam": 111}, "specialists": 0, "active_units": 959, "flows": 51877});
+dfEvent({"time": 1797897517.9305797, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 4015, "food": 2265, "dwellers": 171});
+dfEvent({"time": 1797897521.658682, "event": "rooms_enclosed", "walls": 19, "doors": 1, "open": 9});
+dfEvent({"time": 1797897522.4564471, "event": "citizens_trapped", "trapped": [{"hunger": 17767, "name": "Kel L\ufffdnemkogan \"Faceboat\", Dwarven Child", "opened": true, "pos": {"x": 86, "y": 90, "z": 136}, "thirst": 19127, "wall": {"x": 95, "y": 88, "z": 136}}]});
