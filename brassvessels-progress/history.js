@@ -56558,3 +56558,10 @@ dfEvent({"time": 1797868223.8189483, "event": "direct_jobs", "added": {"bag": 5,
 dfEvent({"time": 1797868230.6238587, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3328, "food": 1789, "dwellers": 143});
 dfEvent({"time": 1797868237.7034938, "event": "stranded_released", "count": 45});
 dfEvent({"time": 1797868238.4473836, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797868316.5589163, "event": "direct_jobs", "added": {"bag": 4, "brew_growths": 7, "brew_plants": 3, "soap": 1}, "missing": [], "drink": 3357});
+dfEvent({"time": 1797868325.4087882, "event": "rooms_slow", "rooms": 22, "wall": 5.4, "payload_kb": 170, "decode": 0.32500000001164, "lua": 4.0929999999935});
+dfEvent({"time": 1797868327.8947535, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3358, "food": 1791, "dwellers": 143});
+dfEvent({"time": 1797868408.0325365, "event": "shadow_draft", "story": "dispatch-282-315126", "story_kind": "dispatch", "passed": true});
+dfEvent({"time": 1797868412.4761252, "event": "direct_jobs", "added": {"bag": 5, "brew_growths": 10, "brew_plants": 5, "soap": 1}, "missing": [], "drink": 3407});
+dfEvent({"time": 1797868418.9510367, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3430, "food": 1787, "dwellers": 143});
+dfEvent({"time": 1797868425.2311292, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
