@@ -57943,3 +57943,9 @@ dfEvent({"time": 1797889788.283629, "event": "officers_set_free", "changed": [["
 dfEvent({"time": 1797889789.6992257, "event": "citizens_trapped", "trapped": [{"hunger": 12146, "name": "Zefon Sholideral \"Clutchedvessel\", Naturalist", "opened": true, "pos": {"x": 62, "y": 30, "z": 127}, "thirst": 12145, "wall": {"x": 101, "y": 34, "z": 127}}]});
 dfEvent({"time": 1797889791.8024879, "event": "stranded_released", "count": 46});
 dfEvent({"time": 1797889793.1023562, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797889864.5667686, "event": "direct_jobs", "added": {"backpack": 1, "bag": 5, "nest_box": 1, "soap": 2, "toy": 2}, "missing": [], "drink": 2654});
+dfEvent({"time": 1797889895.2767744, "event": "rooms_slow", "rooms": 23, "wall": 28.69, "payload_kb": 113, "decode": 0.051000000006752, "lua": 28.406999999977});
+dfEvent({"time": 1797889895.2792006, "event": "room_progress", "room": "ostore_cloth", "status": "done", "detail": {"built": 0, "engraving": 0, "left": 0, "missing": [], "placed": 0, "slots": 0, "smoothing": 107, "status": "done", "stockpile": 48296, "taken": 0, "walls": 0, "wet": 0, "zones": 0}});
+dfEvent({"time": 1797889897.9271603, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 2656, "food": 2150, "dwellers": 171});
+dfEvent({"time": 1797889900.4296973, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797889901.709979, "event": "story_beat", "beat": {"n": 31680, "kind": "threat", "year": 283, "tick": 175844, "text": "Itke Jasrodof, Human Mercenaries is visiting.", "who": []}});
