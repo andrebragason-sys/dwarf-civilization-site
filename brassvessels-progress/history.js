@@ -57222,3 +57222,8 @@ dfEvent({"time": 1797879320.9255328, "event": "resilience_rung", "rung": "water_
 dfEvent({"time": 1797879323.8343844, "event": "officers_set_free", "changed": [["chief medical dwarf", "Deg\u00ebl Vunomducim \"Lungwork\", chief medical dwarf"], ["bookkeeper", "Litast S\u00f4drakust \"Misttomb\", bookkeeper"], ["manager", "Endok Rithlutdod\u00f3k \"Waxedclasps\", manager"]], "let_go": []});
 dfEvent({"time": 1797879324.2935376, "event": "medical_dispatched", "jobs": [{"doctor": "Melbil Imushth\u00eekut \"Dikebooks\", Miner", "job": "DiagnosePatient", "patient": "Goden Dod\u00f3kgamil \"Clasptrusted\", Ranger"}]});
 dfEvent({"time": 1797879325.6660557, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
+dfEvent({"time": 1797879395.7140164, "event": "direct_jobs", "added": {"bag": 5, "soap": 2}, "missing": [], "drink": 3319});
+dfEvent({"time": 1797879400.294665, "event": "cleanup", "bodies_gone": 0, "dead_units": null, "smoke_aged": 0, "specialists": 3, "active_units": 1056, "flows": 51356});
+dfEvent({"time": 1797879400.7845354, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3323, "food": 2106, "dwellers": 163});
+dfEvent({"time": 1797879403.5963986, "event": "officers_set_free", "changed": [["chief medical dwarf", "Deg\u00ebl Vunomducim \"Lungwork\", chief medical dwarf"], ["bookkeeper", "Litast S\u00f4drakust \"Misttomb\", bookkeeper"], ["manager", "Endok Rithlutdod\u00f3k \"Waxedclasps\", manager"]], "let_go": []});
+dfEvent({"time": 1797879405.1153283, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
