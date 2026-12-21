@@ -56771,3 +56771,12 @@ dfEvent({"time": 1797872532.9154215, "event": "masonry_failed", "error": "Comman
 dfEvent({"time": 1797872633.4155803, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
 dfEvent({"time": 1797872697.7023098, "event": "verified_autosave_rollover", "previous": ["autosave 2", 2192], "current": ["autosave 3", 2192], "evidence": "Matching world/civilization/site identity, or legacy citizen/report check; calendar did not move backward"});
 dfEvent({"time": 1797872707.944256, "event": "diary_entry", "entry_kind": "dispatch", "date": "11 Moonstone, year 282", "writer": "Claude"});
+dfEvent({"time": 1797872711.646763, "event": "diary_entry", "entry_kind": "dispatch", "date": "19 Moonstone, year 282", "writer": "Claude"});
+dfEvent({"time": 1797872714.116789, "event": "grave_tidings", "grave": "forgotten", "title": "Apple Green Scales", "date": "16 Moonstone, year 282", "writer": "Claude"});
+dfEvent({"time": 1797872716.8323035, "event": "story_sent_back", "story": "entry-282-333220", "problems": ["names or proper nouns not in the facts: Avuzgusgash. Use only names the facts give."]});
+dfEvent({"time": 1797872718.3812237, "event": "github_push", "fort": "autosave 3|2192", "ok": true, "output": "Everything up-to-date"});
+dfEvent({"time": 1797872720.6464198, "event": "direct_jobs", "added": {"bag": 5, "soap": 1}, "missing": [], "drink": 3633});
+dfEvent({"time": 1797872730.3625808, "event": "rooms_slow", "rooms": 22, "wall": 8.09, "payload_kb": 99, "decode": 0.051999999996042, "lua": 7.8600000000151});
+dfEvent({"time": 1797872745.6849866, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 3633, "food": 1897, "dwellers": 144});
+dfEvent({"time": 1797872750.797017, "event": "chronicle_fed", "beats": 1});
+dfEvent({"time": 1797872750.9316835, "event": "stranded_released", "count": 46});
