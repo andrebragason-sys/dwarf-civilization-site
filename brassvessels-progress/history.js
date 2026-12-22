@@ -62916,3 +62916,9 @@ dfEvent({"time": 1797947570.6171181, "event": "story_beat", "beat": {"n": 33919,
 dfEvent({"time": 1797947570.617622, "event": "story_beat", "beat": {"n": 33920, "kind": "announcement", "year": 284, "tick": 105937, "text": "Mill plants (1) has been completed.", "who": []}});
 dfEvent({"time": 1797947636.651648, "event": "story_beat", "beat": {"n": 33921, "kind": "announcement", "year": 284, "tick": 106087, "text": "Make cheese (1) has been completed.", "who": []}});
 dfEvent({"time": 1797947636.6522012, "event": "story_beat", "beat": {"n": 33922, "kind": "announcement", "year": 284, "tick": 106109, "text": "Ast Tuloncerol has become a Planter.", "who": []}});
+dfEvent({"time": 1797947702.1690679, "event": "beds_placed", "dorm": {"built": 8, "free_beds": 248, "left": 0, "placed": 8, "slots": 8, "wet": 0, "zone": 459}});
+dfEvent({"time": 1797947702.4022112, "event": "goal_changed", "goal": null, "previous": "beds"});
+dfEvent({"time": 1797947703.9249704, "event": "chronicle_fed", "beats": 2});
+dfEvent({"time": 1797947704.518836, "event": "story_beat", "beat": {"n": 33925, "kind": "announcement", "year": 284, "tick": 106275, "text": "Make lye (1) has been completed.", "who": []}});
+dfEvent({"time": 1797947704.5192919, "event": "story_beat", "beat": {"n": 33926, "kind": "announcement", "year": 284, "tick": 106375, "text": "Minkot Dod\u00f3k\u00f9shrir, Marksdwarf cancels Pickup equipment: Equipment mismatch.", "who": []}});
+dfEvent({"time": 1797947704.5197463, "event": "story_beat", "beat": {"n": 33927, "kind": "announcement", "year": 284, "tick": 106525, "text": "Sarvesh Shakethetur has created a masterpiece \u263ctower-cap bed\u263c!", "who": []}});
