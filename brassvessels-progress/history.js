@@ -61229,3 +61229,13 @@ dfEvent({"time": 1797937189.5431871, "event": "story_beat", "beat": {"n": 33007,
 dfEvent({"time": 1797937189.5437427, "event": "story_beat", "beat": {"n": 33008, "kind": "announcement", "year": 284, "tick": 10231, "text": "Sodel Kad\u00f4lbuk\u00e8t has created a masterpiece \u263cbitter vetch leaf roast [14]\u263c!", "who": []}});
 dfEvent({"time": 1797937189.544298, "event": "story_beat", "beat": {"n": 33009, "kind": "announcement", "year": 284, "tick": 10531, "text": "Moldath Sazirnitig has created a masterpiece \u263ccave spider silk trousers\you", "who": []}});
 dfEvent({"time": 1797937189.54484, "event": "story_beat", "beat": {"n": 33010, "kind": "announcement", "year": 284, "tick": 11245, "text": "Make ash (4) has been completed.", "who": []}});
+dfEvent({"time": 1797937255.16315, "event": "beds_placed", "dorm": {"built": 8, "free_beds": 162, "left": 0, "placed": 8, "slots": 8, "wet": 0, "zone": 459}});
+dfEvent({"time": 1797937255.4507406, "event": "goal_changed", "goal": null, "previous": "beds"});
+dfEvent({"time": 1797937281.917905, "event": "stall_tool_failed", "trouble": "Construction on Elevation -2", "tool": "make", "by": "ollama", "error": "wood_block cannot be made now: []"});
+dfEvent({"time": 1797937283.408352, "event": "stranded_released", "count": 26});
+dfEvent({"time": 1797937284.0321736, "event": "story_beat", "beat": {"n": 33011, "kind": "announcement", "year": 284, "tick": 11325, "text": "Moldath Sazirnitig has created a masterpiece \u263cpig tail trousers\you", "who": []}});
+dfEvent({"time": 1797937284.0326233, "event": "story_beat", "beat": {"n": 33012, "kind": "announcement", "year": 284, "tick": 11325, "text": "Adil Stuk\u00f3nkulet, Miner cancels Store item in bin: Drop-off inaccessible.", "who": []}});
+dfEvent({"time": 1797937284.0330565, "event": "story_beat", "beat": {"n": 33013, "kind": "announcement", "year": 284, "tick": 11365, "text": "Vab\u00f4k Ferber, Axe Lord has grown attached to a iron shield!", "who": []}});
+dfEvent({"time": 1797937284.0334413, "event": "story_beat", "beat": {"n": 33014, "kind": "announcement", "year": 284, "tick": 11685, "text": "Urist Neb\u00e9lkivish, Clothier cancels Milk animal: No creature.", "who": []}});
+dfEvent({"time": 1797937284.033909, "event": "story_beat", "beat": {"n": 33015, "kind": "announcement", "year": 284, "tick": 11753, "text": "Moldath Sazirnitig has created a masterpiece \u263crope reed trousers\you", "who": []}});
+dfEvent({"time": 1797937284.0344112, "event": "story_beat", "beat": {"n": 33016, "kind": "announcement", "year": 284, "tick": 11753, "text": "Make lye (1) has been completed.", "who": []}});
