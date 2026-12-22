@@ -58811,3 +58811,16 @@ dfEvent({"time": 1797900715.2455566, "event": "resilience_rung", "rung": "water_
 dfEvent({"time": 1797900718.758551, "event": "rooms_enclosed", "walls": 20, "doors": 0, "open": 15});
 dfEvent({"time": 1797900721.0154374, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
 dfEvent({"time": 1797900722.8092766, "event": "story_requested", "story": "dispatch-283-286753", "story_kind": "dispatch"});
+dfEvent({"time": 1797900791.0690107, "event": "writing_started", "name": "Shadow draft dispatch-283-286753"});
+dfEvent({"time": 1797900793.2100935, "event": "story_requested", "story": "tidings-forgotten-283-283780", "story_kind": "tidings"});
+dfEvent({"time": 1797900793.3553352, "event": "goal_changed", "goal": "beds", "previous": null});
+dfEvent({"time": 1797900794.775479, "event": "direct_jobs", "added": {"bed": 3, "cloak": 2, "process_thread": 6, "shirt": 3, "shoes": 2, "socks": 1, "trousers": 3}, "missing": [], "drink": 4555});
+dfEvent({"time": 1797900796.826206, "event": "zone_rules_checked", "rooms": 1066, "breaches": 5, "examples": [{"room": "city_tavern", "zone": "DiningHall", "what": "on corridor", "at": {"x": 119, "y": 51, "z": 130}, "status": "done"}, {"room": "odorm1", "zone": "Dormitory", "what": "side open", "at": {"x": 95, "y": 89, "z": 138}, "status": "done"}, {"room": "odorm2", "zone": "Dormitory", "what": "side open", "at": {"x": 95, "y": 89, "z": 137}, "status": "done"}, {"room": "odorm3", "zone": "Dormitory", "what": "side open", "at": {"x": 95, "y": 89, "z": 136}, "status": "done"}, {"room": "odorm4", "zone": "Dormitory", "what": "side open", "at": {"x": 95, "y": 89, "z": 135}, "status": "done"}]});
+dfEvent({"time": 1797900799.4025953, "event": "moods", "bands": {"content": 93, "getting_by": 82, "miserable": 0, "unhappy": 0}, "mean_stress": -34007, "needs": [["CraftObject", 133], ["Fight", 117], ["MartialTraining", 113], ["EatGoodMeal", 96], ["AcquireObject", 80]], "bad_thoughts": [["NeedsUnfulfilled", 370], ["Miasma", 114], ["Argument", 59], ["WatchPerform", 23], ["DrinkWithoutCup", 22]]});
+dfEvent({"time": 1797900799.8889294, "event": "cleanup", "bodies_gone": 1, "dead_units": 0, "smoke_aged": 0, "flows_aged": 0, "flows_dead": 52637, "flows_crowded": true, "flow_types": {"ItemCloud": 14674, "MaterialDust": 948, "MaterialGas": 11240, "MaterialVapor": 1, "Miasma": 25537, "Mist": 126, "Steam": 111}, "specialists": 0, "active_units": 967, "flows": 52637});
+dfEvent({"time": 1797900800.6245072, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 4555, "food": 2230, "dwellers": 178});
+dfEvent({"time": 1797900805.2915268, "event": "rooms_enclosed", "walls": 13, "doors": 0, "open": 8});
+dfEvent({"time": 1797900805.4407256, "event": "storage_full", "kinds": ["furniture", "food", "leather", "bars_blocks", "weapons", "ammo", "sheet"], "piles": 33});
+dfEvent({"time": 1797900807.7373695, "event": "chronicle_fed", "beats": 5});
+dfEvent({"time": 1797900808.0671594, "event": "stranded_released", "count": 38});
+dfEvent({"time": 1797900808.7188604, "event": "justice_screen", "receipt": {"eligible": 0, "started": false}});
