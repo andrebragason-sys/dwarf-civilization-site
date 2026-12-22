@@ -58991,3 +58991,13 @@ dfEvent({"time": 1797909972.3062038, "event": "autonomy_retry_scheduled", "error
 dfEvent({"time": 1797910035.590687, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
 dfEvent({"time": 1797910098.7928317, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
 dfEvent({"time": 1797910162.031579, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910225.4492395, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910288.9088755, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910352.1574903, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910415.4063551, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910478.637576, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910541.8545556, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910605.1414444, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910668.3274257, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910731.5767653, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797910794.8450952, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
