@@ -62373,3 +62373,18 @@ dfEvent({"time": 1797943654.237059, "event": "story_beat", "beat": {"n": 33653, 
 dfEvent({"time": 1797943654.237344, "event": "story_beat", "beat": {"n": 33654, "kind": "announcement", "year": 284, "tick": 76157, "text": "Cilob Av\u00e9dmeng has become a sacred filth.", "who": []}});
 dfEvent({"time": 1797943654.4294405, "event": "job_copies_dropped", "count": 12, "jobs": 99});
 dfEvent({"time": 1797943654.528859, "event": "stall", "year": 284, "tick": 76306, "written_at": 1797943654.5286045, "stall": "unreachable:120,53,144,120,54,144,120,55,144,120,56,144,120,57,144,120,58,144,120,59,144,121", "text": "10 tiles marked for digging could not be reached by any dwarf for a day (e.g. 120,56,144, 121,55,144, 120,55,144).", "remedy": "Their designations were cleared.", "detail": null});
+dfEvent({"time": 1797943722.3381562, "event": "diary_entry", "entry_kind": "dispatch", "date": "23 Slate, year 284", "writer": "Claude"});
+dfEvent({"time": 1797943725.132643, "event": "diary_entry", "entry_kind": "dispatch", "date": "26 Slate, year 284", "writer": "Claude"});
+dfEvent({"time": 1797943725.2231205, "event": "occasion_page_asked", "occasion": "after the questioning", "author": "Kadol Stigazth\u00eekut the captain of the guard"});
+dfEvent({"time": 1797943726.2108815, "event": "chronicle_fed", "beats": 3});
+dfEvent({"time": 1797943726.790505, "event": "story_beat", "beat": {"n": 33658, "kind": "announcement", "year": 284, "tick": 76582, "text": "Make lye (1) has been completed.", "who": []}});
+dfEvent({"time": 1797943791.7988617, "event": "writing_started", "name": "Shadow draft voice-after-the-questioning-284-76582-21535"});
+dfEvent({"time": 1797943797.1594172, "event": "direct_jobs", "added": {"bag": 4, "shoes": 1, "socks": 1}, "missing": [], "drink": 4018});
+dfEvent({"time": 1797943803.1852133, "event": "rooms_slow", "rooms": 22, "wall": 2.66, "payload_kb": 106, "decode": 0.095000000001164, "lua": 2.262999999999});
+dfEvent({"time": 1797943804.0259683, "event": "polish_done", "room": "mcrypt2w", "engraved": 35, "walls": 38});
+dfEvent({"time": 1797943805.7060125, "event": "cleanup", "bodies_gone": 5, "dead_units": 0, "smoke_aged": 0, "flows_aged": 1, "flows_dead": 2784, "flows_crowded": false, "flow_types": {"Miasma": 3088, "Mist": 24, "Steam": 19}, "flow_where": [{"elevation": 8, "material": "rock", "n": 274, "type": "Miasma", "x": 91, "y": 80, "z": 137}, {"elevation": 7, "material": "rock", "n": 215, "type": "Miasma", "x": 88, "y": 80, "z": 136}, {"elevation": 21, "material": "rock", "n": 206, "type": "Miasma", "x": 90, "y": 92, "z": 150}], "specialists": 0, "active_units": 1049, "flows": 3131});
+dfEvent({"time": 1797943806.399603, "event": "fort_flooded", "rooms": ["deepZ3", "deepZ6"]});
+dfEvent({"time": 1797943807.4586182, "event": "resilience_rung", "rung": "water_zone", "result": {"status": "none", "why": "no open water a dwarf can walk to (looked lately)"}, "drink": 4025, "food": 3041, "dwellers": 198});
+dfEvent({"time": 1797943808.5317378, "event": "hunters", "started": ["Logem Olonrazes \"Gearedhairs\", Woodworker"], "stopped": ["Bim Meblimul \"Inchedgolds\", Miner"], "want": 6});
+dfEvent({"time": 1797943814.8025582, "event": "rooms_enclosed", "walls": 1, "doors": 0, "open": 7});
+dfEvent({"time": 1797943814.9446602, "event": "storage_full", "kinds": ["furniture", "finished_goods", "food", "leather", "bars_blocks", "weapons", "ammo", "sheet"], "piles": 33});
