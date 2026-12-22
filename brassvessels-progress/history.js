@@ -58876,3 +58876,10 @@ dfEvent({"time": 1797902459.9796495, "event": "autonomy_retry_scheduled", "error
 dfEvent({"time": 1797902583.1298642, "event": "autonomy_retry_scheduled", "error": "Command '['C:\\\\Program Files (x86)\\\\Steam\\\\steamapps\\\\common\\\\Dwarf Fortress\\\\hack\\\\dfhack-run.exe', 'lua', '-f', 'C:\\\\Users\\\\andre\\\\Documents\\\\ChatGPT\\\\Dwarf Fortress AI\\\\autonomy-runtime\\\\commands\\\\native-1y8nbm7y\\\\command.lua']' timed out after 20 seconds", "delay": 900});
 dfEvent({"time": 1797902705.9698184, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
 dfEvent({"time": 1797902809.6863594, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797902869.7877343, "event": "autonomy_retry_scheduled", "error": "No fortress loaded; reconnecting automatically on the next cycle.", "delay": 900});
+dfEvent({"time": 1797903010.837318, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797903073.1458976, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797903136.4090939, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797903199.6899586, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797903262.928698, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797903326.453467, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
