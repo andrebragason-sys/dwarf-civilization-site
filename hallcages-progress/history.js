@@ -1509,3 +1509,11 @@ dfEvent({"time": 1797959822.092484, "event": "story_beat", "beat": {"n": 591, "k
 dfEvent({"time": 1797959822.0931005, "event": "story_beat", "beat": {"n": 592, "kind": "announcement", "year": 285, "tick": 117247, "text": "Sibrek Lolokoslan, broker cancels Shear animal: No creature. / Urvad K\u00fadimush, Miner cancels Milk animal: No creature.", "who": []}});
 dfEvent({"time": 1797959822.0937474, "event": "story_beat", "beat": {"n": 593, "kind": "announcement", "year": 285, "tick": 117737, "text": "Dod\u00f3k Bidokrovod, Carpenter cancels Encrust furniture with aventurine: Needs gem aventurines.", "who": []}});
 dfEvent({"time": 1797959923.9958646, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 30});
+dfEvent({"time": 1797959986.5719612, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 60});
+dfEvent({"time": 1797960049.8805506, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 120});
+dfEvent({"time": 1797960112.9790351, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 240});
+dfEvent({"time": 1797960176.267989, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 480});
+dfEvent({"time": 1797960239.5458813, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797960302.9738045, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797960366.1129997, "event": "autonomy_retry_scheduled", "error": "Could not connect to localhost:5000", "delay": 900});
+dfEvent({"time": 1797960452.1541004, "event": "game_revive_begun", "crash": "crash_2026-12-22-17-17-09.txt", "save": "autosave 1", "attempt": 1});
